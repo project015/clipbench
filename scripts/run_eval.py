@@ -42,7 +42,12 @@ def load_map(run):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
-def prep(run, which):
+TX_SRC = {"yt": ("transcript.txt", "words_yt.json"),          # ซับ YouTube (เดิม)
+          "ty": ("transcript_ty.txt", "words_ty.json")}         # เฟส 4 ข้อ C: Typhoon ASR (scripts/asr_import.py)
+
+
+def prep(run, which, tx="yt"):
+    """tx = yt | ty · ไฟล์ในโฟลเดอร์งานใช้ชื่อเดิมเสมอ (transcript.txt + words_yt.json) ผู้ทำใบตัดไม่ต้องรู้ว่ามาจากไหน"""
     d = run_dir(run); d.mkdir(parents=True, exist_ok=True)
     m = load_map(run)
     for lid in ids_for(which):
@@ -50,8 +55,8 @@ def prep(run, which):
             continue
         job = f"job{len(m) + 1}"
         j = d / job; j.mkdir(exist_ok=True)
-        for f in ("transcript.txt", "words_yt.json"):
-            shutil.copy(ROOT / "lectures" / lid / f, j / f)
+        for f, dst in zip(TX_SRC[tx], ("transcript.txt", "words_yt.json")):
+            shutil.copy(ROOT / "lectures" / lid / f, j / dst)
         m[job] = lid
         print(job, "←", lid)
     (d / "_map.json").write_text(json.dumps(m, indent=1), encoding="utf-8")
@@ -215,7 +220,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd"); ap.add_argument("run"); ap.add_argument("rest", nargs="*")
     a = ap.parse_args()
-    if a.cmd == "prep": prep(a.run, a.rest[0])
+    if a.cmd == "prep": prep(a.run, a.rest[0], *(a.rest[1:2]))   # prep RUN SET [yt|ty]
     elif a.cmd == "post": post(a.run, a.rest)
     elif a.cmd == "score": score_run(a.run)
     elif a.cmd == "diag": diag(a.run)

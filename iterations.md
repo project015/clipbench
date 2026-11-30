@@ -202,3 +202,19 @@ L07 ดีขึ้นจริง (ท่อน 92 → 61) แต่ L07/L04 �
 - เหตุผลที่หยุด: การแก้กฎใน skill ตันที่ ~50 · ปัญหาหลักไม่ใช่กฎย่อย แต่คือ (1) เลือกประเด็นเกิน (precision ~50%) (2) เลือกคนละประโยคกับ Ponraphat (จุดตัดที่พลาดเกือบครึ่งห่าง >15 วิ) — ต้องเปลี่ยนวิธี ไม่ใช่เติมกฎ
 - ยกเลิก: v9 ที่เหลือ 5 ใบ · ชุดโหวต B 12 ใบ · สอบ test 15 ใบ
 - เก็บไว้ทำ: สอบ test ของ v8 รอบเดียว × 5 บรรยาย = งานแรกของเฟส 4 (มีคะแนน test ของฉบับฐาน)
+
+---
+
+# เฟส 4 (เริ่ม 1/12/2026 · Claude Code เครื่อง Aucas · ตาม RUN.md)
+
+## ตรวจเครื่องให้คะแนน (RUN.md ข้อ 1)
+- ใบจริง L01 → `skill/scripts/align.py` (fuzzy) → `cutsheet.py` → score = **98.9** ✅ (เกณฑ์ ~98.8)
+- ใบจริง L01 → `run_eval.py post` (หาคำกำกับตรงตัว · หาไม่เจอ 13/94 ใช้เวลาป้าย) → **96.7** · คือเพดานของทางที่ใช้ให้คะแนนทุกรอบ (r0–r9, t0, tF) จึงยังเทียบกันได้ ไม่แก้
+- ไฟล์: `runs/_chk/`
+
+## เครื่องมือเฟส 4
+- `scripts/mktask.py` + `runs/_prompt_tpl*.txt`: `{PY}` = python ที่รัน mktask (บน Windows `python` เปล่าอาจเป็นตัวหลอกของ Store)
+- `scripts/run_eval.py prep RUN SET [yt|ty]` — เลือกบทถอดซับ YouTube (เดิม) หรือ Typhoon (ข้อ C)
+- `scripts/p4.py` — วงจร v10: prep (ใส่ตัวอย่าง) · select auto|oracle · examples
+- `scripts/asr_import.py` — ผลถอดเสียง Typhoon → `words_ty.json` + `transcript_ty.txt`
+- `skill_v10/` — ดู `skill_v10/VERSION.md`
