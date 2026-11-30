@@ -17,3 +17,5 @@ __pycache__/
 *.log
 .env
 .env.*
+# สำเนาตัวอย่าง train ที่ p4.py prep ใส่ให้ (สร้างใหม่ได้)
+runs/*/job*/examples/

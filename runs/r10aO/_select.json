@@ -1,0 +1,274 @@
+{
+ "job1": {
+  "picked": [
+   "T1",
+   "T2",
+   "T3",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12",
+   "T15"
+  ],
+  "match": [
+   {
+    "topic": "T1",
+    "gt_clip": 5,
+    "overlap_s": 162
+   },
+   {
+    "topic": "T2",
+    "gt_clip": 7,
+    "overlap_s": 77
+   },
+   {
+    "topic": "T3",
+    "gt_clip": 3,
+    "overlap_s": 240
+   },
+   {
+    "topic": "T6",
+    "gt_clip": 6,
+    "overlap_s": 161
+   },
+   {
+    "topic": "T7",
+    "gt_clip": 4,
+    "overlap_s": 135
+   },
+   {
+    "topic": "T8",
+    "gt_clip": 10,
+    "overlap_s": 194
+   },
+   {
+    "topic": "T9",
+    "gt_clip": 9,
+    "overlap_s": 88
+   },
+   {
+    "topic": "T10",
+    "gt_clip": 8,
+    "overlap_s": 205
+   },
+   {
+    "topic": "T11",
+    "gt_clip": 1,
+    "overlap_s": 117
+   },
+   {
+    "topic": "T12",
+    "gt_clip": 2,
+    "overlap_s": 175
+   },
+   {
+    "topic": "T15",
+    "gt_clip": 12,
+    "overlap_s": 219
+   }
+  ],
+  "n_gt": 12,
+  "n_topics": 15
+ },
+ "job2": {
+  "picked": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T7",
+   "T12"
+  ],
+  "match": [
+   {
+    "topic": "T1",
+    "gt_clip": 6,
+    "overlap_s": 198
+   },
+   {
+    "topic": "T2",
+    "gt_clip": 5,
+    "overlap_s": 190
+   },
+   {
+    "topic": "T3",
+    "gt_clip": 4,
+    "overlap_s": 188
+   },
+   {
+    "topic": "T4",
+    "gt_clip": 7,
+    "overlap_s": 94
+   },
+   {
+    "topic": "T5",
+    "gt_clip": 2,
+    "overlap_s": 151
+   },
+   {
+    "topic": "T7",
+    "gt_clip": 1,
+    "overlap_s": 170
+   },
+   {
+    "topic": "T12",
+    "gt_clip": 3,
+    "overlap_s": 165
+   }
+  ],
+  "n_gt": 7,
+  "n_topics": 14
+ },
+ "job3": {
+  "picked": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T9",
+   "T12",
+   "T13",
+   "T14",
+   "T15"
+  ],
+  "match": [
+   {
+    "topic": "T1",
+    "gt_clip": 5,
+    "overlap_s": 219
+   },
+   {
+    "topic": "T2",
+    "gt_clip": 6,
+    "overlap_s": 171
+   },
+   {
+    "topic": "T3",
+    "gt_clip": 7,
+    "overlap_s": 126
+   },
+   {
+    "topic": "T4",
+    "gt_clip": 4,
+    "overlap_s": 71
+   },
+   {
+    "topic": "T5",
+    "gt_clip": 3,
+    "overlap_s": 94
+   },
+   {
+    "topic": "T6",
+    "gt_clip": 9,
+    "overlap_s": 127
+   },
+   {
+    "topic": "T7",
+    "gt_clip": 2,
+    "overlap_s": 119
+   },
+   {
+    "topic": "T9",
+    "gt_clip": 1,
+    "overlap_s": 135
+   },
+   {
+    "topic": "T12",
+    "gt_clip": 10,
+    "overlap_s": 136
+   },
+   {
+    "topic": "T13",
+    "gt_clip": 8,
+    "overlap_s": 48
+   },
+   {
+    "topic": "T14",
+    "gt_clip": 11,
+    "overlap_s": 114
+   },
+   {
+    "topic": "T15",
+    "gt_clip": 12,
+    "overlap_s": 36
+   }
+  ],
+  "n_gt": 12,
+  "n_topics": 15
+ },
+ "job4": {
+  "picked": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T7",
+   "T8",
+   "T9",
+   "T12",
+   "T13"
+  ],
+  "match": [
+   {
+    "topic": "T1",
+    "gt_clip": 3,
+    "overlap_s": 189
+   },
+   {
+    "topic": "T2",
+    "gt_clip": 6,
+    "overlap_s": 167
+   },
+   {
+    "topic": "T3",
+    "gt_clip": 9,
+    "overlap_s": 164
+   },
+   {
+    "topic": "T4",
+    "gt_clip": 7,
+    "overlap_s": 229
+   },
+   {
+    "topic": "T5",
+    "gt_clip": 10,
+    "overlap_s": 161
+   },
+   {
+    "topic": "T7",
+    "gt_clip": 2,
+    "overlap_s": 135
+   },
+   {
+    "topic": "T8",
+    "gt_clip": 8,
+    "overlap_s": 157
+   },
+   {
+    "topic": "T9",
+    "gt_clip": 5,
+    "overlap_s": 54
+   },
+   {
+    "topic": "T12",
+    "gt_clip": 1,
+    "overlap_s": 76
+   },
+   {
+    "topic": "T13",
+    "gt_clip": 4,
+    "overlap_s": 84
+   }
+  ],
+  "n_gt": 10,
+  "n_topics": 14
+ }
+}

@@ -218,3 +218,10 @@ L07 ดีขึ้นจริง (ท่อน 92 → 61) แต่ L07/L04 �
 - `scripts/p4.py` — วงจร v10: prep (ใส่ตัวอย่าง) · select auto|oracle · examples
 - `scripts/asr_import.py` — ผลถอดเสียง Typhoon → `words_ty.json` + `transcript_ty.txt`
 - `skill_v10/` — ดู `skill_v10/VERSION.md`
+
+## t4 · สอบ test ของ v8 (เฟส 4 ข้อ A · issue #1)
+| | overall | F1 | prec | rec | clipM | clipR | clipP | bound | order | nPred/nGT |
+|---|---|---|---|---|---|---|---|---|---|---|
+| test v8 | **47.6** | 52.9 | 45.5 | 63.5 | 32.6 | 58.5 | 49.7 | 35.3 | 89.2 | 10.2/8.8 |
+| L12 v8 | **41.5** | 48.7 | 37.3 | 70.1 | 24.9 | 40.0 | 33.3 | 33.6 | 79.2 | 12/10 |
+รายบรรยาย: L03 54.5 · L17 49.0 · L19 48.6 · L22 38.2 · L12 41.5 · (v6 test 48.8 · L12 38.6) · ไม่แก้ skill ตามผล

@@ -156,8 +156,11 @@ def select(run, mode):
     dst_run = run + {"auto": "A", "oracle": "O"}[mode]
     dst = rv.run_dir(dst_run); dst.mkdir(parents=True, exist_ok=True)
     (dst / "_map.json").write_text(json.dumps(m, indent=1), encoding="utf-8")
-    log = {}
+    old = dst / "_select.json"
+    log = json.loads(old.read_text(encoding="utf-8")) if old.exists() else {}
     for job, lid in m.items():
+        if (dst / job / "selected.json").exists():
+            continue          # ทำไปแล้ว — ไม่เขียนทับ (ผู้ทำใบตัดขั้น 2 อาจกำลังอ่านอยู่)
         if mode == "oracle" and lid in TEST:
             sys.exit("🔴 oracle ใช้กับ test ไม่ได้ (ต้องดูเฉลย)")
         tj = src / job / "topics.json"
