@@ -1,0 +1,28 @@
+{
+ "L01·final": {
+  "overall": 96.7,
+  "coverage_f1": 97.8,
+  "coverage_precision": 98.4,
+  "coverage_recall": 97.2,
+  "clip_match": 95.8,
+  "clip_recall_at_0.3": 100.0,
+  "clip_precision_at_0.3": 100.0,
+  "boundary_within_2s": 93.6,
+  "order": 100.0,
+  "n_pred_clips": 8,
+  "n_gt_clips": 8
+ },
+ "L01·contig": {
+  "overall": 33.1,
+  "coverage_f1": 57.0,
+  "coverage_precision": 57.2,
+  "coverage_recall": 56.9,
+  "clip_match": 39.7,
+  "clip_recall_at_0.3": 87.5,
+  "clip_precision_at_0.3": 87.5,
+  "boundary_within_2s": 1.1,
+  "order": 0.0,
+  "n_pred_clips": 8,
+  "n_gt_clips": 8
+ }
+}

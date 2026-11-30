@@ -3,7 +3,7 @@
 ## อ่านได้เฉพาะ
 - `{ROOT}\skill_p3\v9\SKILL.md` และไฟล์ใน `{ROOT}\skill_p3\v9\references\` — ทำตามนี้ (ฉบับทดลอง · ห้ามเปิด `{ROOT}\skill\SKILL.md` ตัวเดิม)
 - โฟลเดอร์งาน `{JOB}` : `transcript.txt` (บทถอดทั้งเรื่อง บรรทัดละ ~10 วิ ขึ้นต้นด้วยเวลา [นาที.วินาที]) · `words_yt.json` (เวลารายคำ)
-  ดูเวลารายคำช่วงสั้นๆ: `python {ROOT}\skill\scripts\show.py {JOB}\words_yt.json 27.00 28.10`
+  ดูเวลารายคำช่วงสั้นๆ: `{PY} {ROOT}\skill\scripts\show.py {JOB}\words_yt.json 27.00 28.10`
 
 🔴 **ห้ามเปิดไฟล์อื่นทั้งหมด** โดยเฉพาะ `{ROOT}\cutsheets.json` · `{ROOT}\lectures\` · `{ROOT}\analysis\` · `{ROOT}\style_guide.md` · `{ROOT}\stats*.json` · `{ROOT}\iterations.md` · `{ROOT}\raw_emails\` · โฟลเดอร์อื่นใน `{ROOT}\runs\` · `_map.json` · `_sealed.json` · `runs\t0\` · `runs\tF\` · `HANDOFF.md` · `docs\` · `clips\` · `knowledge\atoms\clips.md` · `knowledge\clip-criteria.md` · Gmail — ถึง SKILL.md จะชี้ไปก็ห้าม (มีเฉลยอยู่)
 🔴 ข้ามขั้นโหลดเสียง ถอดเสียง render ตรวจเสียง A/B และบันทึก feedback — ห้ามรัน fetch.py transcribe.py render.py verify_joints.py ab.py align.py env.py หรือ whisper (เครื่องหน่วยความจำน้อย) · สคริปต์ที่รันได้มีแค่ show.py
