@@ -1,0 +1,1547 @@
+{
+ "id": "L16",
+ "lecture_topic": "เส้นทางสู่ความใกล้ชิดกับอัลลอฮฺ: อิบาดะฮฺที่เพิ่มพูนและการปฏิบัติตามอัลกุรอาน (บางมด) + ช่วงถาม–ตอบ",
+ "clips": [
+  {
+   "clip_no": 1,
+   "title": "เพื่อนแท้ต้องชวนเพื่อนกลับมาหาศาสนา",
+   "question": "ทำไมเราต้องเอาศาสนาไปบอกเพื่อนมุสลิมที่ไม่เคร่ง และเริ่มทำได้อย่างไรวันนี้",
+   "opening": {
+    "type": "claim",
+    "seg": 1,
+    "from": "early",
+    "quote": "พวกเราแต่ละคนจะมีเพื่อนที่ไม่เคร่งครัดศาสนา พวกเรานี่แหละต้องทำหน้าที่"
+   },
+   "closing": {
+    "type": "call_to_action",
+    "seg": 8,
+    "from": "early",
+    "quote": "มอบการบ้านเลย ให้ทุกคนไปทำ คุณได้ผลบุญ พวกเราได้ผลบุญ"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "open"
+    },
+    {
+     "n": 2,
+     "function": "argument"
+    },
+    {
+     "n": 3,
+     "function": "argument"
+    },
+    {
+     "n": 4,
+     "function": "bridge"
+    },
+    {
+     "n": 5,
+     "function": "argument"
+    },
+    {
+     "n": 6,
+     "function": "explain"
+    },
+    {
+     "n": 7,
+     "function": "explain"
+    },
+    {
+     "n": 8,
+     "function": "close"
+    }
+   ],
+   "joints": [
+    {
+     "n": 1,
+     "dropped": "คุยกันได้สารพัด (ครั้งแรก) + เรารู้ว่าเกิดมาทำไม แต่เพื่อนไม่รู้ ไม่มั่นใจ ลองวิเคราะห์ดู",
+     "drop_reason": [
+      "repeat",
+      "unnecessary"
+     ],
+     "adds": "ตั้งคำถาม ทำไมไม่ห่วงเพื่อน → ต้องเอาศาสนาไปบอก",
+     "relation": "continue",
+     "deixis": {
+      "word": "เรานี่",
+      "same_referent": true,
+      "note": "ยังหมายถึงตัวเราที่เป็นเพื่อนกับเขา"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 2,
+     "dropped": "เรามีของดีที่สุดแล้ว คือการรู้ศาสนาเพื่อไปสวรรค์ ไม่มีอะไรดีกว่านี้",
+     "drop_reason": [
+      "unnecessary"
+     ],
+     "adds": "ถ้ารักเพื่อนอย่าเกรงใจ เพื่อนแท้ต้องหาวิธีบอก คนกลับมาเพราะเพื่อน",
+     "relation": "continue",
+     "deixis": {
+      "word": "คือ",
+      "same_referent": true,
+      "note": "คำขึ้นต้นลอยๆ ไม่ชี้กลับ"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 3,
+     "dropped": "เราไม่ได้เริ่มจากเคร่ง ครอบครัวไม่เคร่ง ละเลยคำสั่ง ลองถามที่มาตัวเอง",
+     "drop_reason": [
+      "unnecessary",
+      "repeat"
+     ],
+     "adds": "ผมเตือนลูกศิษย์ให้นึกถึงที่มาของตัวเองเสมอ (ย่อความเดียวกันให้สั้น)",
+     "relation": "new_point",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 4,
+     "dropped": "กว่าจะได้มานั่งใกล้ชิดผม มาเคร่ง ได้เรียนแนวทางนู่น",
+     "drop_reason": [
+      "repeat"
+     ],
+     "adds": "กว่าจะมาถึงจุดนี้ นึกย้อนแล้วจะเห็นเพื่อนเป็นเหมือนเราเมื่อก่อน → รับไม้ต่อ",
+     "relation": "continue",
+     "deixis": {
+      "word": "จุดนี้",
+      "same_referent": true,
+      "note": "หัวท่อน 5 อาจติดเศษ 'นี่นั่นอะไรต่ออะไร' จากส่วนที่ตัด"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 5,
+     "dropped": "ถ้าไม่ช่วยกันยาก; อยากให้เพื่อนเป็นเหมือนเราไหม ถามใจ; สไตล์ผมบรรยายแล้วต้องลุกไปทำได้เลย",
+     "drop_reason": [
+      "repeat",
+      "live_audience",
+      "unnecessary"
+     ],
+     "adds": "ขั้นแรกที่ทำได้เลย จดชื่อเพื่อน 5 คน ถามตัวเองว่าอยากให้เขาเป็นเหมือนเราไหม",
+     "relation": "cause_effect",
+     "deixis": {
+      "word": "เพราะฉะนั้น",
+      "same_referent": true,
+      "note": "'ที่ทำได้เลย' เดิมรับกับ 'สไตล์ผมทำได้เลย' ที่ตัดทิ้ง แต่ต่อกับ 'ต้องไปทำกันทุกคน' ก็ยังได้ความ"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 6,
+     "dropped": "มันไม่มาฟังอาจารย์ กูก็บรรยายให้มึงฟังเอง (ภาษาเพื่อน หยาบ) อย่าบอกว่าจะบรรยาย",
+     "drop_reason": [
+      "unnecessary"
+     ],
+     "adds": "วิธีพูด: ชวนกินข้าวกินชา วางแผนทีละคน เตรียมเรื่อง + อัลลอฮฺจะสอบสวน",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ส่วนที่ตัดใช้คำหยาบ กู/มึง น่าจะเป็นเหตุหลัก [สันนิษฐาน]"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 7,
+     "dropped": "อัลลอฮฺสอบสวน เพื่อนดึงคุณขึ้นจากเหว ทำไมไม่ดึงเพื่อนต่อ ตายในหลุมไฟจะขึ้นมา",
+     "drop_reason": [
+      "repeat",
+      "unnecessary"
+     ],
+     "adds": "ฉะนั้นฝากไว้ มอบการบ้าน ทุกคนได้ผลบุญ",
+     "relation": "conclusion",
+     "deixis": {
+      "word": "ฉะนั้น",
+      "same_referent": true,
+      "note": "สรุปจากท่อน 7 ที่จบด้วยคำเตือนว่าอัลลอฮฺสอบสวน"
+     },
+     "arabic": "none"
+    }
+   ]
+  },
+  {
+   "clip_no": 2,
+   "title": "ทำดีได้ทุกคืนแล้ว จะรักษาไปถึงวันตายอย่างไร",
+   "question": "ทำไมคนที่ละหมาดตะฮัจญุดได้ทุกคืนยังหลุดได้ (ช่องว่างเวลาทำให้ใจแข็ง) และต้องเตรียมตัวอย่างไร",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "early",
+    "quote": "ใกล้ชิดต่ออัลลอฮฺเนี่ยไปถึงเวลาไหน ตั้งคำถามได้หลายคำถาม"
+   },
+   "closing": {
+    "type": "call_to_action",
+    "seg": 20,
+    "from": "middle",
+    "quote": "บรรยากาศแบบเนี้ย รักษามันให้ดีต่อไป"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "open"
+    },
+    {
+     "n": 2,
+     "function": "question"
+    },
+    {
+     "n": 3,
+     "function": "explain"
+    },
+    {
+     "n": 4,
+     "function": "argument"
+    },
+    {
+     "n": 5,
+     "function": "text"
+    },
+    {
+     "n": 6,
+     "function": "text"
+    },
+    {
+     "n": 7,
+     "function": "text"
+    },
+    {
+     "n": 8,
+     "function": "text"
+    },
+    {
+     "n": 9,
+     "function": "text"
+    },
+    {
+     "n": 10,
+     "function": "explain"
+    },
+    {
+     "n": 11,
+     "function": "explain"
+    },
+    {
+     "n": 12,
+     "function": "bridge"
+    },
+    {
+     "n": 13,
+     "function": "explain"
+    },
+    {
+     "n": 14,
+     "function": "explain"
+    },
+    {
+     "n": 15,
+     "function": "question"
+    },
+    {
+     "n": 16,
+     "function": "explain"
+    },
+    {
+     "n": 17,
+     "function": "question"
+    },
+    {
+     "n": 18,
+     "function": "question"
+    },
+    {
+     "n": 19,
+     "function": "example"
+    },
+    {
+     "n": 20,
+     "function": "close"
+    }
+   ],
+   "joints": [
+    {
+     "n": 1,
+     "dropped": "ข้าม 1:45 — เขาฝึกเอาชนะตัวเอง ยก 29:69 ดิ้นรน จนตะฮัจญุดได้ทุกคืน 20-30 นาที",
+     "drop_reason": [
+      "off_topic",
+      "unnecessary"
+     ],
+     "adds": "แคบคำถามลง: จะละหมาดตะฮัจญุดไปถึงวันไหน",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "dropped_both"
+    },
+    {
+     "n": 2,
+     "dropped": "ผมชอบตั้งคำถามเพราะได้จากกุรอาน กุรอานตั้งคำถามมาก; ถามซ้ำ ตอบหน่อยได้ไหม",
+     "drop_reason": [
+      "off_topic",
+      "repeat",
+      "live_audience"
+     ],
+     "adds": "คนที่สู้มาเยอะ ตอบได้ไม่ยาก",
+     "relation": "question_answer",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 3,
+     "dropped": "เขารู้ตัวว่าละหมาดทำไม ยืนทำไมยามดึกตีสามตีสี่",
+     "drop_reason": [
+      "repeat"
+     ],
+     "adds": "ตอบ: ถึงวันตาย จะหยุดทำไม ทิ้งช่วงแล้วกลับที่เดิม อัลลอฮฺบอกในกุรอาน",
+     "relation": "repetition_merge",
+     "deixis": {
+      "word": "เขา",
+      "same_referent": true,
+      "note": "คนที่ตะฮัจญุดได้ทุกคืน"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 4,
+     "dropped": "ข้าม 6:09 — ความนานตัวดี ตัวอย่างหญิงคลุมหน้า 10 ล้าน เรื่องพี่น้องรับอิสลาม ทิ้งละหมาด 2 เดือน บอกเลขซูเราะฮฺ",
+     "drop_reason": [
+      "off_topic",
+      "unnecessary",
+      "source_detail"
+     ],
+     "adds": "ตัวบท: อัลลอฮฺกล่าวว่า ยังไม่ถึงเวลาอีกหรือ",
+     "relation": "claim_evidence",
+     "deixis": {
+      "word": "อัลลอฮฺกล่าวว่า",
+      "same_referent": true,
+      "note": "ท้ายท่อน 4 'อัลลอฮฺบอกในกุรอานนี่' ส่งเข้าตัวบทตรง แม้ข้ามไป 6 นาที"
+     },
+     "arabic": "unclear"
+    },
+    {
+     "n": 5,
+     "dropped": "กุรอานตั้งคำถามแล้ว เห็นไหม อ่านไม่สังเกตไม่ได้อะไร; 'อะลัม ยะอ์นิ' ยังไม่ถึงเวลาอีกหรือ (ซ้ำ)",
+     "drop_reason": [
+      "off_topic",
+      "repeat",
+      "arabic_only"
+     ],
+     "adds": "สำหรับบรรดาผู้ศรัทธา",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "translation_only"
+    },
+    {
+     "n": 6,
+     "dropped": "(ศรัทธา) อัลลอฮฺพูดกับผู้ศรัทธานะ ยังไม่ถึงเวลาอีก สำหรับบรรดาผู้ศรัทธาที่ (ทวนซ้ำ)",
+     "drop_reason": [
+      "repeat"
+     ],
+     "adds": "ที่หัวใจนอบน้อมต่อการรำลึก ... อย่าเป็นเหมือนยิว คริสต์",
+     "relation": "repetition_merge",
+     "deixis": {
+      "word": "ที่",
+      "same_referent": true,
+      "note": "'ที่' ต่อกับ 'บรรดาผู้ศรัทธา' ท้ายท่อน 6 · ได้ยินท้าย 6 แค่ 'บรรดาผู้' อาจเฉือน 'ศรัทธา' ต้องฟัง"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 7,
+     "dropped": "อย่าเป็นแบบพวกเขา คือยิว คริสต์ ประชาชาตินบีอีซา มูซา หมายความว่าไง (อธิบายซ้ำ)",
+     "drop_reason": [
+      "repeat",
+      "unnecessary"
+     ],
+     "adds": "ท่อนสำคัญ: ช่วงเวลาเนิ่นนาน ใจจึงแข็งกระด้าง ส่วนมากฝ่าฝืน",
+     "relation": "continue",
+     "deixis": {
+      "word": "ท่อนนี้/เนี่ย",
+      "same_referent": true,
+      "note": "ชี้ไปข้างหน้า (ประโยคถัดไปของตัวบท) จึงไม่หลุด"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 8,
+     "dropped": "ข้าม 1:54 — อุลามาอ์/ต้องดูตัฟซีร อ่านเองงง; ผมเน้นท่อนเนิ่นนาน; (34.12–34.46 เก็บไว้ใช้ถัดไป)",
+     "drop_reason": [
+      "unnecessary",
+      "source_detail",
+      "reorder"
+     ],
+     "adds": "อ้างที่มา: ซูเราะฮฺอัลหะดีด ที่ 57 อายะฮฺที่ 16",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท้ายท่อน 8 ได้ยิน 'ฝืนอุล' ติดเศษ 'อุลามาอ์'"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 9,
+     "dropped": "ถอยหลัง 37 วิ (ไม่ทิ้ง ย้ายลำดับ: เลขอายะฮฺมาก่อนคำอธิบาย)",
+     "drop_reason": [
+      "reorder"
+     ],
+     "adds": "โองการที่ยกบ่งชี้ ช่วงเวลายาวนานห่างบรรยากาศเพิ่มอีหม่าน = สาเหตุ",
+     "relation": "continue",
+     "deixis": {
+      "word": "โองการที่ยกไปเมื่อสักครู่",
+      "same_referent": true,
+      "note": "ในคลิปเพิ่งอ้างเลขอายะฮฺท่อน 9 จึงยิ่งตรง · ท้ายท่อน 9 ได้ยิน 'อายะห์ที่' เลข 16 อาจหลุด ต้องฟัง"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 10,
+     "dropped": "คำว่าเหตุปัจจัยคุ้นๆ ไหม มีบ่อยใน TikTok YouTube; เป็นเหตุปัจจัย (ซ้ำ)",
+     "drop_reason": [
+      "off_topic",
+      "repeat"
+     ],
+     "adds": "ทำให้อีหม่านอ่อนแอ (ปิดประโยค)",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท้ายท่อน 10 ได้ยิน 'คุ้นๆมั้ยเวลา' อาจติดมา"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 11,
+     "dropped": "เอาใหม่นะ: 57:16 ช่วงยาวนาน... ทำให้อีหม่านอ่อนแอ จำไว้ (พูดรอบสองทั้งชุด)",
+     "drop_reason": [
+      "repeat"
+     ],
+     "adds": "เพราะฉะนั้นถ้าเราอยู่ในบรรยากาศ...",
+     "relation": "conclusion",
+     "deixis": {
+      "word": "เพราะฉะนั้น",
+      "same_referent": true,
+      "note": ""
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 12,
+     "dropped": "ศัพท์อาหรับ 'อัลอัจวาอ์ อัลอีมานียะฮฺ'",
+     "drop_reason": [
+      "arabic_only"
+     ],
+     "adds": "บรรยากาศเพิ่มอีหม่าน อย่าหลุด คนฉลาดคบคนที่ทำให้อีหม่านเพิ่ม",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 13 ได้ยิน 'อีมา' เศษศัพท์อาหรับ"
+     },
+     "arabic": "translation_only"
+    },
+    {
+     "n": 13,
+     "dropped": "ข้าม 5:09 — เรื่องลูกศิษย์ 5 คนมาบ้าน ตั้งคำถาม 3 ปัจจัยหลัก (งาน ที่อยู่ แต่งงาน)",
+     "drop_reason": [
+      "unnecessary",
+      "repeat"
+     ],
+     "adds": "อัลลอฮฺบอกเอง ช่องว่างเวลาทำให้ใจตายด้าน",
+     "relation": "claim_evidence",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 14,
+     "dropped": "ข้าม 1:49 — ชั่วโมงเดียวไม่พอ ต้องมีคนไกด์ สไตล์ผมรูปธรรม (+ประโยคการบ้านที่ย้ายไปท่อน 16)",
+     "drop_reason": [
+      "live_audience",
+      "repeat",
+      "reorder"
+     ],
+     "adds": "ไปลิสต์ มีกี่เหตุปัจจัยที่ทำให้อีหม่านมั่นคง",
+     "relation": "conclusion",
+     "deixis": {
+      "word": "เพราะฉะนั้น",
+      "same_referent": true,
+      "note": ""
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 15,
+     "dropped": "ถอยหลัง 31 วิ (ไม่ทิ้ง ย้ายลำดับ: คำถามมาก่อน กรอบ 'การบ้าน' ตามหลัง)",
+     "drop_reason": [
+      "reorder"
+     ],
+     "adds": "ไปทำการบ้าน โปรเจคอาคิเราะฮฺ ใหญ่กว่าโปรเจคมหาวิทยาลัย",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 16 ได้ยิน 'เลยนะครับ' เศษจาก 'ทำได้เลย'"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 16,
+     "dropped": "ข้าม 11:19 — สูตรสำเร็จ 3 ข้อ + เรื่องสลัฟ 40 ปี (ใช้เป็นคลิป 3, 4) + 'เวลาเหลือ 6 นาที'",
+     "drop_reason": [
+      "off_topic"
+     ],
+     "adds": "ไปทำการบ้าน มีอะไรบ้าง ขอ 3 ข้อเหตุปัจจัยที่ขาดไม่ได้",
+     "relation": "repetition_merge",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท้ายท่อน 16 ตัดกลางคำ (0.0 วิ -8.2 dB)"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 17,
+     "dropped": "ต้องตอบคำถาม หลุดสภาพแล้วแก๊ปอันตราย ผมถามลูกศิษย์ว่ามีกี่เหตุปัจจัย (ซ้ำ)",
+     "drop_reason": [
+      "repeat"
+     ],
+     "adds": "ในอนาคตเหตุปัจจัยเหล่านี้จะหลุดไหม ชีวิตยังไม่นิ่ง",
+     "relation": "continue",
+     "deixis": {
+      "word": "เหตุปัจจัยเหล่านี้",
+      "same_referent": true,
+      "note": "3 ข้อในท่อน 17"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 18,
+     "dropped": "ข้าม 1:31 — เรียนจบกลับต่างจังหวัดอยู่กับพ่อแม่กาฟิร มุสลิมใหม่ไม่เสียดายหรือ",
+     "drop_reason": [
+      "dup_example",
+      "unnecessary"
+     ],
+     "adds": "ตัวอย่างลูกศิษย์ไปทำงานชลบุรี ไม่มีญะมาอะฮฺ",
+     "relation": "example_after_claim",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 19 ได้ยิน 'เรามี' เศษหน้า"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 19,
+     "dropped": "ข้าม 2:10 — ซาอุฯ ยังดี บ้านเราหายาก; ค่อยๆ หลุดไม่รู้ตัว ดึงกลับยาก",
+     "drop_reason": [
+      "unnecessary",
+      "repeat"
+     ],
+     "adds": "คนฉลาดวางแผนล่วงหน้า ใครชีวิตนิ่งแล้วขอบคุณอัลลอฮฺ รักษาไว้",
+     "relation": "conclusion",
+     "deixis": {
+      "word": "เพราะฉะนั้น",
+      "same_referent": true,
+      "note": ""
+     },
+     "arabic": "none"
+    }
+   ]
+  },
+  {
+   "clip_no": 3,
+   "title": "สูตรความสำเร็จ 3 ข้อจากอัลกุรอาน",
+   "question": "อยากทำความดีให้สำเร็จ (เช่น ตะฮัจญุดทุกคืน) ต้องทำอะไรบ้าง",
+   "opening": {
+    "type": "claim",
+    "seg": 1,
+    "from": "middle",
+    "quote": "สูตรความสำเร็จ จำเอาไว้เลยนะ หนึ่ง คืออัลลอฮฺช่วย"
+   },
+   "closing": {
+    "type": "evidence",
+    "seg": 10,
+    "from": "middle",
+    "quote": "ซูเราะฮฺที่ 16 อายะฮฺที่ 43 ... ถามผู้รู้ถ้าไม่รู้"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "open"
+    },
+    {
+     "n": 2,
+     "function": "explain"
+    },
+    {
+     "n": 3,
+     "function": "explain"
+    },
+    {
+     "n": 4,
+     "function": "text"
+    },
+    {
+     "n": 5,
+     "function": "text"
+    },
+    {
+     "n": 6,
+     "function": "text"
+    },
+    {
+     "n": 7,
+     "function": "text"
+    },
+    {
+     "n": 8,
+     "function": "text"
+    },
+    {
+     "n": 9,
+     "function": "explain"
+    },
+    {
+     "n": 10,
+     "function": "text"
+    }
+   ],
+   "joints": [
+    {
+     "n": 1,
+     "dropped": "ถอยหลัง 10 วิ (ไม่ทิ้ง ย้ายลำดับ: หัวข้อ 'สูตร' ขึ้นก่อน คำย้ำ 'สำคัญสุด' ตามหลัง)",
+     "drop_reason": [
+      "reorder"
+     ],
+     "adds": "อัลลอฮฺช่วยเหลือสำคัญสุด",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 2 ตัดกลางคำ · ท้ายท่อน 2 ได้ยินถึง 'สำคัญ' คำว่า 'สุด' อาจหลุด"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 2,
+     "dropped": "สูตรข้อ 1 (ซ้ำ); ทำอะไรไม่บาป; 3 สูตรจากกุรอาน ไม่ใช่ไลฟ์โค้ชกาฟิร; โปรเจคอาคิเราะฮฺ",
+     "drop_reason": [
+      "repeat",
+      "unnecessary"
+     ],
+     "adds": "ถ้าอัลลอฮฺไม่ช่วย ไม่มีใครช่วยได้",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 3 ตัดกลางคำ (0.0 วิ)"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 3,
+     "dropped": "เลขซูเราะฮฺ 3:160 สองรอบ 'จดไปเลย' นี่คือสูตรข้อ 1 (เลขย้ายไปท่อน 8)",
+     "drop_reason": [
+      "source_detail",
+      "repeat"
+     ],
+     "adds": "ตัวบทอาหรับ 3:160",
+     "relation": "claim_evidence",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "kept_with_translation"
+    },
+    {
+     "n": 4,
+     "dropped": "4 วิ บทถอดได้แค่ 'ว่า' — น่าจะเป็นตัวบทอาหรับที่เหลือ [สันนิษฐาน]",
+     "drop_reason": [
+      "arabic_only"
+     ],
+     "adds": "คำแปล: หากอัลลอฮฺช่วยเจ้า ไม่มีใครเอาชนะเจ้าได้",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท่อน 4 ติดธงหาคำกำกับไม่เจอ"
+     },
+     "arabic": "unclear"
+    },
+    {
+     "n": 5,
+     "dropped": "3 วิ บทถอดว่าง (เงียบ/อาหรับ)",
+     "drop_reason": [
+      "pause",
+      "arabic_only"
+     ],
+     "adds": "ตัวบท 'วะอิน ยัคซุลกุม' + คำแปล ถ้าอัลลอฮฺทอดทิ้ง ใครจะช่วย",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท้ายท่อน 5 ตัดกลางคำ (0.0 วิ -5.6 dB)"
+     },
+     "arabic": "unclear"
+    },
+    {
+     "n": 6,
+     "dropped": "คำแปลรอบสอง ถ้าอัลลอฮฺทอดทิ้งเจ้า ใครจะช่วยหลังจากพระองค์ (ซ้ำ)",
+     "drop_reason": [
+      "repeat"
+     ],
+     "adds": "ตัวบท 'วะอะลัลลอฮฺ...' + คำแปล ผู้ศรัทธาจงมอบหมายเถิด",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "kept_with_translation"
+    },
+    {
+     "n": 7,
+     "dropped": "คำว่า 'เพราะฉะนั้น'",
+     "drop_reason": [
+      "unnecessary"
+     ],
+     "adds": "อ้างที่มา 3:160 = สูตรข้อที่ 1",
+     "relation": "conclusion",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 8,
+     "dropped": "ทำตัวอย่างไรให้อัลลอฮฺช่วย มีรายละเอียด เวลาไม่พอ เอาโครงไปก่อน",
+     "drop_reason": [
+      "live_audience",
+      "unnecessary"
+     ],
+     "adds": "สูตรข้อ 2 ดิ้นรน (29:69) และข้อ 3 ถามผู้รู้",
+     "relation": "new_point",
+     "deixis": {
+      "word": "สอง",
+      "same_referent": true,
+      "note": "ลำดับเลขต่อจากข้อ 1 · แต่ในท่อน 9 มี 'ที่ยกไปตะกี้ 29:69' ชี้ไปตอน 21.14 ที่ไม่อยู่ในคลิป"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 9,
+     "dropped": "ตัวอย่าง: เห็นคนตะฮัจญุดทุกคืนไปถามเขา คนฉลาดถามคนที่บรรลุแล้ว ต้องอยากก่อน",
+     "drop_reason": [
+      "unnecessary"
+     ],
+     "adds": "ตัวบท 16:43 / 21:7 ถามผู้รู้ถ้าไม่รู้",
+     "relation": "claim_evidence",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท่อน 10 ติดธงหาคำกำกับไม่เจอ"
+     },
+     "arabic": "kept_with_translation"
+    }
+   ]
+  },
+  {
+   "clip_no": 4,
+   "title": "สลัฟฝืนใจ 40 ปี กว่าอิบาดะฮฺจะหอมหวาน",
+   "question": "ทำไมอิบาดะฮฺยังรู้สึกฝืน และคนยุคสลัฟต้องสู้กับตัวเองนานแค่ไหน",
+   "opening": {
+    "type": "evidence_intro",
+    "seg": 1,
+    "from": "middle",
+    "quote": "มุฮัมมัด อิบนุ อัลมุนกะดิร ปราชญ์ยุคสลัฟ กล่าวว่าไง"
+   },
+   "closing": {
+    "type": "punchline",
+    "seg": 1,
+    "from": "middle",
+    "quote": "เห็นไหม ยุคนู้นเค้าสู้กันแบบนี้"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "story"
+    }
+   ],
+   "joints": []
+  },
+  {
+   "clip_no": 5,
+   "title": "บาป 3 ด่าน ทำไมต้องรู้จักบาปก่อน",
+   "question": "บาปแบ่งเป็นกี่ระดับ และทำไมมุสลิมทุกคนต้องเรียนเรื่องบาป",
+   "opening": {
+    "type": "claim",
+    "seg": 1,
+    "from": "middle",
+    "quote": "สิ่งหนึ่งที่ทำให้เราออกห่างจากความเมตตาของอัลลอฮฺ ก็คือบาป"
+   },
+   "closing": {
+    "type": "call_to_action",
+    "seg": 11,
+    "from": "middle",
+    "quote": "ถ้าเราไม่รู้ เราจะถอนตัวเองได้อย่างไร ฝากไว้"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "open"
+    },
+    {
+     "n": 2,
+     "function": "argument"
+    },
+    {
+     "n": 3,
+     "function": "explain"
+    },
+    {
+     "n": 4,
+     "function": "explain"
+    },
+    {
+     "n": 5,
+     "function": "definition"
+    },
+    {
+     "n": 6,
+     "function": "definition"
+    },
+    {
+     "n": 7,
+     "function": "definition"
+    },
+    {
+     "n": 8,
+     "function": "explain"
+    },
+    {
+     "n": 9,
+     "function": "explain"
+    },
+    {
+     "n": 10,
+     "function": "bridge"
+    },
+    {
+     "n": 11,
+     "function": "close"
+    }
+   ],
+   "joints": [
+    {
+     "n": 1,
+     "dropped": "ออกห่างความเมตตา = ออกห่างทางไปสวรรค์โดยปริยาย",
+     "drop_reason": [
+      "unnecessary",
+      "repeat"
+     ],
+     "adds": "เพราะฉะนั้นเรียนรู้บาปเป็นฟัรฎูอีน",
+     "relation": "conclusion",
+     "deixis": {
+      "word": "เพราะฉะนั้น",
+      "same_referent": true,
+      "note": ""
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 2,
+     "dropped": "เรียนรู้โครงของบาป ภาพรวมก่อน รายละเอียดจะง่าย",
+     "drop_reason": [
+      "unnecessary"
+     ],
+     "adds": "ผมจึงเขียนหนังสือ 3 ด่าน ปกป้องตนจากไฟนรก",
+     "relation": "cause_effect",
+     "deixis": {
+      "word": "จึง",
+      "same_referent": true,
+      "note": "หัวท่อน 3 ได้ยิน 'แบบไหนยังไง' เศษหน้า"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 3,
+     "dropped": "อย่างเป็นรูปธรรม (ซ้ำ); ใครไม่มีไปหาที่ชมรม ชมรมมีเล่ม",
+     "drop_reason": [
+      "repeat",
+      "live_audience"
+     ],
+     "adds": "ลองไปอ่าน ตรวจสอบตัวเองว่าทำบาปแบบไหน",
+     "relation": "continue",
+     "deixis": {
+      "word": "เนี้ย",
+      "same_referent": true,
+      "note": "เศษ 'เล่มเนี้ย' — ในคลิปยังชี้หนังสือที่ท่อน 3 พูดถึง"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 4,
+     "dropped": "ขาดละหมาด 1 เวลาบาปขนาดไหน (ตัวอย่างนี้กลับมาท่อน 7)",
+     "drop_reason": [
+      "dup_example",
+      "unnecessary"
+     ],
+     "adds": "บาปทำให้ตกอยู่ในกี่สภาพ ด่าน 1 ตกศาสนา ด่าน 2 หลงผิด",
+     "relation": "new_point",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 5,
+     "dropped": "ปฏิเสธไม่ได้ต้องเรียนรู้; ด่าน 2 เรียนตามระดับ; ต้องเดินหน้า อย่า...",
+     "drop_reason": [
+      "unnecessary"
+     ],
+     "adds": "ด่าน 3 บาปทั่วไป แยกเล็ก/ใหญ่",
+     "relation": "continue",
+     "deixis": {
+      "word": "แล้วก็",
+      "same_referent": true,
+      "note": "หัวท่อน 6 ได้ยิน 'ถอยหลัง' เศษจาก 'อย่าถอยหลัง'"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 6,
+     "dropped": "ข้าม 70:33 — ตัวอย่างขาดละหมาด/ฆ่าคน (รอบแรก) ที่เหลือของชารีฟ + บรรยายของ อ.อนันทั้งหมด",
+     "drop_reason": [
+      "repeat",
+      "other_speaker",
+      "off_topic"
+     ],
+     "adds": "บาปใหญ่ก็ไม่เท่ากัน ขาดละหมาด ลักขโมย ฆ่าคน (รอบช่วงถาม–ตอบ)",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 7 ตัดกลางคำ ได้ยิน 'เล็กบาปใหญ่' ซ้ำกับท้ายท่อน 6"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 7,
+     "dropped": "เรียนรู้สุดความสามารถ ไม่รู้บาปขวางทางใกล้ชิด ฟัรฎูทำ/ไม่ทำ แล้วสุนัต",
+     "drop_reason": [
+      "off_topic",
+      "unnecessary"
+     ],
+     "adds": "ใครยังทำบาป ตรวจตัวเอง บาปใหญ่ต้องเลิกด่วน",
+     "relation": "new_point",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท้ายท่อน 7 ได้ยิน 'ต้องเรียน' คำ 'รู้' อาจหลุด"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 8,
+     "dropped": "ต้องถามตัวเอง ตรวจตัวเองว่าบาปใหญ่ประเภทไหน (ซ้ำ)",
+     "drop_reason": [
+      "repeat"
+     ],
+     "adds": "แต่ถ้าบาปเล็ก ปกปิด เลิกให้ได้ ความดีลบบาปเล็ก",
+     "relation": "contrast",
+     "deixis": {
+      "word": "แต่ถ้า",
+      "same_referent": true,
+      "note": "หัวท่อน 9 ได้ยิน 'ไหน' ซ้ำกับท้ายท่อน 8"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 9,
+     "dropped": "ถอยหลัง 71:48 (ย้ายลำดับ: เอาประโยคฝากหนังสือจากตอนต้นมาปิด)",
+     "drop_reason": [
+      "reorder"
+     ],
+     "adds": "เพราะฉะนั้นฝากหนังสือบาป 3 ด่าน",
+     "relation": "conclusion",
+     "deixis": {
+      "word": "หนังสือเล่มนี้",
+      "same_referent": true,
+      "note": "ชี้หนังสือในมือ/ท่อน 3 · หัวท่อน 10 ได้ยิน 'ใกล้ตัวอ่ะ' เศษหน้า"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 10,
+     "dropped": "ใครไม่มีติดต่อชมรม ไปหาซื้อ (หัวเราะ) ชมรม...",
+     "drop_reason": [
+      "live_audience",
+      "source_detail"
+     ],
+     "adds": "หนังสือเล่มเล็กแต่สำคัญ ปูพื้นเรื่องบาป ตรวจตัวเองได้",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 11 ได้ยิน 'อยู่นะครับ' เศษหน้า"
+     },
+     "arabic": "none"
+    }
+   ]
+  },
+  {
+   "clip_no": 6,
+   "title": "อยากอยู่ใกล้ท่านนบีในสวรรค์ ให้สุญูดมากๆ",
+   "question": "ถ้าอยากอยู่ใกล้ท่านนบีในสวรรค์ต้องทำอย่างไร",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ถ้าอยากใกล้ชิดท่านนบีในสวรรค์ต้องทำอย่างไร"
+   },
+   "closing": {
+    "type": "call_to_action",
+    "seg": 6,
+    "from": "qa",
+    "quote": "ต้องไปแข่งทำสุนัตกัน ละหมาดสุนัตเยอะๆ เก็บให้หมด"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "open"
+    },
+    {
+     "n": 2,
+     "function": "text"
+    },
+    {
+     "n": 3,
+     "function": "explain"
+    },
+    {
+     "n": 4,
+     "function": "explain"
+    },
+    {
+     "n": 5,
+     "function": "explain"
+    },
+    {
+     "n": 6,
+     "function": "close"
+    }
+   ],
+   "joints": [
+    {
+     "n": 1,
+     "dropped": "นบีบอก...รักจะอยู่กับนบีในสวรรค์ แต่ประมาณนี้ จำไม่ได้เป๊ะ",
+     "drop_reason": [
+      "repeat",
+      "unnecessary"
+     ],
+     "adds": "เนื้อหะดีษ: ซอฮาบะฮฺถาม นบีตอบให้สุญูดมากๆ",
+     "relation": "continue",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 2 ตัดกลางคำ"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 2,
+     "dropped": "ถามนบี นบีตอบสุญูดมาก (ซ้ำ); ไม่ใช่ลงสุญูดเฉยๆ ต้องดูอุลามาอ์ สลัฟ",
+     "drop_reason": [
+      "repeat",
+      "unnecessary"
+     ],
+     "adds": "หมายความว่าละหมาดมาก = ละหมาดสุนัต เพราะฟัรฎูมีแค่ 5",
+     "relation": "continue",
+     "deixis": {
+      "word": "หมายความว่า",
+      "same_referent": true,
+      "note": "ยังอธิบาย 'สุญูดมากๆ' ท้ายท่อน 2 · ตัดกลางคำทั้งสองฝั่ง"
+     },
+     "arabic": "kept_with_translation"
+    },
+    {
+     "n": 3,
+     "dropped": "นบีพูดประมาณนี้; อุลามาอ์อธิบาย ได้อยู่กับนบีช่วงหนึ่งตามอะมัล (ส่วนนี้เก็บไว้เป็นท่อน 5); ผมอ่านชัรฮฺมา",
+     "drop_reason": [
+      "reorder",
+      "source_detail",
+      "repeat"
+     ],
+     "adds": "อุลามาอ์อธิบาย คนไม่ได้ฟิรเดาส์ ได้อยู่กับนบีตามอะมัล ไม่ตลอด",
+     "relation": "continue",
+     "deixis": {
+      "word": "นบีพูดแบบนี้",
+      "same_referent": true,
+      "note": "ชี้หะดีษท่อน 2 · หัวท่อน 4 ได้ยิน 'ไง' เศษจาก 'จะยังไง'"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 4,
+     "dropped": "ถอยหลัง 40 วิ (ไม่ทิ้ง ย้ายลำดับ: คำถาม/คำตอบก่อน แล้ว 'เพราะฉะนั้น' สรุป)",
+     "drop_reason": [
+      "reorder"
+     ],
+     "adds": "แต่ละคนได้อยู่กับนบีต่างกัน ตามสภาพอะมัล",
+     "relation": "conclusion",
+     "deixis": {
+      "word": "เมื่อเป็นแบบนี้แล้ว",
+      "same_referent": true,
+      "note": "ต้นฉบับชี้ 'อยู่ช่วงครู่หนึ่งตามอะมัล' (ตัดทิ้ง) ในคลิปชี้ท่อน 4 ซึ่งความเดียวกัน"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 5,
+     "dropped": "ตามที่อุลามาอ์อธิบาย; ผมอ่านชัรฮฺ (ซ้ำท่อน 4 ทั้งก้อน); ผมไม่เจอหะดีษ ใครเจอบอกด้วย; สุญูด = ละหมาดสุนัต",
+     "drop_reason": [
+      "repeat",
+      "source_detail"
+     ],
+     "adds": "เพราะฉะนั้นแข่งทำสุนัตกัน",
+     "relation": "conclusion",
+     "deixis": {
+      "word": "เพราะฉะนั้น",
+      "same_referent": true,
+      "note": "ท้ายท่อน 5 ตัดกลางคำ (0.0 วิ -4.1 dB) ได้ยินเศษ 'ตาม'"
+     },
+     "arabic": "none"
+    }
+   ]
+  },
+  {
+   "clip_no": 7,
+   "title": "ขอดุอาอ์ตอนสุญูดเป็นภาษาไทยได้ไหม",
+   "question": "ในละหมาดฟัรฎู ตอนสุญูดขอดุอาอ์ได้ไหม และใช้ภาษาไทยได้หรือเปล่า",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ตอนละหมาดฟัรฎู ตอนสุญูด สามารถอ่านดุอาอ์ตอนไหนได้บ้าง"
+   },
+   "closing": {
+    "type": "conclusion",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ดีที่สุดคือดุอาอ์จากกุรอานหรือจากหะดีษ"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "explain"
+    }
+   ],
+   "joints": []
+  },
+  {
+   "clip_no": 8,
+   "title": "ทำไมอิสลามสนับสนุนให้มีลูกมาก",
+   "question": "ศาสนาว่าอย่างไรเรื่องการมีลูก (ที่ต่างศาสนิกชอบโจมตี)",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "qa",
+    "quote": "หลักการศาสนากล่าวเกี่ยวกับการมีลูกอย่างไรบ้าง ต่างศาสนิกชอบโจมตี"
+   },
+   "closing": {
+    "type": "conclusion",
+    "seg": 2,
+    "from": "qa",
+    "quote": "ถึงต้องพยายามมีลูกให้เยอะๆ ถ้าสามารถทำได้"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "question"
+    },
+    {
+     "n": 2,
+     "function": "argument"
+    }
+   ],
+   "joints": [
+    {
+     "n": 1,
+     "dropped": "หมายความว่ายังไง โจมตีเรื่องอะไร ลูกเยอะเกินเหรอ คำถามกว้าง ตอบยาก",
+     "drop_reason": [
+      "unnecessary",
+      "live_audience"
+     ],
+     "adds": "ตอบ: ภรรยา 4 ลูกเยอะ เดือดร้อนใคร ลูกคือแหล่งผลบุญ",
+     "relation": "question_answer",
+     "deixis": {
+      "word": "คือ",
+      "same_referent": true,
+      "note": "ท้ายท่อน 1 ได้ยิน 'หมาย' เศษ"
+     },
+     "arabic": "none"
+    }
+   ]
+  },
+  {
+   "clip_no": 9,
+   "title": "คบเพื่อนสนิทที่ไม่ใช่มุสลิมได้ไหม",
+   "question": "มุสลิมคบเพื่อนสนิทต่างศาสนิกได้หรือไม่ เพราะอะไร",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "qa",
+    "quote": "คบเพื่อนสนิทที่ไม่ใช่มุสลิมได้มั้ย"
+   },
+   "closing": {
+    "type": "conclusion",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ไม่อนุญาต นอกจากจำเป็นจริงๆ เสร็จแล้วต้องถอนตัวออกมา"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "argument"
+    }
+   ],
+   "joints": []
+  },
+  {
+   "clip_no": 10,
+   "title": "ทำอย่างไรไม่ให้ขี้เกียจหาความรู้",
+   "question": "ทำอย่างไรไม่ให้ขี้เกียจหาความรู้ศาสนา",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ทำอย่างไรให้ไม่ขี้เกียจหาความรู้"
+   },
+   "closing": {
+    "type": "call_to_action",
+    "seg": 5,
+    "from": "qa",
+    "quote": "มาอ่านหนังสือร่วมกันนะครับ ทุกวัน วันละกี่นาทีไม่ต้องเยอะ"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "question"
+    },
+    {
+     "n": 2,
+     "function": "example"
+    },
+    {
+     "n": 3,
+     "function": "example"
+    },
+    {
+     "n": 4,
+     "function": "argument"
+    },
+    {
+     "n": 5,
+     "function": "explain"
+    }
+   ],
+   "joints": [
+    {
+     "n": 1,
+     "dropped": "ข้าม 1:54 — ต้องมั่นใจก่อน ตัวอย่างโบนัสรถสปอร์ต รางวัลอัลลอฮฺยิ่งกว่า นรกถูกสร้างแล้ว",
+     "drop_reason": [
+      "dup_example",
+      "unnecessary"
+     ],
+     "adds": "ตัวอย่าง: รับอิสลามวันแรกแล้วรู้ว่าทิ้งละหมาดหนักกว่าฆ่าคน",
+     "relation": "question_answer",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 2 ได้ยิน 'ทางสลัฟ' เศษ · ผู้ตอบช่วงที่ตัดน่าจะยังเป็นชารีฟ [สันนิษฐาน]"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 2,
+     "dropped": "มุสลิมใหม่เพราะรับวันแรก ยังละหมาด...",
+     "drop_reason": [
+      "repeat"
+     ],
+     "adds": "จะทำไง ต้องดิ้นรนหาความรู้ให้ละหมาดเป็น นอนไม่หลับ",
+     "relation": "question_answer",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "หัวท่อน 3 ได้ยิน 'ไม่เป็นนะ' ค้างจากประโยคที่ตัด ความอาจสะดุด"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 3,
+     "dropped": "ข้าม 1:39 — แสดงว่าตัวกระตุ้นคือความรู้นั้นจำเป็นแค่ไหน ตัวอย่างตะฮัจญุด โทษหนัก→ถูกกระตุ้น",
+     "drop_reason": [
+      "dup_example",
+      "repeat"
+     ],
+     "adds": "ความกลัวบาปชนะความขี้เกียจ ขึ้นกับความรู้นั้นจำเป็นแค่ไหน",
+     "relation": "claim_after_example",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท้ายท่อน 3 ได้ยิน 'แสดง' หัวท่อน 4 ได้ยิน 'ให้ได้' เศษ"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 4,
+     "dropped": "อะไรกระตุ้นคุณ มุสลิมใหม่ตอบ อะไรกระตุ้น กลัว... (ถามผู้ฟัง)",
+     "drop_reason": [
+      "repeat",
+      "live_audience"
+     ],
+     "adds": "กลัวนรก กลัวตาย → รีบศึกษา รีบรับ; ความรู้เกี่ยวกับความรู้; อ่านเป็นญะมาอะฮฺ",
+     "relation": "question_answer",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": ""
+     },
+     "arabic": "none"
+    }
+   ]
+  },
+  {
+   "clip_no": 11,
+   "title": "อยากเลิกฟังดนตรีให้ขาด ต้องออกจากบรรยากาศ",
+   "question": "ทำอย่างไรให้ใจนิ่ง ไม่กลับไปฟังดนตรีอีก",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ทำอย่างไรให้ใจนิ่ง เช่นไม่กลับไปฟังดนตรี อยากเลิกขาดจากดนตรี"
+   },
+   "closing": {
+    "type": "call_to_action",
+    "seg": 3,
+    "from": "qa",
+    "quote": "ถ้าพลาดไปฟัง ก็ขออภัยโทษต่ออัลลอฮฺ ทำความดีหลังจากนั้นเยอะๆ"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "question"
+    },
+    {
+     "n": 2,
+     "function": "explain"
+    },
+    {
+     "n": 3,
+     "function": "close"
+    }
+   ],
+   "joints": [
+    {
+     "n": 1,
+     "dropped": "ข้าม 2:05 — ถาม อ.อนัน และ อ.อนันตอบ (หาสิ่งอื่นที่ชอบกว่า ญะมาอะฮฺ มั่นใจรางวัล) จนชารีฟ 'เสริมนิดนึง'",
+     "drop_reason": [
+      "other_speaker"
+     ],
+     "adds": "ชารีฟเสริม: อย่าอยู่ในบรรยากาศดนตรี + หะดีษชายฆ่าคน 100 คนย้ายเมือง",
+     "relation": "question_answer",
+     "deixis": {
+      "word": null,
+      "same_referent": null,
+      "note": "ท้ายท่อน 1 ได้ยิน 'อาจารย' (เรียกผู้ตอบอีกคน) · ตัดกลางคำทั้งสองฝั่ง"
+     },
+     "arabic": "none"
+    },
+    {
+     "n": 2,
+     "dropped": "แล้วก็อย่างที่อาจารย์อนันได้อธิบายไป",
+     "drop_reason": [
+      "back_reference"
+     ],
+     "adds": "แต่ถ้าพลาดไปฟัง ขออภัยโทษ ทำความดีเยอะๆ",
+     "relation": "contrast",
+     "deixis": {
+      "word": "แต่ถ้า",
+      "same_referent": true,
+      "note": "ท้ายท่อน 3 ได้ยิน 'เอ้าต่อไป' (เรียกคำถามถัดไป) อาจติดมา ต้องฟัง"
+     },
+     "arabic": "none"
+    }
+   ]
+  },
+  {
+   "clip_no": 12,
+   "title": "โพสต์เพลงลงสตอรี่ บาปเล็กกลายเป็นบาปใหญ่",
+   "question": "ทำบาปอย่างเปิดเผย (เช่น ลงเพลงในสตอรี่) เป็นบาปใหญ่ไหม",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ทำบาปเปิดเผยเป็นบาปใหญ่มั้ย เช่นเอาเพลงลงสตอรี่"
+   },
+   "closing": {
+    "type": "punchline",
+    "seg": 1,
+    "from": "qa",
+    "quote": "เพราะว่าสื่อมันไปไวไง"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "argument"
+    }
+   ],
+   "joints": []
+  },
+  {
+   "clip_no": 13,
+   "title": "รู้ว่าทัศนะที่ยึดอ่อน แต่ยังยึดต่อ บาปไหม",
+   "question": "ถ้ารู้อยู่แก่ใจว่าทัศนะที่ตัวเองยึดไม่มีน้ำหนัก แต่ยังยึดต่อ จะบาปหรือไม่",
+   "opening": {
+    "type": "question",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ถ้ารู้ว่าทัศนะที่ตัวเองยึดไม่มีน้ำหนัก จะบาปมั้ย"
+   },
+   "closing": {
+    "type": "conclusion",
+    "seg": 1,
+    "from": "qa",
+    "quote": "ตัวเองก็จะได้รับบาปตามสภาพของเรื่องนั้นๆ ไป"
+   },
+   "segments": [
+    {
+     "n": 1,
+     "function": "argument"
+    }
+   ],
+   "joints": []
+  }
+ ],
+ "unused": [
+  {
+   "range": "0.00-13.54",
+   "summary": "ทักทาย แนะนำงาน อ.อนันทักทาย ปูพื้นว่าใกล้ชิดอัลลอฮฺเพื่ออะไร กุรอาน-หะดีษ",
+   "reason": "intro_outro"
+  },
+  {
+   "range": "21.14-22.59",
+   "summary": "ฝึกเอาชนะตัวเอง ยก 29:69 ดิ้นรน (คลิป 3 อ้างกลับมาว่า 'ที่ยกไปตะกี้')",
+   "reason": "tangent"
+  },
+  {
+   "range": "24.53-31.02",
+   "summary": "ความนานตัวดี ตัวอย่างหญิงคลุมหน้า 10 ล้าน เรื่องพี่น้องรับอิสลาม ทิ้งตะฮัจญุด 2 เดือน",
+   "reason": "tangent"
+  },
+  {
+   "range": "32.52-34.12",
+   "summary": "อ่านกุรอานเองงง ต้องดูตัฟซีร ย้ำท่อนเวลาเนิ่นนาน",
+   "reason": "tangent"
+  },
+  {
+   "range": "36.08-41.17",
+   "summary": "เรื่องลูกศิษย์ 5 คนมาบ้าน ตั้งคำถาม 3 ปัจจัยหลัก วิเคราะห์ทีละคน",
+   "reason": "too_long_story"
+  },
+  {
+   "range": "41.31-43.05",
+   "summary": "ชั่วโมงเดียวไม่พอ ช่องว่างจากบรรยากาศ ต้องมีคนไกด์ สไตล์ผมรูปธรรม",
+   "reason": "repeat_of_used"
+  },
+  {
+   "range": "43.36-44.43",
+   "summary": "ยกตะฮัจญุดเป็นตัวอย่าง คนอื่นต้องวิเคราะห์สภาพตัวเอง ชัยฏอนรออ้าแขน",
+   "reason": "repeat_of_used"
+  },
+  {
+   "range": "48.32-49.34",
+   "summary": "ไปถามผู้รู้อย่างนอบน้อม ผู้รู้กรณีนี้ไม่จำเป็นต้องเป็นผู้รู้ศาสนา",
+   "reason": "tangent"
+  },
+  {
+   "range": "52.13-54.35",
+   "summary": "มุสลิมใหม่ยุคนี้อัลลอฮฺให้ง่าย เวลาเหลือ 6 นาที อย่าทิ้งช่วงความดี",
+   "reason": "repeat_of_used"
+  },
+  {
+   "range": "55.26-56.57",
+   "summary": "เรียนจบกลับต่างจังหวัดอยู่กับพ่อแม่กาฟิร ไม่เสียดายสภาพนี้หรือ",
+   "reason": "repeat_of_used"
+  },
+  {
+   "range": "57.33-59.43",
+   "summary": "ซาอุฯ ยังดี บ้านเราหายาก ค่อยๆ หลุดโดยไม่รู้ตัว",
+   "reason": "repeat_of_used"
+  },
+  {
+   "range": "1.00.28-1.05.00",
+   "summary": "มุสลิมใหม่ต่างจังหวัดลำบาก บรรยายได้ 10% พักละหมาด กลับมาแนะนำหนังสือ",
+   "reason": "logistics"
+  },
+  {
+   "range": "1.07.59-2.17.20",
+   "summary": "อ.อนันบรรยายทั้งช่วง (1.08–2.10.45) แล้วชารีฟกลับมาเปิดถาม ทวนการบ้าน/บาป 3 ด่าน",
+   "reason": "other_speaker"
+  },
+  {
+   "range": "2.23.39-2.28.37",
+   "summary": "ถาม–ตอบ: ผู้รู้แบบไหนควรรับความรู้ มุสลิมใหม่หาความจริง ฟิตนะฮฺ เวลาถึงสองทุ่มครึ่ง",
+   "reason": "qa_low_value"
+  },
+  {
+   "range": "2.31.54-2.33.48",
+   "summary": "ตอบเรื่องขี้เกียจ: ต้องมั่นใจก่อน ตัวอย่างโบนัสรถสปอร์ต นรกถูกสร้างแล้ว",
+   "reason": "tangent"
+  },
+  {
+   "range": "2.34.56-2.36.35",
+   "summary": "ตัวกระตุ้นคือความรู้นั้นจำเป็นแค่ไหน ตัวอย่างตะฮัจญุด (ซ้ำกับท่อน 4)",
+   "reason": "repeat_of_used"
+  },
+  {
+   "range": "2.38.59-2.44.22",
+   "summary": "ถาม–ตอบ: โกหกคนมายืมเงินได้ไหม เรื่องปิดหน้า มีรายละเอียด/ทัศนะต่าง",
+   "reason": "qa_low_value"
+  },
+  {
+   "range": "2.44.29-2.46.34",
+   "summary": "อ.อนันตอบเรื่องเลิกดนตรี (หาสิ่งอื่นที่ชอบกว่า มั่นใจรางวัลโลกหน้า)",
+   "reason": "other_speaker"
+  },
+  {
+   "range": "2.49.32-2.50.50",
+   "summary": "ต่อเรื่องบาปสาธารณะ ฟิตนะฮฺ ลดสายตา แล้วหมดเวลา",
+   "reason": "repeat_of_used"
+  }
+ ]
+}

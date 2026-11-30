@@ -1,0 +1,281 @@
+{
+ "id": "L07",
+ "lecture_topic": "คุณค่าทางศีลธรรมในอิสลาม (ม.แม่ฟ้าหลวง เดือนรอมฎอน) — เรื่องคนรับอิสลาม รู้แล้วอย่ารอช้า บาป 3 ด่าน เจ้าของโลกคือผู้กำหนดศีลธรรม + ถาม–ตอบ",
+ "clips": [
+  {
+   "clip_no": 1,
+   "title": "อดีตอเทวนิยมวัย 27 รับอิสลามเพราะอะไร",
+   "question": "คนที่ทิ้งศาสนาไปเป็นอเทวนิยมแล้ว มาเจออิสลามและตัดสินใจรับได้อย่างไร",
+   "opening": {"type": "story", "seg": 1, "from": "early", "quote": "ทีมงานแจ้งมาว่ามีคนหนึ่งเป็นผู้ชายอายุ 27 รับอิสลาม"},
+   "closing": {"type": "example_end", "seg": 13, "from": "early", "quote": "ทีมงานเราก็สอนรับอิสลามไปเรียบร้อยแล้ว อัลฮัมดุลิลลาฮ์ อันนี้เล่าให้ฟัง"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "story"},
+    {"n": 3, "function": "story"},
+    {"n": 4, "function": "explain"},
+    {"n": 5, "function": "argument"},
+    {"n": 6, "function": "explain"},
+    {"n": 7, "function": "bridge"},
+    {"n": 8, "function": "story"},
+    {"n": 9, "function": "argument"},
+    {"n": 10, "function": "explain"},
+    {"n": 11, "function": "bridge"},
+    {"n": 12, "function": "bridge"},
+    {"n": 13, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "นะครับ อัลฮัมดุลิลลาฮ์ ทักเรื่องเสียงดัง (ไมค์)", "drop_reason": ["live_audience", "unnecessary"], "adds": "พื้นเพ: นับถือตามปู่ย่าตายาย เปลี่ยนความเชื่อ ทะเลาะกับทางบ้าน", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "อธิบายลาอิลาฮะ คำพูดซากิร์ ไนก์ คนไทยโตมากับการกราบไหว้ อเทวนิยมยังมีความรู้สึกทางศาสนา (ข้าม 3:45)", "drop_reason": ["off_topic", "repeat"], "adds": "เป็นอเทวนิยมแต่ความรู้สึกทางศาสนายังอยู่ จึงไปหาศาสนาใหม่", "relation": "continue", "deixis": {"word": "แต่พอ", "same_referent": true, "note": "ตัวเขายังเป็นคนเดิม"}, "arabic": "dropped_both"},
+    {"n": 3, "dropped": "ไปเจออิสลามกับคริสต์ เรื่องหมูไวรัล ฟิฏเราะฮ์ ค้นคลิป 5 คน (ส่วนหนึ่งเอาไปใช้ทีหลังในท่อน 6–8)", "drop_reason": ["off_topic", "reorder"], "adds": "คนเป็นอเทวนิยมต้องมีเหตุผลระดับหนึ่ง", "relation": "cause_effect", "deixis": {"word": "คนเรา(เนี่ย)", "same_referent": null, "note": "ท้ายท่อน 3 ตัดกลางคำ"}, "arabic": "none"},
+    {"n": 4, "dropped": "อเทวนิยมปลอมที่ยังโพสต์วัตถุมงคลบนเฟซ — 'แต่ถ้าเป็นแนวอุดมการณ์'", "drop_reason": ["off_topic", "unnecessary"], "adds": "ทิ้งการกราบไหว้หมด ใช้เหตุผลจนเชื่อว่าผู้สร้างมีจริง (DNA โปรตีน)", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "เงื่อนไข 'ถ้าเป็นแนวอุดมการณ์' หายไป แต่ประธานยังเป็นอเทวนิยมสายจริงจัง"}, "arabic": "none"},
+    {"n": 5, "dropped": "ถอยหลัง 90 วิ: ต้นฉบับพูดต่อว่าไปฝั่งศาสนา คริสต์ อิสลาม ฮินดู — ซ้ำกับท่อน 6 ที่ดึงมาใช้แทน", "drop_reason": ["reorder", "repeat"], "adds": "เชื่อพระเจ้าแล้วจึงตัดแนวทางที่ไม่เชื่อพระเจ้าทิ้ง เหลือคริสต์กับอิสลาม", "relation": "continue", "deixis": {"word": "เวลาเชื่อว่าพระเจ้ามีจริง", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "ถอยหลัง 107 วิ: ต้นฉบับพูดต่อเรื่องอเทวนิยมมีเหตุผล (ใช้ไปแล้วในท่อน 4)", "drop_reason": ["reorder"], "adds": "เลยไปค้นเพิ่มแล้วเจอคลิป", "relation": "continue", "deixis": {"word": "ก็", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "จัดอันดับผู้บรรยาย 5 คนที่เขาฟัง (อ.อามีน ผม อลิฟดะวะฮ์ ฯลฯ)", "drop_reason": ["source_detail", "unnecessary"], "adds": "คลิปที่ทำให้มั่นใจคือคลิปพิสูจน์อิสลามเรื่องสายรายงาน", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 8, "dropped": "ช่วงที่ใช้ไปแล้วในท่อน 4–6 + 'คำสอนไม่เคยถูกเปลี่ยนด้วยระบบ' (คลิป 8 เอาไปใช้)", "drop_reason": ["reorder", "repeat"], "adds": "อธิบายระบบสายรายงาน ตรวจสอบได้เป็นรูปธรรม", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 9, "dropped": "มั่นใจ 2–3 เดือนแต่ไม่รับ + เจอคลิปใน TikTok (ใช้ในท่อน 11–12 ทีหลัง)", "drop_reason": ["repeat", "reorder"], "adds": "มั่นใจแล้วแต่ไม่รับเพราะบาปด่าน 3 และชัยฏอนปั่นให้มึน", "relation": "continue", "deixis": {"word": "แล้วเขาก็", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 10, "dropped": "ถอยหลัง 169 วิ: ต้นฉบับพูดต่อว่า 'แต่คนนี้ไปเจอคลิปของผมที่ลงไม่กี่วัน' — เลือกประโยคที่สั้นกว่าจากช่วงก่อน", "drop_reason": ["reorder", "repeat"], "adds": "แต่ไปเจอคลิปหนึ่ง", "relation": "contrast", "deixis": {"word": "แต่", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 11, "dropped": "ทีมงานลง TikTok ช่อง YouTube ของผม จำชื่อคลิปตัวเองไม่ได้", "drop_reason": ["source_detail", "unnecessary"], "adds": "ชื่อคลิป: คนที่ไม่ใช่มุสลิมตกนรกหมดจริงหรือ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 11 ตัดกลางคำ"}, "arabic": "none"},
+    {"n": 12, "dropped": "ทวนชื่อคลิปซ้ำ + ช่วงที่ใช้ไปแล้วเป็นท่อน 10", "drop_reason": ["repeat", "reorder"], "adds": "เนื้อหาคลิป: อิสลามไปไม่ถึงไม่ตกนรก ถึงแล้วไม่รับต้องรับผล เขาซึ้งจนมารับ", "relation": "continue", "deixis": {"word": "คลิปนี้", "same_referent": true, "note": "ชี้คลิปที่เพิ่งบอกชื่อในท่อน 12 พอดี"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 2,
+   "title": "ขออนุญาตพ่อแม่ก่อนรับอิสลาม แล้วตายก่อน",
+   "question": "รู้ว่าอิสลามจริงแต่รอพ่อแม่อนุญาต จะเสี่ยงอะไร และควรคิดอย่างไร",
+   "opening": {"type": "story", "seg": 1, "from": "early", "quote": "มีพี่น้องมาขอคำปรึกษา ทำงานร้านเนื้อ"},
+   "closing": {"type": "call_to_action", "seg": 9, "from": "middle", "quote": "คนที่รู้ว่าอิสลามคือสัจธรรมแล้ว อย่ารอช้านะ เดี๋ยวจะตายซะก่อน"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "story"},
+    {"n": 3, "function": "story"},
+    {"n": 4, "function": "conclusion"},
+    {"n": 5, "function": "argument"},
+    {"n": 6, "function": "argument"},
+    {"n": 7, "function": "argument"},
+    {"n": 8, "function": "explain"},
+    {"n": 9, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "พี่น้องคนนี้เล่าให้ผมฟัง เล่าความเป็นมาซ้ำ จนเขาไปถามพ่อแม่", "drop_reason": ["repeat"], "adds": "พ่อแม่ไม่โอเค สุดท้ายเขาไม่รับ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 1 หาคำกำกับไม่เจอ"}, "arabic": "none"},
+    {"n": 2, "dropped": "ตามบรรพบุรุษ พ่อแม่ถือเป็นบรรพบุรุษอย่างหนึ่ง", "drop_reason": ["unnecessary", "repeat"], "adds": "ฝึกงานเสร็จย้ายสาขา แล้วตายจากอุบัติเหตุโดยยังไม่รับอิสลาม", "relation": "continue", "deixis": {"word": "สุดท้าย", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "ทวนรายละเอียดการตาย พี่น้องมาถามผม กาฟิรที่ดื้อตายไปนรก", "drop_reason": ["repeat", "unnecessary"], "adds": "บทเรียน: คิดว่ายังมีชีวิตอีกนาน อย่าคิดถึงคนอื่นเยอะเกิน", "relation": "conclusion", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 4, "dropped": "คนที่เกรงใจช่วยอะไรไม่ได้ + อายะฮ์วันที่ทรัพย์และลูกไม่มีประโยชน์ + ช่วงที่คลิป 3 และท่อน 9 เอาไปใช้", "drop_reason": ["reorder", "arabic_only", "repeat"], "adds": "โดยเฉพาะเมื่อผลคือนรกตลอดกาล ถูกไล่ออกจากบ้านยังไม่รุนแรงเท่า", "relation": "continue", "deixis": {"word": "โดยเฉพาะ", "same_referent": true, "note": "ต้นฉบับต่อจาก 'เกรงใจคนเยอะเกิน' ในคลิปต่อจาก 'อย่าคิดเยอะ' ความหมายเดียวกัน"}, "arabic": "dropped_both"},
+    {"n": 5, "dropped": "ถูกมั้ยครับ คำด่าทำร้ายร่างกายได้เหรอ ด่ากันเยอะแยะ", "drop_reason": ["repeat", "unnecessary"], "adds": "ประสบการณ์: ยังไม่เคยเจอมุสลิมใหม่ถูกทำร้ายร่างกาย", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "มีแต่คำด่า mindset สวรรค์นรกความตาย (ย้ายไปท่อน 8) ผู้รู้สำคัญ", "drop_reason": ["reorder", "unnecessary"], "adds": "ต่อให้ถูกทำร้ายจนตาย ก็ได้เป็นชะฮีด", "relation": "continue", "deixis": {"word": "ต่อให้", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "ถอยหลัง 86 วิ: ต้นฉบับพูดต่อเรื่องติดปู่ย่าตายาย เอาคลิปผมไปให้ดู", "drop_reason": ["reorder"], "adds": "ต้นเหตุคือ mindset: ใจจดจ่อสวรรค์นรกความตาย จะชนะคำด่า", "relation": "cause_effect", "deixis": {"word": "ปัญหาคือ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 8, "dropped": "ถอยหลัง 203 วิ: ต้นฉบับพูดต่อเรื่องไม่มีผู้รู้คอยชี้แนะ", "drop_reason": ["reorder"], "adds": "อายะฮ์ 'อย่าตายเว้นแต่เป็นมุสลิม' แล้วสรุปอย่ารอช้า", "relation": "claim_evidence", "deixis": {"word": "เหมือนกับคนที่ผมเล่า", "same_referent": true, "note": "ย้อนกลับไปเรื่องท่อน 1–4 ในคลิปเดียวกัน"}, "arabic": "kept_with_translation"}
+   ]
+  },
+  {
+   "clip_no": 3,
+   "title": "อย่าไปขออนุญาตคนที่ไม่รู้ ก่อนรับสัจธรรม",
+   "question": "ศึกษาจนมั่นใจแล้ว ทำไมไม่ควรรอให้พ่อแม่อนุญาตก่อนรับอิสลาม",
+   "opening": {"type": "counter_belief", "seg": 1, "from": "middle", "quote": "เราจะไปขออนุญาตพ่อแม่ที่ยังไม่เคยศึกษาอิสลามเลยได้ยังไง"},
+   "closing": {"type": "punchline", "seg": 6, "from": "late", "quote": "ตายไป มันก็น่าเศร้าแบบไม่มีทางจะแก้ไขอะไรได้ต่อไปแล้ว"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "example"},
+    {"n": 3, "function": "argument"},
+    {"n": 4, "function": "conclusion"},
+    {"n": 5, "function": "bridge"},
+    {"n": 6, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ผมบอกลูกศิษย์ประจำ ผู้อยู่ในสัจธรรมต้องชี้นำคนในความมืด", "drop_reason": ["repeat", "back_reference"], "adds": "คนในแสงสว่างต้องดึงคนในความมืด + เทียบสอบติดมหาวิทยาลัยอันดับ 1", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "ถอยหลัง 696 วิ (ข้ามเรื่องคนที่รับทันก่อนตาย 4:25 นาที) ไปเอาช่วงเดียวกับที่คลิป 2 ใช้", "drop_reason": ["reorder", "off_topic"], "adds": "นี่คือเรื่องระหว่างเรากับผู้สร้าง ไม่ใช่เรื่องเกรงใจใคร ผลคือนรก", "relation": "new_point", "deixis": {"word": "มัน(ไม่ใช่เรื่อง)", "same_referent": true, "note": "ต้นฉบับหมายถึงการไม่รับเพราะเกรงใจพ่อแม่ ในคลิปยังเข้ากัน"}, "arabic": "none"},
+    {"n": 3, "dropped": "คำด่าไม่เท่านรก (คลิป 2 ใช้แล้ว) แจกคลิป 4–5 ตัว อิบาดะฮ์แล้วได้ชีวิตดี", "drop_reason": ["repeat", "off_topic"], "adds": "ฝากไว้: มั่นใจแล้วอย่ารอช้า เดี๋ยวจะตายก่อน", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": false, "note": "ต้นฉบับสรุปเรื่องอิบาดะฮ์ ในคลิปกลายเป็นสรุปเรื่องผู้สร้าง/นรก ใช้ได้"}, "arabic": "none"},
+    {"n": 4, "dropped": "กระโดดไปท้ายบรรยาย (+6758 วิ) ข้ามบาป 3 ด่าน ศีลธรรม ถาม–ตอบทั้งหมด", "drop_reason": ["off_topic"], "adds": "นึกถึงความตายมากๆ เพราะถ้าความตายมาถึง…", "relation": "cause_effect", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 5 ตัดกลางคำ (ดึงจากประโยค 'สิ่ง 3 สิ่ง… อยู่เป็นประจำ')"}, "arabic": "none"},
+    {"n": 5, "dropped": "'อย่างที่ผมบอกไปตอนต้นของการบรรยาย'", "drop_reason": ["back_reference"], "adds": "คุณไม่มีสิทธิ์กลับมาแก้ตัว เกรงใจจนไม่ได้รับแล้วตาย", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ตัดคำอ้างถึงต้นบรรยายออกตรงๆ ท้ายท่อน 5 ตัดกลางคำ"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 4,
+   "title": "คนฉลาดในอิสลาม คือคนที่รู้จักบาปของตัวเอง",
+   "question": "คนฉลาดที่สุดในอิสลามคือใคร และทำไมต้องเรียนรู้ระดับของบาป",
+   "opening": {"type": "definition", "seg": 1, "from": "middle", "quote": "คนฉลาดคือคนที่เตรียมตัวตายให้มากที่สุด"},
+   "closing": {"type": "call_to_action", "seg": 9, "from": "middle", "quote": "เรียนรู้บาป 3 ด่านให้เข้าใจนะ"},
+   "segments": [
+    {"n": 1, "function": "definition"},
+    {"n": 2, "function": "explain"},
+    {"n": 3, "function": "explain"},
+    {"n": 4, "function": "explain"},
+    {"n": 5, "function": "explain"},
+    {"n": 6, "function": "explain"},
+    {"n": 7, "function": "explain"},
+    {"n": 8, "function": "example"},
+    {"n": 9, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ขอหาหลักฐานแป๊บ ใครง่วงพักได้ + ข้าม 16 นาที (สายรายงานหะดีษ ศีลธรรม ฯลฯ) + ตัวบท 'อุลาอิกัล อักยาส'", "drop_reason": ["live_audience", "off_topic", "arabic_only"], "adds": "ขยาย: ฉลาดคือนึกถึงความตาย เตรียมตัว จึงต้องเรียนบาป 3 ด่าน", "relation": "continue", "deixis": {"word": "คนเหล่านั้น", "same_referent": true, "note": "ต้นฉบับชี้คนในหะดีษ ในคลิปชี้ 'คนที่เตรียมตัวตาย' ของท่อน 1 — ยังตรง"}, "arabic": "translation_only"},
+    {"n": 2, "dropped": "ถอยหลัง 1385 วิ: ต้นฉบับพูดต่อเรื่องเป้าหมายการสร้างมนุษย์", "drop_reason": ["reorder"], "adds": "ต้องรู้ว่าบาปเล็กหรือใหญ่ บาปใหญ่มีระดับ (ขาดละหมาดกับขโมย)", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 3 ตัดกลางคำ"}, "arabic": "none"},
+    {"n": 3, "dropped": "บางคนว่าถูกตัดหัว ทัศนะนักปราชญ์ว่าขาดละหมาดจงใจเป็นกาฟิร แต่ที่มีน้ำหนักคือยังไม่เป็น", "drop_reason": ["source_detail", "off_topic"], "adds": "ขาดละหมาดหนักกว่าฆ่าคน บาปใหญ่มีหลายระดับ ต้องขออภัยโทษ", "relation": "continue", "deixis": {"word": "แต่มัน", "same_referent": true, "note": "'มัน' = การขาดละหมาด ยังตรง แต่ทัศนะนักปราชญ์หาย (ประเด็นศาสนาที่ควรฟัง)"}, "arabic": "none"},
+    {"n": 4, "dropped": "ขออภัยโทษครบเงื่อนไข บาปเล็กปกปิด ทำดี + อายะฮ์ 66:6 ก้อนหินเล็กสะสม (ซ้ำกับท่อนที่เลือก)", "drop_reason": ["repeat", "reorder"], "adds": "บาปใหญ่ต้องเรียนวิธีเตาบะฮ์ให้ครบเงื่อนไข", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 5, "dropped": "ถอยหลัง 266 วิ: ต้นฉบับพูดต่อ 'บาปเล็กเป็นมารยาทให้ขออภัยโทษ' — สลับไปเอาประโยคปกปิดจากช่วงก่อน", "drop_reason": ["reorder"], "adds": "บาปเล็กถ้าทำให้ปกปิด อย่าเปิดเผยจนกลายเป็นบาปใหญ่", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "'แต่ถ้าไม่ใช่บาปใหญ่' → 'บาปเล็กถ้าทำ…' ต่อติดพอดี"}, "arabic": "none"},
+    {"n": 6, "dropped": "'บาปเล็กก็เป็นมารยาทให้ขออภัยโทษ' + ช่วงที่ใช้ไปแล้ว", "drop_reason": ["reorder", "repeat"], "adds": "หาวิธีลบบาปเล็ก ทำดี ทำซอดะเกาะฮ์", "relation": "continue", "deixis": {"word": "แล้วก็", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "ถอยหลัง 105 วิ: ต้นฉบับพูดต่อเรื่องซอดะเกาะฮ์ดับความกริ้ว ก่อนหัวท่อนมีคำแปลอายะฮ์ 'ความดีลบล้างความชั่ว'", "drop_reason": ["reorder", "arabic_only"], "adds": "ตัวอย่าง: อาบน้ำละหมาด ละหมาดสุนัตเตาบะฮ์ 2 ร็อกอัต", "relation": "example_after_claim", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 8 ตัดกลางคำ"}, "arabic": "dropped_both"},
+    {"n": 8, "dropped": "หนังสือ 3 ด่านขึ้นต้นด้วยอายะฮ์ 66:6 บาปเล็กสะสม ก้อนหินบนเฟซ ทวนวิธีลบบาป", "drop_reason": ["source_detail", "repeat"], "adds": "เพราะฉะนั้นต้องเรียนรู้บาป 3 ด่าน", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": ""}, "arabic": "dropped_both"}
+   ]
+  },
+  {
+   "clip_no": 5,
+   "title": "ใครมีสิทธิ์กำหนดศีลธรรม",
+   "question": "ศีลธรรมที่มนุษย์ต้องทำตามควรมาจากใคร และอัลลอฮฺออกกฎตามอำเภอใจหรือไม่",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "ศีลธรรมที่มนุษย์จะต้องปฏิบัติตาม คือศีลธรรมที่เจ้าของโลกได้วางเอาไว้"},
+   "closing": {"type": "conclusion", "seg": 8, "from": "middle", "quote": "นี่คือศีลธรรมของแท้ครับ ไม่งั้นคำว่าศีลธรรมจะไม่มีความหมาย"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "example"},
+    {"n": 3, "function": "argument"},
+    {"n": 4, "function": "question"},
+    {"n": 5, "function": "argument"},
+    {"n": 6, "function": "argument"},
+    {"n": 7, "function": "explain"},
+    {"n": 8, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "นักปรัชญาเก็บใส่กระเป๋าซ้ำ มุสลิมต้องพิสูจน์พระเจ้า อัลลอฮฺเป็นเจ้าของโลกและร่างกาย", "drop_reason": ["repeat"], "adds": "ตัวอย่างที่ 2: กฎของมหาวิทยาลัยนี้ คณะปรัชญาล้มกฎไม่ได้", "relation": "example_after_claim", "deixis": {"word": "มหาวิทยาลัยนี้", "same_referent": true, "note": "ชี้สถานที่บรรยาย (ม.แม่ฟ้าหลวง) — คนดูคลิปไม่รู้ว่ามหาวิทยาลัยไหน แต่ยังเข้าใจได้"}, "arabic": "none"},
+    {"n": 2, "dropped": "ข้าม 15 นาที: พระนามอัลบัรร์ ศีลธรรมเชิงวัตถุวิสัย เป้าหมายการสร้าง ข้อสอบ สะสมความดี", "drop_reason": ["off_topic", "reorder"], "adds": "ไม่มีหลายมุมมอง ทำงานบริษัทมองตามเจ้าของ คนพูดแบบนี้ไม่รู้จักอัลลอฮฺ", "relation": "continue", "deixis": {"word": "เพราะฉะนั้น", "same_referent": false, "note": "ต้นฉบับต่อจากเรื่องสะสมความดี ในคลิปต่อจากเรื่องอำนาจเจ้าของ — เข้ากันกว่าเดิม"}, "arabic": "none"},
+    {"n": 3, "dropped": "ถอยหลัง 687 วิ: ต้นฉบับพูดต่อเรื่องไปรู้จักนักปรัชญาแทน (กลายเป็นคลิป 6)", "drop_reason": ["reorder"], "adds": "ข้อโต้แย้ง: งั้นอัลลอฮฺก็ออกกฎตามอำเภอใจสิ", "relation": "new_point", "deixis": {"word": "อย่างงั้น", "same_referent": true, "note": "ชี้หลัก 'เจ้าของวางกฎ' ที่เพิ่งพูด — ยังตรง"}, "arabic": "none"},
+    {"n": 4, "dropped": "'ตามอิรอดะฮ์ ตามวิล ภาษาอังกฤษเรียกวิล' ทวนคำ", "drop_reason": ["repeat", "source_detail"], "adds": "ไม่ใช่ คนพูดแบบนี้ไม่ได้เรียนรู้พระนามของอัลลอฮฺ", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 5 ตัดกลางคำ"}, "arabic": "dropped_both"},
+    {"n": 5, "dropped": "ให้ไปซื้อหนังสือพระนาม พระนามมีความหมายและซิฟัต", "drop_reason": ["source_detail", "unnecessary"], "adds": "ไม่รู้เลยโจมตี ทั้งที่ยังมองเจ้านายในแง่ดี อัลลอฮฺให้สวรรค์ตลอดกาล", "relation": "continue", "deixis": {"word": "เวลาไม่รู้", "same_referent": true, "note": "หัวท่อน 6 ตัดกลางคำ (-2.4 dB)"}, "arabic": "none"},
+    {"n": 6, "dropped": "เห็นมั้ยคุณไม่รู้ ตัวอย่างถือศีลอดเดือนรอมฎอน", "drop_reason": ["unnecessary", "live_audience"], "adds": "คำสั่งของอัลลอฮฺมาจากความรอบรู้ ฮิกมะฮ์ และศีลธรรมในซาตของพระองค์", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "ข้าม 12 นาที: moral objective, เป้าหมายการสร้าง, คลิป 6 ทั้งก้อน + อายะฮ์ 'ไม่มีประชาชาติใดเว้นแต่มีผู้ตักเตือน'", "drop_reason": ["reorder", "off_topic", "arabic_only"], "adds": "อัลลอฮฺส่งรอซูลมาบอกดีชั่ว นี่คือศีลธรรมของแท้", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": ""}, "arabic": "dropped_both"}
+   ]
+  },
+  {
+   "clip_no": 6,
+   "title": "อย่าหลงศีลธรรมของนักปรัชญา",
+   "question": "ทำไมมุสลิมไม่ต้องยกย่องศีลธรรมที่นักปรัชญาในมหาวิทยาลัยคิดขึ้น",
+   "opening": {"type": "counter_belief", "seg": 1, "from": "middle", "quote": "เวลาไม่รู้จักอัลลอฮฺ ไปรู้จักนักปรัชญาแทน"},
+   "closing": {"type": "conclusion", "seg": 1, "from": "middle", "quote": "นี่คือศีลธรรมของแท้ครับ ไม่งั้นคำว่าศีลธรรมจะไม่มีความหมาย"},
+   "segments": [
+    {"n": 1, "function": "argument"}
+   ],
+   "joints": []
+  },
+  {
+   "clip_no": 7,
+   "title": "ทำไมต้องละหมาด ถือศีลอด — ผมกำลังทำข้อสอบ",
+   "question": "คำสั่งของอัลลอฮฺต้องพิสูจน์ด้วยวิทยาศาสตร์ไหม และจะตอบคนต่างศาสนาว่าทำไมต้องทำอย่างไร",
+   "opening": {"type": "counter_belief", "seg": 1, "from": "middle", "quote": "สิ่งที่อัลลอฮฺสั่งใช้มา ไม่จำเป็นต้องเอาวิทยาศาสตร์มานั่งตรวจ"},
+   "closing": {"type": "full_circle", "seg": 5, "from": "middle", "quote": "วิทยาศาสตร์คือเรื่องรอง… อัลลอฮฺมีรางวัลให้ สวรรค์น่ะพอแล้ว"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "example"},
+    {"n": 3, "function": "example"},
+    {"n": 4, "function": "conclusion"},
+    {"n": 5, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "นิยามอิบาดะฮ์: ไม่ใช่แค่ละหมาดในมัสยิด แต่คือทุกคำสั่งและข้อห้าม ข้อสอบข้อ 1 ซ้ำๆ", "drop_reason": ["repeat", "unnecessary"], "adds": "ถ้าถูกถามทำไมละหมาด ถือศีลอด: ผมทำข้อสอบ อยากสอบผ่าน", "relation": "example_after_claim", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "หัวท่อน 2 ตัดกลางคำ"}, "arabic": "none"},
+    {"n": 2, "dropped": "ถอยหลัง 764 วิ: ต้นฉบับพูดต่อคำตอบแบบที่ 2 (สัญญา อะลัสตุ บิร็อบบิกุม) 'เคยบรรยายไปเยอะแล้ว'", "drop_reason": ["reorder", "back_reference", "arabic_only"], "adds": "อุปมา: ไปชี้ถามคนในห้องสอบว่าทำข้อนี้ทำไม — คนถามแปลก", "relation": "example_after_claim", "deixis": {"word": "มัน(เหมือนกับ)", "same_referent": true, "note": "ต้นฉบับก็ต่อจาก 'ผมกำลังทำข้อสอบอยู่' เหมือนกัน"}, "arabic": "dropped_both"},
+    {"n": 3, "dropped": "ถอยหลัง 45 วิ: ต้นฉบับพูดต่อว่ามุสลิมรู้แต่อธิบายไม่เป็น ตอบไปก่อนเลย", "drop_reason": ["reorder"], "adds": "สรุป: ทุกคำสั่งของอัลลอฮฺคืออิบาดะฮ์ เป็นข้อสอบ", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": false, "note": "ต้นฉบับสรุปอายะฮ์ 67:2 (ทดสอบ) ในคลิปสรุปอุปมาห้องสอบ — ใช้ได้"}, "arabic": "unclear"},
+    {"n": 4, "dropped": "ข้าม 14 นาที (รวมช่วงที่ใช้ในท่อน 1–3) ลากเข้าสู่ดะวะฮ์ ตอบตรงแต่ตอบให้เป็น", "drop_reason": ["reorder", "off_topic"], "adds": "จำไว้: วิทยาศาสตร์เป็นของเสริม อัลลอฮฺและสวรรค์พอแล้ว", "relation": "conclusion", "deixis": {"word": "สุดท้ายแล้ว", "same_referent": true, "note": "ท้ายท่อน 4 ตัดกลางคำ"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 8,
+   "title": "อะไรพิสูจน์ว่ากุรอานไม่ถูกแก้ไขและมาจากพระเจ้า",
+   "question": "หลักฐานอะไรบ้างที่ยืนยันว่ากุรอานไม่ถูกเปลี่ยน และไม่ใช่คำของท่านนบีเอง",
+   "opening": {"type": "claim", "seg": 1, "from": "early", "quote": "คำสอนอิสลามไม่เคยถูกเปลี่ยนแปลงแก้ไข ด้วยระบบสายรายงาน"},
+   "closing": {"type": "conclusion", "seg": 3, "from": "middle", "quote": "แต่มีผู้มีความรู้มาบอก อันนี้มีเหตุผลนะ"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "argument"},
+    {"n": 3, "function": "argument"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ข้าม 64 นาที: รายละเอียดสายรายงาน (คลิป 1 ใช้แล้ว) จนถึง 'อยากศึกษาเพื่อความมั่นใจ'", "drop_reason": ["off_topic", "repeat"], "adds": "ไปศึกษาได้ + มีคนท่องจำกุรอานเป็นล้านทั่วโลก คัมภีร์อื่นไม่มี", "relation": "claim_evidence", "deixis": {"word": "ไปศึกษา", "same_referent": null, "note": "ต้นฉบับ 'ถ้าอยากศึกษารายละเอียด…ไปศึกษา' ตัดเงื่อนไขทิ้ง เหลือคำสั่งลอยนิดหน่อย หัวท่อนตัดกลางคำ"}, "arabic": "none"},
+    {"n": 2, "dropped": "กุรอานยืนยันชื่อตัวเองและชื่อศาสนา คัมภีร์อื่นไม่มี", "drop_reason": ["unnecessary"], "adds": "ต้นฉบับลายมือเบอร์มิงแฮม ภาษามหัศจรรย์ วิทยาศาสตร์ นบีอ่านไม่ออก", "relation": "new_point", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 9,
+   "title": "พ่อแม่ค้านลูกรับอิสลาม จะตกนรกไหม",
+   "question": "ถ้าพ่อแม่คัดค้านลูกที่รับอิสลามโดยไม่เคยศึกษา พ่อแม่จะตกนรกหรือไม่",
+   "opening": {"type": "question", "seg": 1, "from": "qa", "quote": "หากศาสนิกใหม่รับอิสลามแล้วบุพการีคัดค้าน… บุพการีจะตกนรกมั้ย"},
+   "closing": {"type": "conclusion", "seg": 2, "from": "qa", "quote": "ไม่ได้มีใครไปพิสูจน์สัจธรรม ก็ไม่เกี่ยวว่าจะตกนรก ไม่เกี่ยวกัน"},
+   "segments": [
+    {"n": 1, "function": "question"},
+    {"n": 2, "function": "explain"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ราว 1 วิ — บทถอดไม่พอ อาจข้ามคำ 'ค้านด้วยความโง่เขลา' ไปเอา 'ค้านด้วยความไม่รู้'", "drop_reason": ["none"], "adds": "เขาค้านด้วยความไม่รู้ จึงพูดไม่ได้ว่าตกนรก", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ทั้งท้ายและหัวตัดกลางคำ ไม่มีช่วงเงียบเลย"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 10,
+   "title": "เตาบะฮ์แล้วกลับไปทำบาปอีก ทำยังไงให้หายขาด",
+   "question": "เตาบะฮ์แล้วยังวนกลับไปทำบาปซ้ำ จะเลิกให้ขาดได้อย่างไร",
+   "opening": {"type": "question", "seg": 1, "from": "qa", "quote": "หากเราเตาบะฮ์จากบาปแล้ว แล้วก็กลับไปทำอีก ควรจัดการอย่างไรให้หายขาด"},
+   "closing": {"type": "full_circle", "seg": 4, "from": "qa", "quote": "อยู่ในบรรยากาศที่ทำให้มีอีมานเพิ่ม แล้วก็จะเลิกทำบาปได้ อย่างที่มีพี่น้องถามมา"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "explain"},
+    {"n": 3, "function": "explain"},
+    {"n": 4, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ทวนรายการ: คนที่เราไปคบ สถานที่ บรรยากาศ", "drop_reason": ["repeat"], "adds": "ย้ายไปอยู่กับคนที่เพิ่มอีมาน ไม่ใช่อยู่คนเดียว อย่าสิ้นหวัง", "relation": "continue", "deixis": {"word": "แล้วก็", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "ล้มลุกคลุกคลานจนตาย ทวนวิธีขออภัยโทษ 'ที่ถามน่าจะเป็นบาปด่าน 3'", "drop_reason": ["repeat", "back_reference"], "adds": "พยายามสุดความสามารถ ไม่มีคำตอบตายตัว อยู่กับคนดีและสถานที่ดี", "relation": "continue", "deixis": {"word": "แล้วก็", "same_referent": true, "note": "หัวท่อน 3 ตัดกลางคำ ท้ายท่อน 2 เงียบแค่ 0.1 วิ"}, "arabic": "none"},
+    {"n": 3, "dropped": "ข้าม 27 นาที: คำถามอื่น (คลิป 11) ประวัติผม คลิปซากิร์ ไนก์ คำฝากท้าย (คลิป 12)", "drop_reason": ["off_topic", "other_speaker"], "adds": "อุปมาอยู่กัน 5 คน อีมานไม่อ่อนพร้อมกัน ญะมาอะฮ์ฉุดกันไว้", "relation": "example_after_claim", "deixis": {"word": "อย่างที่ผมเคยยก…ไป", "same_referent": false, "note": "อ้างถึงสิ่งที่พูดก่อนหน้าซึ่งไม่อยู่ในคลิป — ลอย"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 11,
+   "title": "เตาบะฮ์แล้วใจยังไม่มั่นคง",
+   "question": "เคยทำบาปใหญ่ เตาบะฮ์แล้วแต่ใจยังไม่มั่นคง จะทำให้มั่นคงได้อย่างไร",
+   "opening": {"type": "question", "seg": 1, "from": "qa", "quote": "อดีตเคยทำบาปใหญ่ ทั้งๆที่รู้ดีว่าไม่ควรทำ"},
+   "closing": {"type": "conclusion", "seg": 5, "from": "qa", "quote": "ถ้าอยากมั่นคง เอาตัวเองไปอยู่กับบรรยากาศที่ทำให้อีมานเพิ่ม อินชาอัลลอฮฺจะช่วยได้เยอะเลย"},
+   "segments": [
+    {"n": 1, "function": "question"},
+    {"n": 2, "function": "question"},
+    {"n": 3, "function": "text"},
+    {"n": 4, "function": "explain"},
+    {"n": 5, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "3 วิ บทถอดเพี้ยน ('อีก162') น่าจะอ่านคำถามสะดุด", "drop_reason": ["stutter"], "adds": "ต่อคำถาม: เตาบะฮ์แล้วแต่ใจไม่มั่นคง + เริ่มตอบ อ้างซูเราะฮ์ 57:16", "relation": "continue", "deixis": {"word": "แต่", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "25 วิ ที่บทถอดได้แค่ 'แปลตามความหมาย' — น่าจะเป็นเสียงอ่านอายะฮ์ภาษาอาหรับ", "drop_reason": ["arabic_only"], "adds": "คำแปลอายะฮ์ 57:16 ใจแข็งกระด้างเพราะเวลาเนิ่นนาน", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 3 ตัดกลางคำ"}, "arabic": "translation_only"},
+    {"n": 3, "dropped": "15 วิ ที่แทบไม่มีคำพูด (เว้นจังหวะ/เปิดเอกสาร)", "drop_reason": ["pause"], "adds": "สรุปอายะฮ์: ห่างบรรยากาศอีมานนาน อีมานจะอ่อน", "relation": "conclusion", "deixis": {"word": "ว่า (ท้ายท่อน 3)", "same_referent": true, "note": "ท่อน 3 จบที่ 'สรุปออกมาสั้นๆ ว่า' แล้วเชื่อมเข้าข้อสรุปตรงๆ ท้ายตัดกลางคำ"}, "arabic": "unclear"},
+    {"n": 4, "dropped": "ทวนว่าอัลลอฮฺใช้คำ 'เวลาเนิ่นนาน' สรุปซ้ำว่าอีมานอ่อน", "drop_reason": ["repeat"], "adds": "อีมานอ่อนแล้วจะกลับไปทำบาป ต้องอยู่ในบรรยากาศอีมาน", "relation": "cause_effect", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 12,
+   "title": "อิบาดะฮ์มากขึ้น ชีวิตดีขึ้น",
+   "question": "ทำอิบาดะฮ์ให้มากแล้วจะได้อะไรในโลกนี้",
+   "opening": {"type": "command_warning", "seg": 1, "from": "late", "quote": "ฝากพวกเรานะครับ ให้เรายึดมั่นในศาสนา ทำอิบาดะฮ์ให้สุดความสามารถ"},
+   "closing": {"type": "conclusion", "seg": 2, "from": "late", "quote": "อัลลอฮฺก็จะประทานความเมตตา ชีวิตที่ดีเพิ่มให้เราอีกต่อๆไป"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "explain"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "'โดยเฉพาะในเดือนรอมฎอนเนี่ยนะครับ'", "drop_reason": ["live_audience"], "adds": "เก็บสุนัตให้มาก เราไม่รู้ว่าจะตายเมื่อไหร่ ชีวิตที่ดีตาม 16:97", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ตัดคำผูกเวลา (รอมฎอน) ให้คลิปใช้ได้ทุกช่วง ท้ายท่อน 1 ตัดกลางคำ"}, "arabic": "none"}
+   ]
+  }
+ ],
+ "unused": [
+  {"range": "0.00-6.31", "summary": "สลาม ทักทาย มาแม่ฟ้าหลวงครั้งแรก ถือศีลอด รอมฎอน นอนน้อย แนะนำ 2 คลิป ยอดมุสลิมใหม่", "reason": "intro_outro"},
+  {"range": "7.09-10.54", "summary": "อธิบายลาอิลาฮะ คำพูดซากิร์ ไนก์ คนไทยโตมากับการกราบไหว้ อเทวนิยมยังติดความรู้สึกศาสนา", "reason": "tangent"},
+  {"range": "11.07-13.26", "summary": "หาศาสนาใหม่เจออิสลามกับคริสต์ คลิปเรื่องหมูยอดวิวสูง ฟิฏเราะฮ์", "reason": "tangent"},
+  {"range": "22.37-23.48", "summary": "ถ้ามีคนสนใจและมั่นใจ ให้รีบพูดชวน นบีเป็นผู้แจ้งข่าวดีและเตือน เกริ่นเรื่องคนถัดไป", "reason": "tangent"},
+  {"range": "26.21-28.29", "summary": "ทวนรายละเอียดการตาย พี่น้องเสียใจมาถามผม กาฟิรที่ดื้อตายไปนรก", "reason": "repeat_of_used"},
+  {"range": "29.12-30.49", "summary": "คนที่เกรงใจช่วยอะไรไม่ได้ อายะฮ์วันที่ทรัพย์และลูกหลานไร้ประโยชน์ อธิบาย 'อย่าตายเว้นแต่เป็นมุสลิม'", "reason": "tangent"},
+  {"range": "34.54-37.37", "summary": "ติดปู่ย่าตายาย ให้เอาคลิป 4–5 ตัวของผมไปให้ดู อิบาดะฮ์แล้วได้ชีวิตดี", "reason": "tangent"},
+  {"range": "37.51-40.30", "summary": "คนที่อยากรับแต่ติดพ่อแม่เข้าใจคำพูดแบบนี้ ทำไมถึงอยากรับ", "reason": "repeat_of_used"},
+  {"range": "43.00-47.25", "summary": "คนที่รับทันก่อนตาย ให้ขอบคุณอัลลอฮฺ ลิสต์ความช่วยเหลือไว้ทบทวนตอนขี้เกียจ มุสลิมใหม่เข้าสวรรค์ได้", "reason": "too_long_story"},
+  {"range": "52.22-53.33", "summary": "นิยามบาปด่าน 1 (ตกศาสนา) เงื่อนไขจงใจ มีสติ ไม่ถูกบังคับ", "reason": "tangent"},
+  {"range": "53.51-58.59", "summary": "ขอหาหลักฐาน ใครง่วงพักได้ หะดีษกับสายรายงาน อิบนุอุมัร ชาวอันศอร ผู้มีศีลธรรมดีที่สุด", "reason": "audience_interaction"},
+  {"range": "59.46-1.00.54", "summary": "นักปรัชญาเก็บใส่กระเป๋า ต้องพิสูจน์พระเจ้า อัลลอฮฺเป็นเจ้าของโลกและร่างกาย", "reason": "repeat_of_used"},
+  {"range": "1.01.40-1.06.00", "summary": "พระนามอัลบัรร์ ชื่อกับลักษณะสอดคล้อง เว็บของ อ.ซะอัวรี 99 พระนาม อัลหะกีม", "reason": "tangent"},
+  {"range": "1.08.32-1.10.20", "summary": "ศัพท์ปรัชญา moral objective อ่านแล้วมึน มีเอกสารเต็ม", "reason": "tangent"},
+  {"range": "1.11.11-1.14.19", "summary": "เป้าหมายการสร้าง 51:56 เทียบเป้าหมายมหาวิทยาลัย อิบาดะฮ์คือข้อสอบ 67:2", "reason": "repeat_of_used"},
+  {"range": "1.15.04-1.16.39", "summary": "มุสลิมรู้แต่อธิบายไม่เป็น ตอบไปก่อนว่าทำข้อสอบ วิธีของกุรอาน สะสมความดี", "reason": "repeat_of_used"},
+  {"range": "1.25.14-1.26.21", "summary": "สรุปปาฏิหาริย์ภาษาและวิทยาศาสตร์ของกุรอาน อัลลอฮฺมีคุณธรรม เมตตา มีเหตุผล", "reason": "repeat_of_used"},
+  {"range": "1.27.35-1.28.39", "summary": "คำตอบแบบที่ 2: ทำตามสัญญาในโลกวิญญาณ (อะลัสตุ บิร็อบบิกุม) เคยบรรยายแล้ว", "reason": "tangent"},
+  {"range": "1.28.53-1.57.37", "summary": "เปิดช่วงถาม–ตอบ แล้วเปิดคลิปพากย์ซากิร์ ไนก์ (ศีลธรรม การขโมย ฮิตเลอร์ สวรรค์นรก)", "reason": "other_speaker"},
+  {"range": "2.06.20-2.25.35", "summary": "ขอเล่าประวัติแต่ให้ไปฟัง อ.อามีน เปิดคลิปซากิร์ ไนก์ (ศาสนา การแต่งกาย พหุภริยา) แล้วสรุปสั้น", "reason": "other_speaker"}
+ ]
+}

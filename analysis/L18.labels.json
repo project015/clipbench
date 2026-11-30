@@ -1,0 +1,161 @@
+{
+ "id": "L18",
+ "lecture_topic": "มั่นคงด้วยความรู้ เพิ่มบุญด้วยอิบาดะฮฺ — ความรู้เรื่องหัวใจต้องต่อยอดเป็นการปฏิบัติ หาตัวกระตุ้นจากคนดีและการนั่งเพิ่มอีมาน",
+ "clips": [
+  {
+   "clip_no": 1,
+   "title": "เราเกิดมาทำไม — คำถามที่ไม่ต้องเรียนก็มีอยู่ในใจ",
+   "question": "ทำไมมนุษย์ถึงหลอกตัวเองไม่ยอมหาคำตอบว่าเกิดมาทำไม ทั้งที่คำถามนี้อยู่ในฟิฏเราะฮฺ",
+   "opening": {"type": "claim", "seg": 1, "from": "early", "quote": "เป้าหมายของชีวิตมนุษย์ทุกคน ไม่ว่าจะนับถือศาสนาไหน…มีคำถามอยู่ในใจว่าเราเกิดมาทำไม"},
+   "closing": {"type": "rhetorical_question", "seg": 4, "from": "early", "quote": "หลอกตัวเองไม่ยอมหาคำตอบต่อไปว่าเราเกิดมาทำไม เป็นไปได้อย่างไร"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "question"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "conclusion"}],
+   "joints": [
+    {"n": 1, "dropped": "อัลลอฮฺใส่ไว้ข้างในเลย + พูดประโยค 'เป็นไปได้อย่างไรที่เราจะหลอกตัวเอง' รอบแรก", "drop_reason": ["repeat", "stutter"], "adds": "ตั้งคำถามเชิงวาทศิลป์: หลอกตัวเองไม่หาคำตอบได้อย่างไร", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท่อนหลังพูดประโยคเดิมซ้ำแบบเต็มกว่า เก็บรอบที่สอง"}, "arabic": "none"},
+    {"n": 2, "dropped": "'นะครับ คำตอบ' — เริ่มประโยคแล้วไม่ไปต่อ", "drop_reason": ["stutter"], "adds": "เทียบกับคำถามปรัชญาที่เกิดหลังเรียนความรู้ทางโลก", "relation": "contrast", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "ขยายซ้ำเรื่องตั้งคำถามต่อยอดเพื่อพัฒนาความรู้ทางโลก วนพูด 'ต่อไปต่อไป'", "drop_reason": ["repeat", "unnecessary"], "adds": "หักกลับ: แต่คำถามเกิดมาทำไมไม่ต้องเรียนอะไรเลย", "relation": "contrast", "deixis": {"word": "แต่", "same_referent": true, "note": "แต่ ยังค้านกับคำถามทางโลกในท่อน 3 ได้ตรง · หัวท่อนอาจติดเศษคำ 'ทางโลก'"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 2,
+   "title": "รู้แล้วว่าจริง แต่ยังลังเลจะรับอิสลาม",
+   "question": "รู้แล้วว่าอิสลามจริงแต่กลัวอุปสรรค ควรชั่งอย่างไร และทำไมต้องเตรียมใจรับการทดสอบ",
+   "opening": {"type": "audience_target", "seg": 1, "from": "early", "quote": "คนที่มารับอิสลามที่นั่งอยู่เนี่ย กว่าเขาจะมารับอิสลามได้…ศึกษากันกี่ปี"},
+   "closing": {"type": "conclusion", "seg": 2, "from": "early", "quote": "เพราะฉะนั้นเมื่อกล่าวว่าเราศรัทธาแล้วก็เตรียมตัวเอาไว้…จะต้องถูกทดสอบอย่างแน่นอน"},
+   "segments": [{"n": 1, "function": "story"}, {"n": 2, "function": "conclusion"}],
+   "joints": [
+    {"n": 1, "dropped": "ทวนความหมายอายะฮฺ 29:2 รอบสอง 'มนุษย์คิดหรือว่า…' แล้วว่า 'อัลลอฮฺพูดไว้ชัด'", "drop_reason": ["repeat"], "adds": "สรุปลงมือ: ศรัทธาแล้วเตรียมรับการทดสอบ", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "สรุปจากอายะฮฺที่ท่อน 1 แปลไว้แล้ว · หัวท่อนติดเศษ 'เจนในกุรอาน' จากคำว่า 'ชัดเจน'"}, "arabic": "unclear"}
+   ]
+  },
+  {
+   "clip_no": 3,
+   "title": "เชื่ออย่างเดียวไม่พอ — ความรู้ 2 แบบ หัวใจกับการปฏิบัติ",
+   "question": "ฟังบรรยายมาทั้งปีแต่อิบาดะฮฺไม่เพิ่ม เกิดอะไรขึ้น — ความรู้แบบไหนที่เพิ่มผลบุญ",
+   "opening": {"type": "definition", "seg": 1, "from": "early", "quote": "การให้ความรู้เนี่ยจะมีอยู่ 2 แบบหลักๆ ก็คือความรู้ที่เราจะต้องเชื่อให้มันถูก"},
+   "closing": {"type": "conclusion", "seg": 11, "from": "early", "quote": "ข้ามสะพานซิรอฏช้าหรือเร็ว…ขึ้นอยู่กับการปฏิบัติความดี อิบาดะฮฺของเรา"},
+   "segments": [{"n": 1, "function": "definition"}, {"n": 2, "function": "example"}, {"n": 3, "function": "definition"}, {"n": 4, "function": "example"}, {"n": 5, "function": "question"}, {"n": 6, "function": "explain"}, {"n": 7, "function": "bridge"}, {"n": 8, "function": "question"}, {"n": 9, "function": "bridge"}, {"n": 10, "function": "explain"}, {"n": 11, "function": "conclusion"}],
+   "joints": [
+    {"n": 1, "dropped": "ทวนว่าความรู้มี 2 แบบ แบบแรกเรื่องหัวใจ เชื่อให้ถูก ยึดมั่นให้ถูก", "drop_reason": ["repeat"], "adds": "ตัวอย่าง: อัลลอฮฺอยู่ไหน — เชื่อถูกแล้วจบ", "relation": "example_after_claim", "deixis": {"word": "เช่น", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "ตัวอย่างเพิ่ม 2 ข้อ: ฟื้นคืนชีพ, มุงกัรนะกีรสอบสวนในกุบูร", "drop_reason": ["dup_example"], "adds": "สรุปแบบแรกง่าย แล้วเปิดแบบที่ 2 ความรู้ภาคปฏิบัติ", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "สรุปจากตัวอย่างเดียวที่เหลือก็ยังใช้ได้"}, "arabic": "none"},
+    {"n": 3, "dropped": "'(ร่าง)กาย ความรู้ที่เกี่ยวกับร่างกายต้อง(ปฏิบัติ)' ซ้ำ", "drop_reason": ["repeat"], "adds": "ตัวอย่างตะฮัจญุด: เชื่อไหม เชื่อ", "relation": "example_after_claim", "deixis": {"word": "ยกตัวอย่างเช่น", "same_referent": true, "note": "บทถอดแบ่ง 'ร่าง|กาย' คร่อมจุดตัด ต้องฟังว่าคำขาดไหม"}, "arabic": "none"},
+    {"n": 4, "dropped": "ใครไม่เชื่อว่ามีละหมาดตกศาสนา (อิจมาอ์) + ทวนว่าเชื่อแล้วว่ามีตะฮัจญุด", "drop_reason": ["repeat", "unnecessary"], "adds": "ตั้งคำถาม: แค่เชื่ออย่างเดียวเหรอ ต้องละหมาดด้วย", "relation": "contrast", "deixis": {"word": "แต่", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 5, "dropped": "ทวน 'ต่อยอดจากการเชื่อ…ตะฮัจญุดหรือกิยามุลลัยล์ แต่เชื่ออย่างเดียว'", "drop_reason": ["repeat"], "adds": "เชื่ออย่างเดียวไม่พอ ผลบุญไม่เพิ่ม ทำได้ทุกคืน", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": "ท่อนหลังพูดวลี 'เชื่ออย่างเดียว' ซ้ำต่อเนื่องพอดี"}, "arabic": "none"},
+    {"n": 6, "dropped": "'เพราะฉะนั้นเชื่อว่ามีตะฮัจญุดและมีสิ่งให้ปฏิบัติ ปฏิบัติได้ทุกวัน'", "drop_reason": ["repeat"], "adds": "ประโยคสั้น: ตัวนี้แหละเป็นตัวเพิ่มผลบุญ", "relation": "conclusion", "deixis": {"word": "ตัวนี้แหละ", "same_referent": true, "note": "เดิมชี้ 'ปฏิบัติได้ทุกวัน' (ทิ้ง) ตอนนี้ชี้ 'ทำได้ทุกคืน' ท่อน 6 ความหมายเดียวกัน · หัวอาจติดเศษ 'ได้ทุกวัน'"}, "arabic": "none"},
+    {"n": 7, "dropped": "ทวนเรื่องหัวใจล้วน vs หัวใจ+ปฏิบัติ + สวรรค์หลายชั้นขึ้นด้วยความดีที่สะสม", "drop_reason": ["back_reference", "repeat"], "adds": "ถาม: ความดีที่สะสมอยู่ฝั่งหัวใจหรือร่างกาย + ให้ถามตัวเอง", "relation": "new_point", "deixis": {"word": "ความดีที่เราสะสมเอาไว้", "same_referent": true, "note": "ที่มาเรื่องสวรรค์หลายชั้นหายไป แต่วลียังเข้าใจได้เอง"}, "arabic": "none"},
+    {"n": 8, "dropped": "วนเรื่องอยากไปชั้นฟิรเดาส์ รู้หมดแต่ทำไม่เป็นรูปธรรม ถามใจตัวเอง", "drop_reason": ["repeat"], "adds": "ย้ำสั้น: ฟังศาสนาทั้งปีแต่อิบาดะฮฺไม่เพิ่ม ต้องถามตัวเอง", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 8 จบ 'เกิดอะไรขึ้น' ท่อน 9 'ได้ยิน' ขึ้นต้น 'เกิดอะไรขึ้น' อีก — เสี่ยงได้ยินซ้ำ"}, "arabic": "none"},
+    {"n": 9, "dropped": "ฟัรฎูไม่พูด ให้เครดิตว่าทุกคนละหมาดครบ 5 เวลา ที่พูดคือสุนัต", "drop_reason": ["live_audience", "unnecessary"], "adds": "ไล่รายการสุนัต แล้วถามว่าอยากทำเพิ่มไหมหลังฟัง", "relation": "example_after_claim", "deixis": {"word": "(สุนัต)", "same_referent": true, "note": "ทิ้งข้อจำกัดความ 'พูดเฉพาะสุนัต' แต่หัวท่อนยังได้ยินคำ 'สุนัต'"}, "arabic": "none"},
+    {"n": 10, "dropped": "ทวนเชื่อว่ามีสะพานซิรอฏเหนือนรก อีกฝั่งสวรรค์ ก็เชื่อ ก็จบ", "drop_reason": ["repeat"], "adds": "หักกลับ: ข้ามช้าเร็วขึ้นกับการปฏิบัติความดี", "relation": "contrast", "deixis": {"word": "ไอ้การ(ข้ามสะพานซิรอฏ)", "same_referent": true, "note": "ซิรอฏเกริ่นไว้ในท่อน 10 แล้ว · หัวติดเศษ 'แหละ'"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 4,
+   "title": "เชื่อว่าเป็นบาปใหญ่ แล้วถ้าพลาดไปทำล่ะ",
+   "question": "เรื่องข้อห้าม หัวใจต้องเชื่ออย่างไร และถ้าฝ่าฝืนแล้วต้องปฏิบัติอย่างไร",
+   "opening": {"type": "claim", "seg": 1, "from": "early", "quote": "เรื่องหัวใจมีอีกอย่างนึง เรื่องข้อห้าม…กินเหล้าบาปไหม บาป"},
+   "closing": {"type": "conclusion", "seg": 3, "from": "early", "quote": "ถ้าไปฝ่าฝืนก็ต้องเตาบะฮฺ ลิ้นขออภัยโทษต่ออัลลอฮฺ"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "explain"}, {"n": 3, "function": "conclusion"}],
+   "joints": [
+    {"n": 1, "dropped": "ทวน 'เชื่อด้วยหัวใจว่ากินเหล้าเป็นบาปและบาปใหญ่ด้วย'", "drop_reason": ["repeat"], "adds": "ใครว่าบาปเล็กจะตกศาสนา + ถ้าไปทำจะโยงไปภาคปฏิบัติ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หัวอาจติดเศษ 'อย่า'"}, "arabic": "none"},
+    {"n": 2, "dropped": "ทวนบาปใหญ่ + ตัวอย่างพูดคำหยาบ + 'ถ้าไปฝ่าฝืน ทำไงต่อ มาฝั่งการ(ปฏิบัติ)'", "drop_reason": ["repeat", "dup_example"], "adds": "ตอบ: ต้องเตาบะฮฺตามเงื่อนไข ใช้ลิ้นขออภัยโทษ", "relation": "question_answer", "deixis": {"word": "ทำไงอะ", "same_referent": true, "note": "ตอบ 'แต่ถ้าไปทำ' ที่ท้ายท่อน 2 ได้ตรง · ท้ายท่อน 2 ตัดกลางคำพูด (หาคำกำกับไม่เจอ)"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 5,
+   "title": "รู้สุนัตเป็นร้อย ทำได้กี่ข้อ — เราขาดตัวกระตุ้น",
+   "question": "ทำไมเรารู้ว่าอะไรเป็นสุนัตมากมายแต่ทำไม่ได้ และจะหาตัวกระตุ้นจากไหน",
+   "opening": {"type": "claim", "seg": 1, "from": "early", "quote": "ชั้นต่างๆ (ของสวรรค์) สูงขึ้นไปได้ด้วยความดีที่มากจนถึงระดับที่อัลลอฮฺตั้งไว้"},
+   "closing": {"type": "conclusion", "seg": 2, "from": "early", "quote": "คนฉลาดต้องหาเพื่อนแบบที่กระตุ้นให้เราทำอิบาดะฮฺเพิ่มขึ้น คนฉลาดต้องเป็นแบบนี้"},
+   "segments": [{"n": 1, "function": "question"}, {"n": 2, "function": "argument"}],
+   "joints": [
+    {"n": 1, "dropped": "ไม่ทำเพราะอะไร ต้องใช้เงินไหม — อิบาดะฮฺส่วนใหญ่ไม่ใช้เงิน คนที่นั่งอยู่ไม่มีใครพิการ นั่งเก้าอี้ละหมาดได้", "drop_reason": ["live_audience", "repeat"], "adds": "สรุปว่าร่างกายพร้อม ที่ขาดคือตัวกระตุ้น → เลือกคบคน", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "เหตุผลที่ 'เพราะฉะนั้น' สรุปถูกทิ้ง แต่ท่อน 2 พูดใจความเดิมซ้ำ จึงไม่ลอย"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 6,
+   "title": "ใครคือคนฉลาดที่สุดในอิสลาม",
+   "question": "ตามหะดีษ ผู้ศรัทธาแบบไหนฉลาดที่สุด และต่างจากความฉลาดแบบอื่นอย่างไร",
+   "opening": {"type": "question", "seg": 1, "from": "middle", "quote": "ใครคือคนที่ฉลาดที่สุด คอนเซ็ปต์ของอิสลาม…ใครคือผู้ที่ฉลาดที่สุด"},
+   "closing": {"type": "full_circle", "seg": 5, "from": "middle", "quote": "คนที่ฉลาดที่สุด…ก็คือคนที่นึกถึงความตายมากๆ"},
+   "segments": [{"n": 1, "function": "question"}, {"n": 2, "function": "text"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "argument"}, {"n": 5, "function": "conclusion"}],
+   "joints": [
+    {"n": 1, "dropped": "ที่มาหะดีษ (อิบนุมาญะฮฺ เชื่อถือได้) + ซอฮาบะฮฺถาม 'ผู้ศรัทธาแบบไหนฉลาดที่สุด' (มีคำอาหรับ)", "drop_reason": ["source_detail", "repeat"], "adds": "ให้ถามตัวเองว่าฉลาดไหม แล้วเล่าคำถาม–คำตอบของนบี", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 2 เล่าคำถามของซอฮาบะฮฺซ้ำ จึงทิ้งรอบแรกได้"}, "arabic": "translation_only"},
+    {"n": 2, "dropped": "กระโดดข้าม 116 วิ: 'นบีรับมาจากอัลลอฮฺเจ้าของชีวิต' + ท่อน 4–5 ที่จะเอามาใช้ทีหลัง", "drop_reason": ["reorder", "repeat"], "adds": "ข้อแม้: หะดีษนี้พูดกับผู้ศรัทธาที่รู้ว่าหลังตายมีอะไร", "relation": "continue", "deixis": {"word": "หะดีษนี้", "same_referent": true, "note": "หัวท่อนตัดกลางคำพูด"}, "arabic": "none"},
+    {"n": 3, "dropped": "ถอยหลัง 120 วิ (ไม่ได้ทิ้ง) · ข้ามท้าย 'tothebestofyourability เตรียมตัวตายให้ดีที่สุด'", "drop_reason": ["reorder"], "adds": "เทียบกับแนวคิดอื่นว่าฉลาดคือหาเงินเก่ง + เหตุผล: หลังตายยาว 50,000 ปี", "relation": "contrast", "deixis": {"word": "นี่คือ(คนที่ฉลาดที่สุด)", "same_referent": true, "note": "เดิมชี้ 'นึกถึงความตายมากๆ' ตอนนี้ชี้ 'เตรียมตัวให้ปลอดภัยหลังตาย' ท่อน 3 — แนวคิดเดียวกัน"}, "arabic": "none"},
+    {"n": 4, "dropped": "'(ความ)ดีไง ด้านขวาที่บอก การปฏิบัติความดี เรื่องใจเชื่อถูกแล้ว'", "drop_reason": ["back_reference"], "adds": "สรุปลงความดีที่สะสม แล้ววนกลับคำตอบของหะดีษ", "relation": "conclusion", "deixis": {"word": "มันอยู่ที่", "same_referent": true, "note": "'มัน' = สภาพการยืนรอตัดสิน · ท้ายท่อน 4 บทถอดแบ่ง 'ความ|ดี' คร่อมจุดตัด เสี่ยงคำขาด"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 7,
+   "title": "อดทนอยู่กับคนดี อย่าให้สายตาวอกแวก (18:28 · 20:131)",
+   "question": "อัลลอฮฺแนะนำให้หาตัวกระตุ้นทำอิบาดะฮฺจากไหน — อยู่กับใคร และอย่ามองอะไร",
+   "opening": {"type": "evidence_intro", "seg": 1, "from": "middle", "quote": "สิ่งหนึ่งที่อัลลอฮฺทรงแนะนำเราเอาไว้ในคัมภีร์อัลกุรอาน อยู่ในซูเราะฮฺ…ที่ 28 ว่า"},
+   "closing": {"type": "call_to_action", "seg": 11, "from": "middle", "quote": "เกาะคนนี้ไว้ให้แน่นเลย…จะพาเราไปสวรรค์ชั้นสูง อินชาอัลลอฮฺ"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "text"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "text"}, {"n": 5, "function": "explain"}, {"n": 6, "function": "text"}, {"n": 7, "function": "text"}, {"n": 8, "function": "bridge"}, {"n": 9, "function": "text"}, {"n": 10, "function": "text"}, {"n": 11, "function": "conclusion"}],
+   "joints": [
+    {"n": 1, "dropped": "'ซูเราะฮฺอัลกะฮฺฟิ ลำดับ 18 อายะฮฺ 28 ไปเปิดได้ ฟังให้ดี' + เสียงอ่านอาหรับ (บทถอดว่าง)", "drop_reason": ["source_detail", "arabic_only"], "adds": "คำแปลอายะฮฺ: จงอดทนอยู่กับผู้วิงวอนทั้งเช้าเย็น", "relation": "claim_evidence", "deixis": {"word": "ว่า", "same_referent": true, "note": "ท่อน 1 พูดเพี้ยนเป็น 'ซูเราะฮฺที่ 28' — ชื่อซูเราะฮฺที่ถูกอยู่ในส่วนที่ทิ้ง (ท่อน 7 พูดถูกทีหลัง)"}, "arabic": "translation_only"},
+    {"n": 2, "dropped": "อ่านแบบใคร่ครวญ แปลง่ายๆ อดทนอยู่กับคนดี การวิงวอนเป็นสัญลักษณ์ความดี ทวนเช้าเย็น", "drop_reason": ["repeat"], "adds": "อธิบาย 'เช้าเย็น' = อยู่กับเขาให้มากที่สุด + ต่อคำแปลท่อนถัดไป", "relation": "continue", "deixis": {"word": "หมายความว่า", "same_referent": true, "note": "ท่อน 2 จบที่ 'ยามเย็น' พอดี"}, "arabic": "unclear"},
+    {"n": 3, "dropped": "เป้าหมายคืออาคิเราะฮฺ หาความโปรดปรานของอัลลอฮฺ (ซ้ำ) + เสียงอาหรับท่อนถัดไป (บทถอดเพี้ยน)", "drop_reason": ["repeat", "arabic_only"], "adds": "คำแปลต่อ: อย่าให้สายตาหันเหไปจากพวกเขา", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "translation_only"},
+    {"n": 4, "dropped": "'ย้ำอีก อดทนอยู่กับคนดีไม่พอ อย่าให้สายตาหันเห'", "drop_reason": ["repeat"], "adds": "อธิบายภาษาพูด: อย่าวอกแวก หันเหไปหาความเพลิดเพลินดุนยา", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 4 ตัดกลางคำพูด"}, "arabic": "none"},
+    {"n": 5, "dropped": "'อัลลอฮฺจะกล่าวต่อไปใน(อายะฮฺนี้)'", "drop_reason": ["unnecessary"], "adds": "คำแปลซ้ำพร้อมส่วนเพิ่ม 'ขณะที่เจ้าประสงค์ความสวยงามแห่งโลกนี้'", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 5 จบที่ 'อ่ะเดี๋ยว' — คำ 'เดี๋ยว' อาจห้อยถ้าไม่มีประโยคเกริ่นตามมา · ต้องฟัง"}, "arabic": "unclear"},
+    {"n": 6, "dropped": "อธิบายซ้ำ อย่าให้ดุนยาเบี่ยงเบน เกาะกลุ่ม (ญะมาอะฮฺ) ไว้ให้ดี อยู่ในอายะฮฺนี้จริง", "drop_reason": ["repeat", "unnecessary"], "adds": "คำแปลต่อ: อย่าเชื่อฟังคนที่หัวใจละเลยการรำลึก + อธิบาย + เกริ่นฏอฮา 131", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 6 ตัดกลางคำพูด ('แห่งโลก|นี้')"}, "arabic": "unclear"},
+    {"n": 7, "dropped": "เสียงอ่านอาหรับฏอฮา 131 ราว 20 วิ (บทถอดเหลือแค่ 'วลาเจ้า')", "drop_reason": ["arabic_only"], "adds": "ประโยคเชื่อม 2 วิ: อัลลอฮฺเตือนพวกเราด้วย", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 8 หาคำกำกับหัวไม่เจอ ได้ยินแค่ 'พวกเราด้วย'"}, "arabic": "translation_only"},
+    {"n": 8, "dropped": "แปลรอบแรกติดๆขัดๆ 'อย่าทอดสายตา…' + สายตามองแล้วเกิดความอยาก + ทวนชื่อซูเราะฮฺ 20:131", "drop_reason": ["stutter", "repeat", "source_detail"], "adds": "คำแปลฏอฮา 131 แบบเรียบ", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 9, "dropped": "ตัวอย่างงานรื่นเริงมีสีสันของคนกาฟิร + แปลซ้ำ 'อย่าทอดสายตา…จากผู้(ปฏิเสธ)'", "drop_reason": ["dup_example", "repeat"], "adds": "คำแปลต่อจนจบอายะฮฺ: ทดสอบพวกเขา การตอบแทนของอัลลอฮฺดีกว่า + อธิบาย", "relation": "continue", "deixis": {"word": "ซึ่ง", "same_referent": true, "note": "ต่อจาก 'ผู้ปฏิเสธ' ได้ แต่หัวท่อน 10 อาจได้ยิน 'ผู้ปฏิเสธ' ซ้ำ · ท้ายท่อน 9 หาคำกำกับไม่เจอ"}, "arabic": "none"},
+    {"n": 10, "dropped": "ทวนชื่อและเลขซูเราะฮฺทั้ง 2 อายะฮฺ 'เตือนสติพวกเราว่า'", "drop_reason": ["source_detail", "repeat"], "adds": "สรุปลงมือ: อยู่กับคนที่กระตุ้นให้อิบาดะฮฺเพิ่ม เกาะไว้ให้แน่น", "relation": "conclusion", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 10 จบ 'อดทนเอาไว้' ท่อน 11 เปิด 'อดทนเอาตัวเอง…' ต่อคำได้"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 8,
+   "title": "มานั่งเพิ่มอีมานกันสักพัก — แต่ต้องเตรียมเรื่องมาคุย",
+   "question": "ชาวสลัฟนั่งรวมกันเพื่อเพิ่มอีมานอย่างไร และวงของเราต่างไปแค่ไหน",
+   "opening": {"type": "evidence_intro", "seg": 1, "from": "middle", "quote": "มีคำพูดจากชาวสลัฟ…ยุคที่ดีที่สุด 300 ปีแรกนับจากท่านนบี"},
+   "closing": {"type": "evidence", "seg": 6, "from": "middle", "quote": "บรรดาผู้ที่ดิ้นรนในหนทางของข้า ข้าจะนำทางพวกเขาสู่หนทางต่างๆ"},
+   "segments": [{"n": 1, "function": "definition"}, {"n": 2, "function": "question"}, {"n": 3, "function": "text"}, {"n": 4, "function": "explain"}, {"n": 5, "function": "argument"}, {"n": 6, "function": "text"}],
+   "joints": [
+    {"n": 1, "dropped": "ทวน 'ยุคที่มีความเข้าใจตกผลึก เข้าใจกุรอานหะดีษดีสุด'", "drop_reason": ["repeat"], "adds": "ถาม: ชาวสลัฟกล่าวกันอย่างไร + ที่มา เล่ม 7 หน้า 225", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "เก็บเลขเล่ม/หน้าไว้"}, "arabic": "none"},
+    {"n": 2, "dropped": "มุอาซเป็นใคร นบีบอกว่ารัก อย่าทิ้งดุอาอ์ท้ายละหมาด 'ผมบรรยายไปแล้ว'", "drop_reason": ["back_reference", "source_detail"], "adds": "คำของมุอาซ: มานั่งกันสักพักเพื่ออีมานเพิ่ม + บอกสั้นๆว่ามุอาซคือซอฮาบะฮฺ", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": "ทั้งสองฝั่งตัดกลางคำพูด เงียบ 0 วิ"}, "arabic": "unclear"},
+    {"n": 3, "dropped": "ข้าม 82 วิ: ยุคเราพูดแบบนี้ไหม ต้องเตรียมเรื่อง + ดุนยา 80% อาคิเราะฮฺ 20% (ส่วนหลังเอามาเป็นท่อน 5)", "drop_reason": ["reorder", "repeat"], "adds": "อีกสำนวน + อิมามนะวะวีอธิบาย + ต้องมีคนหลักเตรียมเนื้อหา", "relation": "continue", "deixis": {"word": "อีกสำนวน", "same_referent": true, "note": "ชี้คำของมุอาซที่ท่อน 3 เก็บไว้"}, "arabic": "none"},
+    {"n": 4, "dropped": "ถอยหลัง 114 วิ (ไม่ได้ทิ้ง) · ข้ามท้าย 'ลูกศิษย์ผมทำมาแล้ว' ไว้ใช้ท่อน 6", "drop_reason": ["reorder"], "adds": "ตรวจวงตัวเอง: นั่ง 1 ชม. คุยอาคิเราะฮฺกี่ % ผักชีโรยหน้า", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "เดิมสรุปจาก 'สลัฟเตรียมเรื่องไว้' ตอนนี้ต่อจาก 'ไม่เตรียมจะนั่งมองหน้า' — ยังสรุปได้"}, "arabic": "none"},
+    {"n": 5, "dropped": "ข้าม 96 วิ (ท่อน 4 ที่ใช้ไปแล้ว + 'ใช่ มานั่งเพิ่มอีมานกัน')", "drop_reason": ["reorder", "repeat"], "adds": "ภาคปฏิบัติ: ต้องเตรียม ต้องดิ้นรน + อายะฮฺ 29:69", "relation": "conclusion", "deixis": {"word": "อันนี้(ภาคปฏิบัติ)", "same_referent": true, "note": "เดิมชี้ 'ต้องเตรียมตัว' ท้ายท่อน 4 ตอนนี้ตามหลังเรื่อง 80/20 — เรื่องเตรียมเคยพูดในท่อน 4 จึงยังโยงได้ · ทั้งสองฝั่งตัดกลางคำพูด"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 9,
+   "title": "ทำอิบาดะฮฺแล้วได้อะไรบนโลกนี้ — ชีวิตที่ดี",
+   "question": "อัลลอฮฺตอบแทนคนทำอิบาดะฮฺในโลกนี้ด้วยไหม และตอบแทนอย่างไร",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "คนๆหนึ่งเมื่อถูกกระตุ้น…เข้าสู่ความหอมหวาน อัลลอฮฺรู้ว่าถ้าให้แต่โลกหน้ามนุษย์จะหมดกำลังใจ"},
+   "closing": {"type": "punchline", "seg": 9, "from": "middle", "quote": "อัลลอฮฺทรงรักบ่าวของพระองค์"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "text"}, {"n": 3, "function": "text"}, {"n": 4, "function": "text"}, {"n": 5, "function": "text"}, {"n": 6, "function": "text"}, {"n": 7, "function": "explain"}, {"n": 8, "function": "example"}, {"n": 9, "function": "conclusion"}],
+   "joints": [
+    {"n": 1, "dropped": "'16 อันนะห์ลฺ แปลว่าผึ้ง ซูเราะฮฺที่ 16 อายะฮฺที่…' ทวนที่มา", "drop_reason": ["source_detail", "repeat"], "adds": "ตัวบทอาหรับ 16:97 + คำแปล: ทำดีขณะศรัทธา เราจะให้ชีวิตที่ดี", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 1 เก็บเลขอายะฮฺไว้แล้ว"}, "arabic": "kept_with_translation"},
+    {"n": 2, "dropped": "'นี่ชัด เราจะมอบชีวิตที่ดีให้ อัลลอฮฺให้กำลังใจบ่าว ไม่ซ้ำเติม' (ซ้ำ)", "drop_reason": ["repeat"], "adds": "ตัวบทอาหรับท่อนท้าย 16:97 + แปล: ตอบแทนรางวัลโลกหน้าดียิ่งกว่า + เกริ่น 14:7", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 2 ตัดกลางคำพูด อาจติด 'อ่าอัน'"}, "arabic": "kept_with_translation"},
+    {"n": 3, "dropped": "'อิบรอฮีม ชื่อนบี เป็นชื่อซูเราะฮฺด้วย ที่ 14 ที่ 7'", "drop_reason": ["source_detail"], "adds": "ตัวบทอาหรับ 14:7 + แปล 'จงรำลึกขณะที่พระเจ้าประกาศว่า'", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "kept_with_translation"},
+    {"n": 4, "dropped": "แปลซ้ำ 'ประกาศเลยนะว่า ถ้าเจ้าขอบคุณ' + เสียงอาหรับ 'ละอินชะกัรตุม…' (บทถอดเพี้ยน)", "drop_reason": ["repeat", "arabic_only"], "adds": "คำแปล: ถ้าเจ้าขอบคุณ ข้าจะเพิ่มให้แน่นอน — สัญญา", "relation": "continue", "deixis": {"word": "ว่า", "same_referent": true, "note": "'ประกาศว่า' → เนื้อคำประกาศ ต่อกันพอดี"}, "arabic": "translation_only"},
+    {"n": 5, "dropped": "อธิบายว่าขอบคุณ = ทำอิบาดะฮฺ ทำฟัรฎูครบ สุนัตให้มาก ห่างข้อห้าม + บาป 3 ด่าน", "drop_reason": ["back_reference", "unnecessary"], "adds": "ตัวบทอาหรับท่อนหลัง 14:7 + แปล: ถ้าปฏิเสธ การลงโทษรุนแรง", "relation": "contrast", "deixis": {"word": null, "same_referent": null, "note": "ทิ้งคำอธิบายว่า 'ขอบคุณ' คืออะไร"}, "arabic": "kept_with_translation"},
+    {"n": 6, "dropped": "ทวนที่มา 14:7, 16:97 + บาปใหญ่อย่าทำ บาปเล็กอย่าเปิดเผย (เฟซบุ๊ก) ทำสุนัตมาก", "drop_reason": ["source_detail", "back_reference", "repeat"], "adds": "ภาคปฏิบัติ: ทำอิบาดะฮฺ/ซอดะเกาะฮฺสักพัก ปัญหาจะคลี่คลาย งานง่ายขึ้น", "relation": "cause_effect", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "เดิมสรุปจากบทสรุปที่ทิ้ง แต่ตัวบทในท่อน 2–6 รองรับได้"}, "arabic": "none"},
+    {"n": 7, "dropped": "ข้าม 315 วิ: อิลฮาม 'ง่ายเพราะเจ้าดิ้นรน' + ช่วง 56:37–60:40 ที่ไปใช้ในคลิป 10 + ลูกศิษย์ทำซอดะเกาะฮฺ", "drop_reason": ["off_topic", "unnecessary"], "adds": "อัลลอฮฺให้รู้ว่าช่วยอยู่ + ภาพเทียบ 2 คนวิงวอน", "relation": "continue", "deixis": {"word": "เขา", "same_referent": true, "note": "เดิมชี้ลูกศิษย์ที่ทำซอดะเกาะฮฺ ตอนนี้ชี้ 'บางคนที่ทำอิบาดะฮฺอยู่พักนึง' ท่อน 7 — คนประเภทเดียวกัน · หัวติดเศษ 'พระองค์' เสียงดัง"}, "arabic": "none"},
+    {"n": 8, "dropped": "เล่าภาพเปรียบ 2 คนซ้ำอีกรอบ", "drop_reason": ["repeat"], "adds": "ตอบ: คนใกล้ชิดอัลลอฮฺได้รับเร็วกว่า → มีกำลังใจ → อัลลอฮฺรักบ่าว", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 8 อาจติด 'จะนึก'"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 10,
+   "title": "ละหมาดคือการพักผ่อน — แล้วชีวิตที่ดีจะตามมา",
+   "question": "ทำอย่างไรให้ละหมาด/อิบาดะฮฺไม่เป็นภาระ และผลของการทำอย่างเอร็ดอร่อยคืออะไร",
+   "opening": {"type": "evidence_intro", "seg": 1, "from": "middle", "quote": "มีหะดีษท่านนบีพูด…การละหมาดได้ถูกทำให้เป็นที่เย็นตาสำหรับฉัน"},
+   "closing": {"type": "call_to_action", "seg": 4, "from": "middle", "quote": "ยังไม่ได้ดิ้นรน ไปดิ้นรนก่อนนะครับ…อัลลอฮฺจะช่วยเหลือ"},
+   "segments": [{"n": 1, "function": "text"}, {"n": 2, "function": "text"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "conclusion"}],
+   "joints": [
+    {"n": 1, "dropped": "แปลหะดีษเย็นตาซ้ำ 'เย็นใจ ชื่นฉ่ำ มีความสุขสำหรับฉัน'", "drop_reason": ["repeat"], "adds": "หะดีษที่สอง: นบีบอกบิลาล 'เราจะพักผ่อนด้วยการละหมาด'", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "unclear"},
+    {"n": 2, "dropped": "ทวนหะดีษบิลาล (อาจมีคำอาหรับ 'อัรฮินา บิฮา' — บทถอดเพี้ยน)", "drop_reason": ["repeat"], "adds": "อธิบายมายด์เซ็ต + หะดีษเท้าบวม + พักด้วยละหมาด ไม่ใช่พักจากละหมาด", "relation": "continue", "deixis": {"word": "อันนี้", "same_referent": true, "note": "ชี้หะดีษบิลาลที่ท่อน 2 เก็บไว้ · หัวตัดกลางคำพูด"}, "arabic": "unclear"},
+    {"n": 3, "dropped": "ถอยหลัง 243 วิ (ไม่ได้ทิ้ง) · ข้ามท้าย 'อัลลอฮฺจะตอบแทนชีวิตที่ดี ยำเกรงแล้วมีทางออก'", "drop_reason": ["reorder"], "adds": "ผล: ชีวิตที่ดี (หะยาตันฏ็อยยิบะฮฺ) หัวใจสงบ ปัญหาคลี่คลาย → ไปดิ้นรน", "relation": "cause_effect", "deixis": {"word": "สภาพที่ผมบอก", "same_referent": true, "note": "เดิมชี้ช่วงดิ้นรน/อิลฮามก่อน 56:37 ตอนนี้ชี้ 'ละหมาดอย่างมีความสุข' ท่อน 3 และประโยคถัดไปนิยามเองว่า 'ทำอิบาดะฮฺอย่างเอร็ดอร่อย' · ท้ายท่อน 3 ตัดกลางคำพูดที่ระดับเสียงสูง"}, "arabic": "none"}
+   ]
+  }
+ ],
+ "unused": [
+  {"range": "0.00-3.00", "summary": "สลาม ทักเจ้าภาพบ้านบังบี อธิบายชื่อ แนะนำคุณบูดี้และมุสลิมใหม่ที่มาร่วมฟัง", "reason": "intro_outro"},
+  {"range": "4.57-9.18", "summary": "ฟังศาสนาบนฐานว่าอิสลามจริง มุสลิมใหม่ศึกษาพิสูจน์มาแล้ว คนอื่นไปดูคลิปพิสูจน์ ยุคข้อคลุมเครือ", "reason": "tangent"},
+  {"range": "11.46-13.08", "summary": "ทดสอบตามบริบทมุสลิมใหม่/เดิม ถามตัวเองว่าฟังแล้วได้อะไร ความรู้เพิ่มแต่อีมานไม่เพิ่มได้ไหม", "reason": "repeat_of_used"},
+  {"range": "17.24-18.26", "summary": "วนเรื่องสวรรค์หลายชั้น อยากไปฟิรเดาส์ แต่ทำความดีไม่เป็นรูปธรรม ให้ถามใจตัวเอง", "reason": "repeat_of_used"},
+  {"range": "30.07-39.20", "summary": "คนทั่วไปเลือกอ่านกุรอาน 15 นาที vs ศึกษาหนังสือ ความรู้หัวใจเรียนเร็ว หนังสือหลักศรัทธา 500 หน้า", "reason": "tangent"},
+  {"range": "1.03.01-2.09.21", "summary": "อัลวะดูด ส่งไม้ให้อาจารย์อีกท่าน (ทดสอบ ข้อคลุมเครือ กุรอานกับวิทยาศาสตร์) ผู้จัดรายงานยอดรับอิสลาม", "reason": "other_speaker"}
+ ]
+}

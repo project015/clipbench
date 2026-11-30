@@ -1,0 +1,239 @@
+{
+ "id": "L14",
+ "lecture_topic": "ทุกศาสนาสอนให้เป็นคนดีจริงหรือ? — บรรยาย อ.ชารีฟ ที่ มจพ.: สูตรความสำเร็จ · ศาสนาถูกพร้อมกันไม่ได้ · ประวัติตัวเอง · พิสูจน์กุรอาน · ถาม-ตอบนักศึกษา",
+ "clips": [
+  {
+   "clip_no": 1,
+   "title": "สูตรแห่งความสำเร็จ 3 ขั้นจากอัลกุรอาน",
+   "question": "อยากเรียนเก่ง/ทำงานสำเร็จ ต้องทำอย่างไรตามอัลกุรอาน",
+   "opening": {"type": "claim", "seg": 1, "from": "early", "quote": "อายะนี้สูตรแห่งความสำเร็จ จำเอาไว้ให้ดีน้องๆ นักศึกษาทั้งหลาย"},
+   "closing": {"type": "call_to_action", "seg": 6, "from": "early", "quote": "อันนี้ฝากเอาไว้เบื้องต้นสำหรับพี่น้องนักศึกษามุสลิมทุกท่าน"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "text"}, {"n": 3, "function": "bridge"}, {"n": 4, "function": "text"}, {"n": 5, "function": "conclusion"}, {"n": 6, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "ไม่ได้ทิ้ง — ถอยกลับ 94 วิ ไปเอาเสียงอ่านอายะฮฺ 3:160 ที่พูดก่อนประโยคเปิด", "drop_reason": ["reorder"], "adds": "ตัวบท 3:160 + คำแปล ถ้าอัลลอฮฺช่วยไม่มีใครชนะ", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 1 จบที่ 'อายะห์ที่ 160' แล้วต่อตัวบททันที"}, "arabic": "kept_with_translation"},
+    {"n": 2, "dropped": "ข้ามท่อน 1 ที่ใช้ไปแล้ว + ต้องเรียนรู้ทำยังไงให้อัลลอฮฺช่วย + ขายหนังสือบาป 3 ด่าน 'เหลือเล่มเดียว'", "drop_reason": ["repeat", "source_detail", "live_audience"], "adds": "ตั้งป้าย 'การช่วยเหลือของอัลลอฮฺ = อันดับ 1'", "relation": "conclusion", "deixis": {"word": "การช่วยเหลือ (ของอัลลอฮฺ)", "same_referent": true, "note": "ท่อน 1 วิ ใช้เป็นหัวข้อขั้นที่ 1"}, "arabic": "none"},
+    {"n": 3, "dropped": "'2 การ' พูดผิดแล้วเริ่มใหม่", "drop_reason": ["stutter"], "adds": "ขั้นที่ 2 ดิ้นรน + อายะฮฺ 29:69", "relation": "continue", "deixis": {"word": "สเต็ปต่อมา", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 4, "dropped": "อธิบายซ้ำว่า 'แนวทางต่างๆ' คือทางที่ถูก ดิ้นรนจนเจออิสลาม", "drop_reason": ["repeat", "unnecessary"], "adds": "บริสุทธิ์ใจ + ขั้นที่ 3 ปรึกษาผู้รู้ + สรุปสูตรครบ", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 5, "dropped": "งานวันนี้จัดสำเร็จได้ก็เพราะทำตาม 3 สเต็ปนี้", "drop_reason": ["live_audience"], "adds": "ประโยคฝากปิดคลิป", "relation": "conclusion", "deixis": {"word": "อันนี้", "same_referent": true, "note": "เดิมชี้ 3 สเต็ป ในคลิปก็ยังชี้ 3 สเต็ป"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 2,
+   "title": "ตำราไลฟ์โค้ชที่ดีที่สุดคืออัลกุรอาน",
+   "question": "มีปัญหาชีวิตควรไปหาไลฟ์โค้ชหรือกลับไปหาอะไร",
+   "opening": {"type": "claim", "seg": 1, "from": "early", "quote": "การที่เราใช้ชีวิตตามที่อัลลอฮฺสั่ง อัลลอฮฺสัญญาว่าจะให้ชีวิตที่ดี"},
+   "closing": {"type": "rhetorical_question", "seg": 7, "from": "early", "quote": "เจ้าของชีวิตเราจะไม่ให้ทางออกกับปัญหาชีวิตเราเอาไว้ เป็นไปได้อย่างไร"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "definition"}, {"n": 3, "function": "argument"}, {"n": 4, "function": "conclusion"}, {"n": 5, "function": "explain"}, {"n": 6, "function": "explain"}, {"n": 7, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "ชื่อซูเราะฮฺอันนะห์ลฺ 16:97 'ลองไปดูกันได้'", "drop_reason": ["source_detail"], "adds": "นิยามชีวิตที่ดี = สุขแท้ในศาสนา", "relation": "continue", "deixis": {"word": "ชีวิตที่ดี", "same_referent": true, "note": "ท้ายท่อน 1 ค้างคำ 'ซูเราะห์อัน'"}, "arabic": "none"},
+    {"n": 2, "dropped": "พิสูจน์แล้วอิสลามแท้ คู่มือ=กุรอาน+ซุนนะฮฺ (เก็บไว้ใช้เป็นท่อน 5)", "drop_reason": ["reorder", "back_reference"], "adds": "ยกคนไปหาไลฟ์โค้ช เทียบกับคู่มือจากเจ้าของชีวิต", "relation": "new_point", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "เจ้าของชีวิตรู้ปัญหาและรักเรา (เก็บไว้ท้ายคลิป) + ไลฟ์โค้ชก็มีปัญหาเอง", "drop_reason": ["reorder", "repeat"], "adds": "ฟันธง 'ตำราไลฟ์โค้ชที่ดีที่สุดคือกุรอาน'", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "ยังตามหลัง 'กุรอานมาจากเจ้าของชีวิตเรา' ได้"}, "arabic": "none"},
+    {"n": 4, "dropped": "ถอยหลัง 127 วิ · ข้าม 'ไม่ได้พูดเอาเท่ เปิดกุรอานไม่เจอต้องไปถามผู้รู้'", "drop_reason": ["reorder"], "adds": "วิธีใช้คู่มือ: กลับไปหากุรอาน ซุนนะฮฺ ไม่เป็นก็ถามผู้รู้", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 5 ติดพยางค์ท้ายเศาะละวาต 'ซลัม'"}, "arabic": "unclear"},
+    {"n": 5, "dropped": "ท่อน 3-4 ที่ใช้ไปแล้ว + 'ศาสนามีทางออกไว้อย่างไร'", "drop_reason": ["repeat", "reorder"], "adds": "ผู้รู้ที่อธิบายเป็นรูปธรรม + เจ้าของชีวิตรักเรา 14:7 + 16:97", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": "'ปรึกษาผู้รู้ ถ้าไม่รู้' ต่อ 'ต้องไปปรึกษาผู้รู้'"}, "arabic": "none"},
+    {"n": 6, "dropped": "ถอยหลัง 127 วิ · ข้าม 'ทุกคนต้องการความสุข สุขแท้คือสวรรค์'", "drop_reason": ["reorder", "off_topic"], "adds": "คำถามทิ้งท้าย เจ้าของชีวิตจะไม่ให้ทางออกได้อย่างไร", "relation": "conclusion", "deixis": {"word": "แบบนี้", "same_referent": true, "note": "เดิมชี้ 'รักเรา มีแต่จะให้' ท่อน 6 ก็พูดเรื่องเดียวกัน"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 3,
+   "title": "ทุกศาสนาจะถูกพร้อมกันได้ไหม",
+   "question": "ถ้าทุกศาสนาสอนให้เป็นคนดี ทุกศาสนาถูกพร้อมกันได้ไหม",
+   "opening": {"type": "question", "seg": 1, "from": "early", "quote": "ทุกศาสนาสอนให้เป็นคนดีจริงหรือ"},
+   "closing": {"type": "conclusion", "seg": 10, "from": "early", "quote": "มันจะถูกทั้งคู่ไม่ได้ ถูกมั้ย นี่เราจริงใจ บางทีอาจจะเจ็บหน่อย"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "argument"}, {"n": 3, "function": "argument"}, {"n": 4, "function": "example"}, {"n": 5, "function": "argument"}, {"n": 6, "function": "example"}, {"n": 7, "function": "example"}, {"n": 8, "function": "argument"}, {"n": 9, "function": "argument"}, {"n": 10, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "หนังสือบางๆ 69 หน้า + 'ทุกคนอาจสงสัยว่าศาสนาเราแท้ไหม' (ไปใช้ในคลิป 4)", "drop_reason": ["source_detail", "live_audience"], "adds": "สมมติ ถ้าพุทธแท้ อิสลามกับคริสต์ตกนรกทั้งคู่", "relation": "question_answer", "deixis": {"word": "ผมตั้งคำถามนะ", "same_referent": true, "note": "เดิมตั้งคำถามว่าอิสลามแท้ไหม ในคลิปฟังเป็นตั้งคำถามตามชื่อเรื่อง"}, "arabic": "none"},
+    {"n": 2, "dropped": "พูดซ้ำ 'สมมุติพุทธแท้ ทั้งอิสลามทั้งคริสต์ตกนรกทั้ง'", "drop_reason": ["repeat"], "adds": "เหตุผล: ไม่ได้ทำตามคำสอนพุทธ", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 3 ติด 'คู่' จากประโยคซ้ำ"}, "arabic": "none"},
+    {"n": 3, "dropped": "'ต้องอ่านเล่มนี้' + หลักฐานผู้สร้าง + สมมติคริสต์/อิสลาม (ย้ายไปท่อน 5, 9)", "drop_reason": ["source_detail", "reorder", "off_topic"], "adds": "ตัวอย่าง ฆ่าสัตว์บาป vs กุรบานได้บุญ", "relation": "example_after_claim", "deixis": {"word": "ยกตัวอย่างเช่น", "same_referent": true, "note": "เดิมอยู่หลังสมมติอิสลาม ย้ายมาต่อสมมติพุทธ ยังเทียบพุทธ-อิสลามเหมือนเดิม"}, "arabic": "none"},
+    {"n": 4, "dropped": "ถอยหลัง 134 วิ · ข้ามมุกเชือดวัว ไก่ 'มีใครมังสวิรัติไหม'", "drop_reason": ["reorder", "dup_example"], "adds": "สมมติ ถ้าคริสต์ถูก", "relation": "new_point", "deixis": {"word": "แต่ถ้า", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 5, "dropped": "ข้าม 274 วิ: สมมติอิสลาม ตัวอย่าง เปรียบมะเร็ง 'ความจริงเจ็บ'", "drop_reason": ["reorder", "repeat", "off_topic"], "adds": "ความเชื่อคริสต์ พระเยซูเป็นพระเจ้าและลูกพระเจ้า", "relation": "example_after_claim", "deixis": {"word": "คริสต์เนี่ย", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "'อันนี้เป็นปัญหาเพราะขัดกัน' ซ้ำ", "drop_reason": ["repeat"], "adds": "ตายบนไม้กางเขน", "relation": "continue", "deixis": {"word": "แล้วก็", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "พระเจ้าตายไม่ได้ ขัดสติปัญญา + 'เราไม่ได้ดูถูก'", "drop_reason": ["unnecessary", "repeat"], "adds": "มาตรฐานคริสต์: ไม่เชื่อ = นรก", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 8, "dropped": "ถอยหลัง 326 วิ · ข้าม 'ผมตั้งคำถามแบบนี้ อัลลอฮฺเตาฟีก' (ไปใช้คลิป 4)", "drop_reason": ["reorder"], "adds": "สมมติ ถ้าอิสลามถูก", "relation": "new_point", "deixis": {"word": "แต่ถ้า", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 9, "dropped": "ตัวอย่างฆ่าสัตว์ (ใช้แล้ว) + มุกกินเนื้อ + 'บาปๆ นรกๆ ถูกทั้งคู่ได้อย่างไร'", "drop_reason": ["reorder", "repeat"], "adds": "เทียบเพื่อหาความจริง ไม่ได้หาเรื่อง", "relation": "conclusion", "deixis": {"word": "เราเทียบ", "same_referent": true, "note": "เดิมชี้การเทียบพุทธ-อิสลาม ตอนนี้ครอบทั้ง 3 สมมติ"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 4,
+   "title": "จากเด็กที่ตั้งคำถาม สู่ 400 คนรับอิสลามในปีเดียว",
+   "question": "อ.ชารีฟมาทำงานพิสูจน์อิสลามให้ต่างศาสนิกได้อย่างไร",
+   "opening": {"type": "story", "seg": 1, "from": "early", "quote": "เราอาจจะเกิดในครอบครัวมุสลิม ผมก็เกิดในครอบครัวมุสลิม"},
+   "closing": {"type": "conclusion", "seg": 22, "from": "middle", "quote": "เราไม่ต้องเปลี่ยนศาสนาเลย อยู่ในศาสนาที่แท้จริงอยู่แล้ว อัลฮัมดุลิลลาฮฺ"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "story"}, {"n": 3, "function": "story"}, {"n": 4, "function": "story"}, {"n": 5, "function": "bridge"}, {"n": 6, "function": "story"}, {"n": 7, "function": "story"}, {"n": 8, "function": "story"}, {"n": 9, "function": "story"}, {"n": 10, "function": "story"}, {"n": 11, "function": "story"}, {"n": 12, "function": "story"}, {"n": 13, "function": "bridge"}, {"n": 14, "function": "story"}, {"n": 15, "function": "story"}, {"n": 16, "function": "story"}, {"n": 17, "function": "story"}, {"n": 18, "function": "story"}, {"n": 19, "function": "story"}, {"n": 20, "function": "explain"}, {"n": 21, "function": "conclusion"}, {"n": 22, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "'นี่คือแผนการของอัลลอฮฺ ให้ผมตั้งคำถามตอน ม.ปลาย'", "drop_reason": ["unnecessary"], "adds": "คำถาม 'ศาสนาที่นับถือของแท้ไหม' + ผู้ฟังก็คงสงสัย", "relation": "continue", "deixis": {"word": "ว่า", "same_referent": true, "note": "'ตั้งคำถามกับชีวิต | ว่าเอ๊ะ…' ต่อกันได้"}, "arabic": "none"},
+    {"n": 2, "dropped": "ข้าม 10 นาที: สมมติศาสนาถูก/ผิดทั้งหมด (คือเนื้อคลิป 3)", "drop_reason": ["off_topic"], "adds": "สุดท้ายอัลลอฮฺเตาฟีกให้", "relation": "continue", "deixis": {"word": "สุดท้ายเวลาตั้งคำถาม", "same_referent": true, "note": "เดิมตามหลังสมมติศาสนา ตอนนี้ตามหลัง 'ศาสนาเราแท้ไหม' ยังเรื่องเดียวกัน"}, "arabic": "none"},
+    {"n": 3, "dropped": "'ตั้งคำถามแล้วหยุดก็ได้' + 'บอกไปแล้ว' อายะฮฺ 29:69 ซ้ำ", "drop_reason": ["back_reference", "repeat"], "adds": "ดิ้นรนด้วยความจริงใจ อัลลอฮฺพาไปเรียนอินเดีย", "relation": "continue", "deixis": {"word": "ผมดิ้นรน", "same_referent": true, "note": "ท้ายท่อน 3 ขาดที่ 'อัลลอฮฺช่วย' ก่อน 'เหลือ'"}, "arabic": "none"},
+    {"n": 4, "dropped": "อยู่อินเดีย 6 ปีลำบาก (ซ้ำ)", "drop_reason": ["repeat", "unnecessary"], "adds": "ระหว่างเรียนไปเจอ…", "relation": "continue", "deixis": {"word": "แล้วก็", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 5, "dropped": "'ดอกเตอร์ ไม่ได้เจอตัวเป็นๆ ตอนแรกไป'", "drop_reason": ["stutter", "unnecessary"], "adds": "เพื่อนต่างชาติยื่นออดิโอแคสเซ็ตให้", "relation": "continue", "deixis": {"word": "(ไปเจอ) เพื่อน", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "อธิบายตลับเทปคืออะไร ถามผู้ฟังว่ามีไหม + เพื่อนแอฟริกาผิวดำ", "drop_reason": ["live_audience", "unnecessary"], "adds": "เทปตลับ 'ลองไปฟังดู'", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "'Audio | เทปตลับ' ต่อคำ"}, "arabic": "none"},
+    {"n": 7, "dropped": "ภาษาอังกฤษดี เรียนฟัรฎูอีนจบ ป.6 มุก 'ไม่พูดดีกว่า เดี๋ยวนอกรอบ' เล่าเพื่อนซ้ำ", "drop_reason": ["off_topic", "repeat", "live_audience"], "adds": "ฟังแล้วตกใจ อิสลามเชิงประจักษ์ = ดร.ซากิร์ ไนก์", "relation": "continue", "deixis": {"word": "ฟังแล้ว", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 8, "dropped": "20 ปีก่อน Does God exist ไปหาวิดีโอ ก๊อปเก็บ ยูทูบเต็มไปหมด", "drop_reason": ["source_detail", "unnecessary"], "adds": "เก็บเป็นพิพิธภัณฑ์ ไม่เคยคิดจะพูดให้ต่างศาสนิกฟัง", "relation": "continue", "deixis": {"word": "ทั้งออดิโอทั้งวีดีโอ", "same_referent": true, "note": "ท้ายท่อน 8 ติดธงหาคำกำกับไม่เจอ"}, "arabic": "none"},
+    {"n": 9, "dropped": "ซ้ำ 'ไม่เคยเกิดขึ้นในหัวว่าจะพูดอิสลามให้ต่างศาสนิก'", "drop_reason": ["repeat"], "adds": "เดิมเห็นแต่รับอิสลามเพราะแต่งงาน คลิปเปลี่ยนความคิด", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 10, "dropped": "ซากิร์ยกไบเบิลบทนั้นข้อนี้ ได้อิทธิพลจาก อะฮฺมัด ดีดาต", "drop_reason": ["source_detail", "off_topic"], "adds": "จบอินเดียกลับไทย ชัดแล้ว อยู่ไม่ได้", "relation": "continue", "deixis": {"word": "หลังจากนั้น", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 11, "dropped": "ข้าม 8 นาที: 'เกิดพลัง กลับไทยเริ่มคนเดียว' (ไปเป็นท่อน 13) + อ.อามีน ทีวี มูดี้ 400 คน", "drop_reason": ["reorder", "repeat"], "adds": "ต้องทำงาน เขียนหนังสือพิสูจน์พระเจ้า คนส่วนใหญ่ไม่ใช่มุสลิม", "relation": "repetition_merge", "deixis": {"word": "อยู่ไม่ได้", "same_referent": true, "note": "ต้นฉบับ 45.0x อยู่ต่อจากมุก 'ซอฟ' อาจพูดคนละบริบท ในคลิปอ่านเป็นตัว อ.ชารีฟ"}, "arabic": "none"},
+    {"n": 12, "dropped": "ถอยหลัง 496 วิ · ข้าม 'เอาอิสลามไปบอก เขียนหนังสือ ทำสื่อ' (ไปเป็นท่อน 15)", "drop_reason": ["reorder"], "adds": "เริ่มตัวคนเดียว ไม่มีใคร", "relation": "continue", "deixis": {"word": "ก็เลย", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 13, "dropped": "'ยังไม่มี เอาคนคนเดียวเลย' ซ้ำ", "drop_reason": ["repeat"], "adds": "ฉายเดี่ยวไปโบสถ์ ไปวัด คุยกับพระ บาทหลวง", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 14, "dropped": "ข้าม 8 นาที (ไม่มีใครทำงานร่วม + ช่วงที่ใช้เป็นท่อน 16-21)", "drop_reason": ["reorder"], "adds": "เขียนหนังสือ ทำคลิปพิสูจน์พระเจ้า มีปิยะมาช่วย ลงยูทูบ", "relation": "continue", "deixis": {"word": "แล้วก็", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 15, "dropped": "ถอยหลัง 498 วิ · ข้ามคลิปคลาสสิก 'อิสลามคือคำตอบสุดท้าย' 10 ปีก่อน", "drop_reason": ["reorder", "source_detail"], "adds": "อัลลอฮฺช่วยเรื่อยๆ ได้รู้จัก อ.อามีน", "relation": "continue", "deixis": {"word": "หลังจากนั้น", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 16, "dropped": "'อัลลอฮฺวางแผน สำคัญที่สุดคือจริงใจ อยู่คนเดียว' (ย้ายไปเป็นท่อน 21)", "drop_reason": ["reorder"], "adds": "เริ่มเป็นที่รู้จัก ขึ้นทีวีมุสลิม ทั่วประเทศ", "relation": "continue", "deixis": {"word": "จนกระทั่ง", "same_referent": true, "note": "เสียคู่ตรงข้าม 'อยู่คนเดียว → เป็นที่รู้จัก' ไป"}, "arabic": "none"},
+    {"n": 17, "dropped": "'ไม่คิดไม่ฝัน จบอินเดีย ไม่ได้จบอัซฮัร' (ย้ายไปเป็นท่อน 20)", "drop_reason": ["reorder"], "adds": "คุณมูดี้เข้ามาในชีวิต", "relation": "continue", "deixis": {"word": "หลังจากนั้น", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 18, "dropped": "'เป็นมา เห็นผลงานที่ผมดะอฺวะฮฺอยู่' ซ้ำ", "drop_reason": ["repeat"], "adds": "มูดี้มาร่วมงาน ปีที่แล้ว 400 กว่าคน", "relation": "continue", "deixis": {"word": "แล้วอัลลอฮฺ", "same_referent": true, "note": "ท้ายท่อน 18 ค้าง 'ความ' (ความเป็นมา) ครึ่งคำ"}, "arabic": "none"},
+    {"n": 19, "dropped": "ถอยหลัง 56 วิ · ข้าม 'ปี 2567 รับอิสลาม 400 คน มุสลิมเดิมฟังไว้' + 5 นาทีว่าทำไมเขารับ", "drop_reason": ["reorder", "repeat"], "adds": "ไม่คิดไม่ฝัน จบอินเดีย ไม่ได้จบอัซฮัร", "relation": "contrast", "deixis": {"word": "แบบนี้", "same_referent": true, "note": "เดิมชี้การเป็นที่รู้จัก ตอนนี้ชี้ 400 คน ยังเข้าความ"}, "arabic": "none"},
+    {"n": 20, "dropped": "ถอยหลัง 56 วิ · ข้ามช่วงมูดี้ที่ใช้ไปแล้ว", "drop_reason": ["reorder"], "adds": "อัลลอฮฺวางแผน สำคัญที่สุดคือจริงใจ", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "ท้ายท่อน 20 หลุด 'หลัง' (หลังจากนั้น)"}, "arabic": "none"},
+    {"n": 21, "dropped": "ข้าม 8 นาที (เรื่องที่ใช้แล้ว + ซอฟ + คลิปคำตอบสุดท้าย)", "drop_reason": ["reorder", "source_detail"], "adds": "เล่าเพื่อเป็นกำลังใจ เรารู้ความจริงแล้ว ต้องช่วยให้เขารู้", "relation": "conclusion", "deixis": {"word": "อันนี้ (ไล่ให้ฟัง)", "same_referent": true, "note": "ชี้ประวัติทั้งเรื่องเหมือนต้นฉบับ"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 5,
+   "title": "มุสลิมแต่กำเนิด หน้าที่ของคุณคือช่วยกระจาย",
+   "question": "ทำไมมุสลิมใหม่ทำงานศาสนาแข็งกว่า แล้วมุสลิมเดิมต้องทำอะไร",
+   "opening": {"type": "command_warning", "seg": 1, "from": "middle", "quote": "ถ้ามุสลิมไม่ทำหน้าที่ หันหลังให้ศาสนา อัลลอฮฺจะเปลี่ยนกลุ่มคนอื่นมาแทน"},
+   "closing": {"type": "call_to_action", "seg": 4, "from": "middle", "quote": "อันนี้บอกมุสลิมเดิมให้ช่วยกัน ในเมื่อเราชัดเจนแล้วว่าอิสลามคือศาสนาที่แท้จริง"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "argument"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "เขาซุ่มพิสูจน์ ดูคลิป อ่านหนังสือ ทั้งไทยและเทศ จนมั่นใจ", "drop_reason": ["unnecessary", "repeat"], "adds": "มั่นใจเชิงประจักษ์จึงสอนต่อได้ ส่วนมุสลิมแต่เกิดพิสูจน์ไม่ได้", "relation": "cause_effect", "deixis": {"word": "เมื่อเค้ามั่นใจ", "same_referent": true, "note": "เค้า = มุสลิมใหม่"}, "arabic": "none"},
+    {"n": 2, "dropped": "'ไทยทำ ใครทำ ยูทูบ ไม่ใช่บรรยายมุสลิมด้วยกัน' วนซ้ำ", "drop_reason": ["repeat", "unnecessary"], "adds": "เขาศึกษาคลิปพิสูจน์กุรอาน พระเจ้า อิสลาม", "relation": "continue", "deixis": {"word": "หมายความว่าเค้า", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "คนไทยทำ ภาษาไทย ถ้าไม่มีจะไปศึกษาที่ไหน", "drop_reason": ["repeat"], "adds": "หน้าที่มุสลิมเดิม: กระจายคลิป + หะดีษ 'จงนำไปแม้อายะฮฺเดียว'", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "ท้ายท่อน 3 ค้าง 'คลิปเหล่า' · 'คลิปเหล่านั้น' ในท่อน 4 ยังชี้คลิปพิสูจน์ชุดเดิม"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 6,
+   "title": "อิสลามมาหลังสุด ทำไมกล้าอ้างว่าถูกที่สุด",
+   "question": "อิสลามมีมา 1,400 ปี จะอ้างว่าเป็นศาสนาแท้ได้อย่างไร",
+   "opening": {"type": "counter_belief", "seg": 1, "from": "middle", "quote": "หนึ่งในสิ่งที่ต่างศาสนิกเข้าใจผิดๆ จริงๆ"},
+   "closing": {"type": "punchline", "seg": 9, "from": "middle", "quote": "รู้ได้อย่างไรว่าอาดัมเป็นตัวแทนของพระเจ้า กุรอานบอก"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "question"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "argument"}, {"n": 5, "function": "example"}, {"n": 6, "function": "explain"}, {"n": 7, "function": "argument"}, {"n": 8, "function": "bridge"}, {"n": 9, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "ไม่ได้ทิ้ง — ถอยกลับ 35 วิ ไปเอาข้อสงสัยที่พูดก่อนประโยคเปิด", "drop_reason": ["reorder"], "adds": "ข้อสงสัย อิสลามมาหลังสุด คริสต์ 2,000 พุทธ 2,500 ฮินดู 4,000", "relation": "example_after_claim", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 1 (54.00) กับท่อน 3 (54.03) ติดกันในต้นฉบับ — แทรกข้อสงสัยเข้าตรงกลาง"}, "arabic": "none"},
+    {"n": 2, "dropped": "ประโยค 'หนึ่งในสิ่งที่ต่างศาสนิกเข้าใจผิด' ซ้ำ 3 รอบ (ใช้เป็นท่อน 1 แล้ว)", "drop_reason": ["repeat"], "adds": "อิสลามมีมาพร้อมมนุษย์คนแรก อาดัม", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "'สุดท้ายต้องไปที่กุรอาน' (เก็บไว้ปิด) + ไม่เจอหลุมศพอาดัม พิสูจน์รูปธรรมไม่ได้", "drop_reason": ["reorder", "repeat"], "adds": "สรุป 4 ข้อที่ต้องพิสูจน์ → พิสูจน์ได้ด้วยกุรอาน", "relation": "question_answer", "deixis": {"word": "เห็นมั้ย", "same_referent": null, "note": "หัวท่อน 4 ติดธงหาคำกำกับไม่เจอ · ท้ายท่อน 3 หลุด 'สุด'"}, "arabic": "none"},
+    {"n": 4, "dropped": "'เอามาวันนี้' (ถือเล่มกุรอานบนเวที)", "drop_reason": ["live_audience"], "adds": "เป็นเล่ม จับต้องได้", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 5, "dropped": "คนตาบอดก็สัมผัสได้ หยิบเล่มแปลไทยผิด 'เดี๋ยวแป๊บ'", "drop_reason": ["live_audience", "stutter", "repeat"], "adds": "เปิดดูเป็นภาษาอาหรับ เรื่องที่พูดมาพิสูจน์ได้ด้วยกุรอาน", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "ข้าม 340 วิ: กุรอานมาจากไหน ระบบสายรายงาน มหัศจรรย์ทางภาษา (เป็นคลิป 7-8)", "drop_reason": ["off_topic", "reorder"], "adds": "นับถือศาสนาต้องนับถือคัมภีร์ที่ไม่ถูกแก้ = อัลกุรอาน", "relation": "claim_evidence", "deixis": {"word": "คือ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "ถอยหลัง 526 วิ · ข้าม 'ไม่ถูกแก้ 1,400 ปี ใครก็มาพิสูจน์ได้'", "drop_reason": ["reorder"], "adds": "'สุดท้ายไม่พ้น สำคัญที่สุดต้องไป…'", "relation": "conclusion", "deixis": {"word": "สุดท้าย", "same_referent": true, "note": "ปิดวงกลับไปหาคำถาม 'รู้ได้ไง'"}, "arabic": "none"},
+    {"n": 8, "dropped": "'อะไร รู้มั้ย ใครตอบได้มั้ย'", "drop_reason": ["live_audience"], "adds": "ไปที่สุด กุรอาน · รู้ได้ไง กุรอานบอก", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 7,
+   "title": "คำท้าที่ไม่มีใครรับได้ใน 1,400 ปี",
+   "question": "พิสูจน์ได้อย่างไรว่ามนุษย์แต่งอัลกุรอานไม่ได้",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "กุรอานพิสูจน์ตัวเองได้ว่าเป็นคัมภีร์ที่มนุษย์ไม่สามารถลอกเลียนแบบได้"},
+   "closing": {"type": "conclusion", "seg": 16, "from": "middle", "quote": "กุรอานพิสูจน์ได้ในยุคนู้นและยุคนี้ ด้วยกับความมหัศจรรย์ทางภาษา"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "explain"}, {"n": 3, "function": "example"}, {"n": 4, "function": "explain"}, {"n": 5, "function": "story"}, {"n": 6, "function": "text"}, {"n": 7, "function": "text"}, {"n": 8, "function": "argument"}, {"n": 9, "function": "bridge"}, {"n": 10, "function": "text"}, {"n": 11, "function": "text"}, {"n": 12, "function": "argument"}, {"n": 13, "function": "text"}, {"n": 14, "function": "text"}, {"n": 15, "function": "argument"}, {"n": 16, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "ต้องนับถือคัมภีร์ที่ไม่ถูกแก้ ระบบรายงาน (คลิป 6/8) + 'มหัศจรรย์ทางภาษา' ซ้ำ", "drop_reason": ["repeat", "off_topic"], "adds": "อธิบาย: อาหรับยุคนบีคลั่งการแต่งกลอน", "relation": "continue", "deixis": {"word": "หมายความว่า", "same_referent": true, "note": "ท้ายท่อน 1 จบด้วยวลีเดียวกับที่ท่อน 2 กำลังอธิบาย"}, "arabic": "none"},
+    {"n": 2, "dropped": "ซ้ำ 'คนมีความรู้ระดับโปรเฟสเซอร์อินกับกลอน'", "drop_reason": ["repeat"], "adds": "ประกวดกลอนทุกปี ผู้ชนะแขวนบนกะอฺบะฮฺ", "relation": "example_after_claim", "deixis": {"word": "ถึงขั้นว่า", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "นบีอ่านไม่ออก (ใช้ในท่อน 5) มักกะฮฺเต็มไปด้วยกวี เทียบไทย", "drop_reason": ["repeat", "unnecessary"], "adds": "ภาษาอาหรับถึงจุดสุดยอดในยุคนั้น", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 4, "dropped": "'คิดอะไรพูดเป็นกลอน' ซ้ำ", "drop_reason": ["repeat"], "adds": "นบีนำกุรอานมา กวีตาค้าง", "relation": "contrast", "deixis": {"word": "แต่เมื่อ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 5, "dropped": "ข้าม 254 วิ: ให้นบีบอกว่ามาจากอัลลอฮฺ ชาวอาหรับงง อายะฮฺอื่น 'ลองไปดูกัน'", "drop_reason": ["source_detail", "dup_example"], "adds": "อ้างซูเราะฮฺฮูด 11:13-14", "relation": "claim_evidence", "deixis": {"word": "อัลลอฮฺจึงได้กล่าวไว้", "same_referent": false, "note": "เดิมเกริ่นนำอายะฮฺอื่น ในคลิปชี้ฮูด แต่ความยังลื่น"}, "arabic": "none"},
+    {"n": 6, "dropped": "เสียงอาหรับ 'อัม ยะกูลูน…' + คำแปล 'หรือพวกเขาว่ามุฮัมมัดปลอม' + อธิบายซ้ำ", "drop_reason": ["arabic_only", "repeat"], "adds": "ใครคิดว่าปลอม จงนำมาสัก 10 ซูเราะฮฺ", "relation": "continue", "deixis": {"word": "ถ้าใครคิด", "same_referent": true, "note": "ท้ายท่อน 6 หลุด 'อัยกูลู'"}, "arabic": "translation_only"},
+    {"n": 7, "dropped": "ซ้ำ 10 จาก 114 บท + ท่อนท้ายอายะฮฺ 'เรียกผู้มีความสามารถ…ถ้าพูดจริง'", "drop_reason": ["repeat", "arabic_only"], "adds": "ตรรกะ: พวกท่านเก่งภาษากว่า ต้องแต่งได้ดีกว่า", "relation": "cause_effect", "deixis": {"word": "หมายความว่า", "same_referent": true, "note": ""}, "arabic": "dropped_both"},
+    {"n": 8, "dropped": "ซ้ำ 'ตรรกะแฝง ต้องแต่งได้ดีกว่า ขนาดอ่านไม่ออก'", "drop_reason": ["repeat"], "adds": "พวกท่านเป็นนักประพันธ์ เอามา 10 บท ก็เอามาไม่ได้", "relation": "cause_effect", "deixis": {"word": "เพราะพวกท่าน", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 9, "dropped": "อายะฮฺ 11:14 (ย้ายไปท่อน 13) + 'จะไม่ยอมจำนนหรือ'", "drop_reason": ["reorder", "repeat"], "adds": "ลดให้เหลือ 1 บท ซูเราะฮฺอัลบะเกาะเราะฮฺ 2:23", "relation": "continue", "deixis": {"word": "หลังจากนั้น", "same_referent": true, "note": "ยังหมายถึงหลังคำท้า 10 บท"}, "arabic": "none"},
+    {"n": 10, "dropped": "เสียงอ่านอาหรับ 2:23 (บทถอดเพี้ยนเป็น 'ประจำครับ')", "drop_reason": ["arabic_only"], "adds": "คำแปล 2:23 ถ้าสงสัย จงนำมาสักบท + เล่าประวัติศาสตร์", "relation": "claim_evidence", "deixis": {"word": "ถ้าหาก", "same_referent": true, "note": ""}, "arabic": "translation_only"},
+    {"n": 11, "dropped": "'ไม่ได้พูดมั่วๆ' กุรอาน 1,400 ปีไม่ถูกแก้ ตรวจคาร์บอน (เรื่องรักษาคัมภีร์)", "drop_reason": ["off_topic", "repeat"], "adds": "ปัจจุบันก็ยังไม่มีใครแต่งเลียนแบบได้", "relation": "continue", "deixis": {"word": "และปัจจุบัน", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 12, "dropped": "ถอยหลัง 283 วิ · ข้าม 'มี 114 บท เพราะฉะนั้นข้อพิสูจน์ชัด' (เก็บไว้ปิด)", "drop_reason": ["reorder"], "adds": "อายะฮฺ 11:14 ถ้าไม่ตอบรับคำท้า", "relation": "cause_effect", "deixis": {"word": "อัลลอฮฺกล่าวต่อ", "same_referent": false, "note": "'ต่อ' เดิมต่อจากฮูด 11:13 ตอนนี้ฟังเหมือนต่อ 2:23 · ท้ายท่อน 12 ค้าง 'แต่กุรอาน'"}, "arabic": "kept_with_translation"},
+    {"n": 13, "dropped": "ซ้ำ 'อายะฮฺถัดมา ถ้าไม่ตอบรับคำท้า'", "drop_reason": ["repeat"], "adds": "จงรู้ไว้ กุรอานมาจากวะฮฺยู ไม่ใช่จากฉัน", "relation": "continue", "deixis": {"word": "ก็จงรู้ไว้", "same_referent": true, "note": ""}, "arabic": "unclear"},
+    {"n": 14, "dropped": "'ฉันอ่านไม่ออก พวกท่านยังแต่งสู้ไม่ได้ มันมาจากอัลลอฮฺ' ซ้ำ", "drop_reason": ["repeat"], "adds": "ไม่มีพระเจ้าอื่นนอกจากอัลลอฮฺ รู้แล้วต้องมารับอิสลาม", "relation": "continue", "deixis": {"word": "เป็นความรู้", "same_referent": true, "note": "ท้ายท่อน 14 หลุด 'ฉัน'"}, "arabic": "unclear"},
+    {"n": 15, "dropped": "'พวกเจ้าจะไม่รับอิสลามหรือ' + ลำดับคำท้า 10→1 + ท่อนที่ใช้ไปแล้ว", "drop_reason": ["reorder", "repeat"], "adds": "สรุป ข้อพิสูจน์ชัดเจน ทั้งยุคนู้นและยุคนี้", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": false, "note": "เดิมสรุปจาก 'ไม่มีใครแต่งได้ (ท่อน 12)' ในคลิปตามหลังคำเรียกร้อง ฟังเป็นสรุปรวมได้"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 8,
+   "title": "คัมภีร์เดียวที่พิสูจน์ได้ว่าไม่ถูกแก้ไข",
+   "question": "ถ้าจะนับถือศาสนา ต้องเลือกคัมภีร์แบบไหน",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "ถ้าเราบอกว่าเราจะนับถือศาสนา ปฏิเสธไม่ได้ เราจะต้องนับถือคัมภีร์"},
+   "closing": {"type": "conclusion", "seg": 9, "from": "middle", "quote": "ถ้าอยากจะมีความสุขอย่างแท้จริง ต้องมาตามเล่มนี้"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "argument"}, {"n": 3, "function": "argument"}, {"n": 4, "function": "definition"}, {"n": 5, "function": "explain"}, {"n": 6, "function": "argument"}, {"n": 7, "function": "argument"}, {"n": 8, "function": "bridge"}, {"n": 9, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "'คัมภีร์อัลกุรอาน ไม่ถูกแก้ 1,400 ปี ใครก็พิสูจน์ได้' (เก็บไว้ท่อน 6, 8)", "drop_reason": ["reorder", "repeat"], "adds": "เงื่อนไข คัมภีร์ต้องไม่เคยถูกแก้", "relation": "continue", "deixis": {"word": "และ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "'จะรู้ได้ไงเขาพูดจริง คำที่ตกทอดกันมา' ซ้ำ", "drop_reason": ["repeat"], "adds": "คัมภีร์อื่นพิสูจน์ไม่ได้ กุรอานมีระบบสายรายงาน", "relation": "continue", "deixis": {"word": "สืบทอดกันมาเนี่ย", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "ถอยหลัง 192 วิ · พักประโยค '…รูปธรรมเลย | ว่ากุรอาน…' ไว้ก่อน", "drop_reason": ["reorder"], "adds": "นิยามระบบสายรายงาน chain of narration", "relation": "other", "deixis": {"word": null, "same_referent": null, "note": "แทรกนิยามกลางประโยค แล้วกลับมาต่อที่ท่อน 5"}, "arabic": "none"},
+    {"n": 4, "dropped": "ระบบตรวจเรื่องเล่าซ้ำ + ฝั่งนักประวัติศาสตร์ + ช่วงที่เป็นคลิป 6-7", "drop_reason": ["reorder", "repeat"], "adds": "'ว่ากุรอานที่อ่านวันนี้ = ข้อความเดียวกับที่นบีอ่าน'", "relation": "continue", "deixis": {"word": "ว่า (กุรอาน)", "same_referent": true, "note": "ต่อประโยคที่ค้างจากท่อน 3"}, "arabic": "none"},
+    {"n": 5, "dropped": "ถอยหลัง 68 วิ · ข้าม 'มนุษย์แต่งไม่ได้ (ภาษา)' ที่เป็นคลิป 7", "drop_reason": ["reorder"], "adds": "ใครก็มาพิสูจน์ได้แบบ scientific คัมภีร์อื่นสอบตก", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "ข้าม 15 นาที (คลิป 7 ทั้งก้อน)", "drop_reason": ["reorder", "repeat"], "adds": "นักปราชญ์คัมภีร์อื่นยอมรับเองว่าพิสูจน์ไม่ได้", "relation": "repetition_merge", "deixis": {"word": "สอบตก", "same_referent": true, "note": "'คัมภีร์อื่นสอบตก | สอบตก…' คำเดียวกันห่าง 922 วิ"}, "arabic": "none"},
+    {"n": 7, "dropped": "ไม่ได้ทิ้ง — แทรกคำ 1 วิ 'คัมภีร์อัลกุรอาน' จาก 1.03.28", "drop_reason": ["reorder"], "adds": "บอกชื่อคัมภีร์ให้ชัด", "relation": "other", "deixis": {"word": null, "same_referent": null, "note": "แทรกคำนามให้ประโยคท่อน 7-9 มีประธานชัด"}, "arabic": "none"},
+    {"n": 8, "dropped": "ไม่ได้ทิ้ง — กลับไปจุดต่อจากท่อน 7", "drop_reason": ["reorder"], "adds": "คู่มือชีวิตที่ครบถ้วน อยากมีสุขต้องตามเล่มนี้", "relation": "continue", "deixis": {"word": "(คัมภีร์) ที่มีความครบถ้วน", "same_referent": true, "note": "'…คัมภีร์อัลกุรอาน คัมภีร์ | ที่มีความครบถ้วน'"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 9,
+   "title": "ชายอ่านไม่ออก รู้เรื่องภูเขา ทะเล ตัวอ่อน ได้อย่างไร",
+   "question": "มุฮัมมัดพูดข้อมูลวิทยาศาสตร์สมัยใหม่ไว้เมื่อ 1,400 ปีก่อนได้อย่างไร",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "ในกุรอานมีข้อความทางวิทยาศาสตร์สมัยใหม่ที่เพิ่งถูกค้นพบ ถูกกล่าวไว้ 1,400 ปีที่แล้ว"},
+   "closing": {"type": "conclusion", "seg": 14, "from": "middle", "quote": "ถ้าเราไม่กราบไหว้ผู้นี้ แล้วเราจะไปกราบไหว้ผู้ใดได้อีก"},
+   "segments": [{"n": 1, "function": "open"}, {"n": 2, "function": "example"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "example"}, {"n": 5, "function": "text"}, {"n": 6, "function": "explain"}, {"n": 7, "function": "text"}, {"n": 8, "function": "text"}, {"n": 9, "function": "argument"}, {"n": 10, "function": "explain"}, {"n": 11, "function": "explain"}, {"n": 12, "function": "question"}, {"n": 13, "function": "conclusion"}, {"n": 14, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "'ชายอ่านไม่ออก…' (เก็บไว้ท่อน 12) + 300 คลิปสั้น + 'เดี๋ยวให้โมดี้พูด'", "drop_reason": ["reorder", "source_detail", "live_audience"], "adds": "ยกตัวอย่างเรื่องภูเขา 78:7", "relation": "example_after_claim", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 1 ค้าง 'เป็นไปได้ยัง'"}, "arabic": "none"},
+    {"n": 2, "dropped": "อธิบายคำอาหรับ (เอาตาด) แปลไทย/อังกฤษว่าหมุดปักเต็นท์", "drop_reason": ["source_detail", "repeat"], "adds": "ส่วนใต้ดินมากกว่าเหนือดิน", "relation": "repetition_merge", "deixis": {"word": "หมุดปักเต็นท์", "same_referent": true, "note": "คำนี้ได้ยินซ้ำ 2 ครั้งติดกันตรงรอยต่อ"}, "arabic": "translation_only"},
+    {"n": 3, "dropped": "'มุฮัมมัดรู้ได้ไง รับจากอัลลอฮฺ ไม่ได้แต่งเอง' (เก็บคำตอบไว้ท้าย)", "drop_reason": ["repeat"], "adds": "ตัวอย่างที่ 2 น้ำจืด-น้ำเค็มไม่ปนกัน", "relation": "new_point", "deixis": {"word": "อัลลอฮฺกล่าวไว้", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 4, "dropped": "'วิทยาศาสตร์เพิ่งค้นพบสิ่งขวางกั้น' ซ้ำ", "drop_reason": ["repeat"], "adds": "อ้างซูเราะฮฺอัรเราะฮฺมาน 55:19-20", "relation": "claim_evidence", "deixis": {"word": "(อัลลอฮฺ) ได้กล่าวไว้", "same_referent": true, "note": "'อัลลอฮฺ' ท้ายท่อน 4 ต่อ 'ได้กล่าวไว้' หัวท่อน 5"}, "arabic": "none"},
+    {"n": 5, "dropped": "นักตัฟซีรสมัยก่อนงง ไหลเข้าหากันแต่มีสิ่งขวาง", "drop_reason": ["source_detail", "unnecessary"], "adds": "กุรอานบอกล่วงหน้า บัรซัค = unseen bar", "relation": "claim_evidence", "deixis": {"word": "ตรงนี้แหละ", "same_referent": true, "note": "ยังชี้ความขัดกันของ 'ไหลหากันแต่มีที่กั้น'"}, "arabic": "none"},
+    {"n": 6, "dropped": "คำตอบ 'ผู้สร้างทะเล ผู้สร้างภูเขา คืออัลลอฮฺ' (ตอบรวมที่ท่อน 13)", "drop_reason": ["repeat"], "adds": "ตัวอย่างที่ 3 การกำเนิดทารก 96:2", "relation": "new_point", "deixis": {"word": "ใครจะบอกข้อมูล…", "same_referent": false, "note": "คำถามค้างไม่มีคำตอบ ตัดกลางประโยค"}, "arabic": "none"},
+    {"n": 7, "dropped": "บอกเลขอ้างอิงซ้ำ 'บทที่ 96 โองการที่ 2'", "drop_reason": ["repeat", "source_detail"], "adds": "ตัวบท 'เคาะละก็อลอินซานะ มิน อะลัก' + ความหมายอะลัก", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 7 และหัวท่อน 8 ติดธงหาคำกำกับไม่เจอ"}, "arabic": "kept_with_translation"},
+    {"n": 8, "dropped": "ตัวอ่อนใต้กล้องคล้ายปลิง ลิ่มเลือด เกาะผนังมดลูก (พูดอีกรอบในท่อน 10)", "drop_reason": ["repeat", "reorder"], "adds": "ทำไมเลือกคำนี้ ทั้งที่อยู่ในทะเลทราย", "relation": "new_point", "deixis": {"word": "ถ้าเราไปดูเอ็มบริโอ", "same_referent": false, "note": "ประโยคเงื่อนไขค้างท้ายท่อน 8"}, "arabic": "none"},
+    {"n": 9, "dropped": "'ใช้คำอื่นก็ได้แต่เลือกคำนี้' ซ้ำ", "drop_reason": ["repeat"], "adds": "วิทยาศาสตร์ส่องตัวอ่อนเจอลักษณะอะลัก", "relation": "claim_evidence", "deixis": {"word": "แล้วเมื่อ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 10, "dropped": "'ไปเกาะเพื่อดูดเลือด' ซ้ำ", "drop_reason": ["repeat"], "adds": "เหมือนหมากฝรั่งถูกเคี้ยว 23:12-14 · สรุป 'ยกมา 3 เรื่อง'", "relation": "continue", "deixis": {"word": "แล้วก็", "same_referent": true, "note": "ท้ายท่อน 10 หลุด 'ปลิง'"}, "arabic": "none"},
+    {"n": 11, "dropped": "ถอยหลัง 384 วิ · ข้ามตัวอย่างแสงจันทร์ ดวงอาทิตย์", "drop_reason": ["reorder", "dup_example"], "adds": "คำถามหลัก ชายอ่านไม่ออกพูดได้อย่างไร", "relation": "claim_after_example", "deixis": {"word": "เป็นไปได้ยังไง", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 12, "dropped": "'เดี๋ยวจะยกตัวอย่าง 2-3 เรื่อง' (ยกไปแล้ว)", "drop_reason": ["repeat", "back_reference"], "adds": "คำตอบ: มาจากอัลลอฮฺ เจ้าของภูเขา เจ้าของทะเล", "relation": "question_answer", "deixis": {"word": "คำตอบก็คือ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 13, "dropped": "ข้าม 418 วิ: แนะติ๊กต็อก/สำนักพิมพ์ + ตัวอย่างอื่น + ทวน 'อัลลอฮฺเป็นเจ้าของ…'", "drop_reason": ["source_detail", "repeat", "dup_example"], "adds": "ต้องกราบไหว้ผู้นี้ ต้องนับถือคัมภีร์อัลกุรอาน", "relation": "conclusion", "deixis": {"word": "ผู้นี้", "same_referent": true, "note": "หัวท่อน 14 'เป็นเจ้าของ' ต่อ 'เจ้าของน้ำทะเล'"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 10,
+   "title": "ดะอฺวะฮฺเพื่อนในมหาวิทยาลัย: จุดให้ติดก่อน",
+   "question": "นักศึกษาควรชวนเพื่อนต่างศาสนิกรู้จักอิสลามอย่างไร",
+   "opening": {"type": "question", "seg": 1, "from": "qa", "quote": "ในฐานะนักศึกษามหาลัย เราควรดะอฺวะฮฺเพื่อนๆ อย่างมีฮิกมะฮฺได้อย่างไร"},
+   "closing": {"type": "call_to_action", "seg": 12, "from": "qa", "quote": "ไปดูคลิปพิสูจน์พระเจ้าของผมบนรถแท็กซี่ก่อน ก็ฝากเอาไว้"},
+   "segments": [{"n": 1, "function": "question"}, {"n": 2, "function": "explain"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "explain"}, {"n": 5, "function": "example"}, {"n": 6, "function": "bridge"}, {"n": 7, "function": "explain"}, {"n": 8, "function": "explain"}, {"n": 9, "function": "argument"}, {"n": 10, "function": "example"}, {"n": 11, "function": "example"}, {"n": 12, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "ท่อนหลังของคำถาม 'วิธีที่เหมาะสม…' + ดูเวลา 'มีถึง 6:40'", "drop_reason": ["repeat", "live_audience"], "adds": "มี 2 แบบ พิสูจน์ด้วยตัวเองต้องฝึก ไม่งั้นงง", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "'ฉะนั้นถ้าจะพิสูจน์ด้วยตัว(เอง)' ซ้ำ", "drop_reason": ["repeat"], "adds": "ต้องเทรน vs ทางง่าย ทำให้สนใจแล้วส่งคลิป", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 3 ติด 'เอง' จากประโยคที่ตัด"}, "arabic": "none"},
+    {"n": 3, "dropped": "'ไม่ต้องอะไรเยอะ ส่งคลิปพิสูจน์พระเจ้าก่อน มีคลิป'", "drop_reason": ["repeat"], "adds": "การบ้าน: รู้แหล่งคลิป ส่งทีละอย่าง จุดให้ติดก่อน", "relation": "continue", "deixis": {"word": "รองรับเอาไว้เรียบร้อย", "same_referent": true, "note": "ประธาน 'มีคลิป' หายไป แต่ยังเข้าใจว่าคลิป"}, "arabic": "none"},
+    {"n": 4, "dropped": "'มีเพื่อนสนิทกี่คน ทำการบ้าน คุยได้หลายเรื่อง'", "drop_reason": ["unnecessary"], "adds": "เทคนิค ชวนไปนั่งรอตอนละหมาด", "relation": "example_after_claim", "deixis": {"word": "(ในขณะ) เดียวกัน", "same_referent": true, "note": "หัวท่อน 5 ขึ้นด้วยเศษคำ 'เดียวกัน'"}, "arabic": "none"},
+    {"n": 5, "dropped": "อธิบายซ้ำการชวน + 'อย่าบอกว่ามานั่งดูเราละหมาด'", "drop_reason": ["repeat", "unnecessary"], "adds": "การกระทำไม่พอ ต้องพูดด้วย", "relation": "contrast", "deixis": {"word": "แต่", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "'พูดเรื่องพระเจ้า จะไปไหนไม่ใช่ประเด็น พูดกับเขาอย่างดี'", "drop_reason": ["unnecessary", "repeat"], "adds": "พูดที่ดีที่สุดคือตั้งคำถาม อย่าไปสอน", "relation": "new_point", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "'หนังสือผมใช้วิธีตั้งคำถาม ให้เขาตอบ'", "drop_reason": ["source_detail", "repeat"], "adds": "จุดให้ติด ส่งคลิป ไม่สนใจก็ไม่เป็นไร อัลลอฮฺช่วย", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 8, "dropped": "'ดลใจด้วยเหตุผลมากมาย ที่อัลลอฮฺ' ซ้ำ", "drop_reason": ["repeat"], "adds": "ถ้าเขาคู่ควร · หน้าที่เราคือกล้าพูด", "relation": "continue", "deixis": {"word": "(อัลลอฮฺ) จะช่วยเหลือเขา", "same_referent": true, "note": "'อัลลอฮฺ' ท้ายท่อน 8 ต่อ 'จะช่วยเหลือเขา'"}, "arabic": "none"},
+    {"n": 9, "dropped": "'อย่าเพิ่งพาหงพาหุ กล้าหรือเปล่า' ซ้ำ", "drop_reason": ["repeat"], "adds": "ไปดูคลิปดะอฺวะฮฺบนแท็กซี่", "relation": "continue", "deixis": {"word": "สำคัญ (จะต้องกล้า)", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 10, "dropped": "'ไม่รู้พิมพ์ว่าอะไร ดะวะแท็กซี่ ชารีฟ วงเสงี่ยม'", "drop_reason": ["source_detail"], "adds": "เทคนิคเปิดประเด็น ถามเรื่องลอยกระทง", "relation": "example_after_claim", "deixis": {"word": "ไปพิมพ์ดูได้", "same_referent": false, "note": "ตัดคำค้นออก 'พิมพ์' เลยไม่มีกรรม"}, "arabic": "none"},
+    {"n": 11, "dropped": "'คำถามกว้าง อยากดะวะจริงมาปรึกษาส่วนตัวได้'", "drop_reason": ["live_audience", "unnecessary"], "adds": "แต่ละคนบริบทต่างกัน ไปดูคลิปแท็กซี่ก่อน", "relation": "repetition_merge", "deixis": {"word": "แต่ละคน", "same_referent": true, "note": "'ต้องดูแต่ละคนไป | แต่ละคนจะมีบริบท…'"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 11,
+   "title": "คบเพื่อนต่างศาสนิกได้แค่ไหน",
+   "question": "มุสลิมควรมีขอบเขตการคบเพื่อนต่างศาสนิกระดับไหน",
+   "opening": {"type": "question", "seg": 1, "from": "qa", "quote": "ในการเป็นเพื่อนกับต่างศาสนิก เราควรมีขอบเขตอยู่ระดับไหน"},
+   "closing": {"type": "call_to_action", "seg": 5, "from": "qa", "quote": "เพราะเขาจะพูดในสิ่งที่กระทบต่ออีหม่านเรา อันนี้ฝากเอาไว้ครับ"},
+   "segments": [{"n": 1, "function": "question"}, {"n": 2, "function": "argument"}, {"n": 3, "function": "bridge"}, {"n": 4, "function": "example"}, {"n": 5, "function": "close"}],
+   "joints": [
+    {"n": 1, "dropped": "อัลลอฮฺวางกฎ ทรงรู้ดี อัลฮะกีม สั่งอะไรให้ทำตาม", "drop_reason": ["unnecessary"], "adds": "คบเท่าที่จำเป็น ถ้าคบชิวๆ ต้องดะอฺวะฮฺเขา", "relation": "question_answer", "deixis": {"word": "พูดกันง่ายๆ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "คุยแล้วเกิดอารมณ์ ได้รับอิทธิพล เขาพูดแต่เรื่องทำอีหม่านอ่อน (พูดอีกครั้งในท่อน 4)", "drop_reason": ["repeat"], "adds": "เพื่อตัวเรา อยากไปนรกหรือสวรรค์", "relation": "cause_effect", "deixis": {"word": "เพราะ", "same_referent": true, "note": "ได้ยิน 'เพราะ | เพราะ' ซ้อน"}, "arabic": "none"},
+    {"n": 3, "dropped": "เข้าสวรรค์ด้วยการรักษาอีหม่าน อะไรทำลายอีหม่านไม่อนุญาต", "drop_reason": ["repeat", "unnecessary"], "adds": "เปรียบ PM2.5 ใส่หน้ากาก = ป้องกันอีหม่าน", "relation": "example_after_claim", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 4 ติดเศษ 'มั้ย'"}, "arabic": "none"},
+    {"n": 4, "dropped": "'ตรรกะง่ายๆ mindset อีหม่านพาไปสวรรค์'", "drop_reason": ["repeat"], "adds": "อีหม่านอ่อนพาไปนรก คนต่างอุดมการณ์ก็ไม่คบให้ถูกครอบ", "relation": "conclusion", "deixis": {"word": "และเวลา", "same_referent": true, "note": "เสียครึ่งบวก 'อีหม่านพาไปสวรรค์' แต่ยังเข้าความ"}, "arabic": "none"}
+   ]
+  }
+ ],
+ "unused": [
+  {"range": "0.00-2.49", "summary": "บิสมิลลาฮฺ สลาม ทวนสูตร 3 ขั้นแบบย่อ แนะติ๊กต็อก/ยูทูบ", "reason": "intro_outro"},
+  {"range": "7.56-9.44", "summary": "พูดกับนักศึกษามุสลิมเรื่องงานบรรยายที่ไม่ได้จัดมานาน", "reason": "audience_interaction"},
+  {"range": "14.13-15.59", "summary": "ทุกคนต้องการความสุข สุขแท้คือสวรรค์ แล้วเกริ่นหัวข้อ/หนังสือ", "reason": "tangent"},
+  {"range": "18.46-21.54", "summary": "ชวนอ่านหนังสือ สำหรับคนเชื่อชีวิตหลังความตาย หลักฐานว่าต้องมีผู้สร้าง", "reason": "tangent"},
+  {"range": "24.08-25.16", "summary": "มุกเชือดวัวไก่ ใครเป็นมังสวิรัติ กินเนื้อจากการฆ่าของคนอื่น", "reason": "audience_interaction"},
+  {"range": "25.41-26.41", "summary": "เปรียบหมอบอกญาติคนเป็นมะเร็ง ความจริงอาจเจ็บแต่ดีกว่า", "reason": "too_long_story"},
+  {"range": "29.42-30.43", "summary": "ภาษาอังกฤษดี เรียนฟัรฎูอีนจบ ป.6 มุกการแข่งขัน", "reason": "tangent"},
+  {"range": "31.16-32.50", "summary": "ฟัง ดร.ซากิร์ 20 ปีก่อน Does God exist หาวิดีโอ ก๊อปเก็บ", "reason": "too_long_story"},
+  {"range": "34.05-36.56", "summary": "ซากิร์ยกไบเบิลแม่นกว่าบาทหลวง ได้อิทธิพลจาก อะฮฺมัด ดีดาต", "reason": "tangent"},
+  {"range": "39.44-45.06", "summary": "400 คนรับเพราะพิสูจน์แล้ว ความยุติธรรม ฟิฏเราะฮฺ เกิดมาทำไม หน้าที่มุสลิมเดิม", "reason": "unknown"},
+  {"range": "47.23-49.07", "summary": "มุสลิมใหม่ราว 67 คนในห้อง ต้องกัดฟันรับเพราะกลัวนรก มุสลิมเดิมสบายเกินไป", "reason": "audience_interaction"},
+  {"range": "57.33-1.01.27", "summary": "กุรอานมาจากไหน มีมาเมื่อไหร่ ข้อความอาหรับ ขยายเรื่องที่ใช้ในคลิป 6-8", "reason": "repeat_of_used"},
+  {"range": "1.01.46-1.02.49", "summary": "ระบบสายรายงานซ้ำ เทียบฝั่งนักประวัติศาสตร์ นบีอ่านไม่ออก", "reason": "repeat_of_used"},
+  {"range": "1.07.26-1.11.40", "summary": "ชาวอาหรับงงว่าเอามาจากไหน อายะฮฺท้าทายอื่นๆ และคำอธิบาย", "reason": "repeat_of_used"},
+  {"range": "1.15.29-1.16.49", "summary": "'จะไม่รับอิสลามหรือ' ตรรกะคำท้า 10 บทแล้วลดเหลือ 1 บท", "reason": "repeat_of_used"},
+  {"range": "1.27.43-1.29.05", "summary": "ตัวอย่างเพิ่ม แสงจันทร์สะท้อน ดวงอาทิตย์โคจร ทวนอัลลอฮฺเป็นเจ้าของ", "reason": "repeat_of_used"},
+  {"range": "1.29.25-2.14.27", "summary": "คุณมูดี้ขึ้นพูด 45 นาที เล่าประสบการณ์ของตัวเอง", "reason": "other_speaker"},
+  {"range": "2.24.16-2.28.54", "summary": "คำถามสุดท้าย ต่างศาสนิกเอามุสลิมที่ไม่ละหมาดมาเทียบ ให้ดูคำสอนไม่ใช่ตัวคน", "reason": "unknown"}
+ ]
+}

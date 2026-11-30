@@ -1,0 +1,19 @@
+# สื่อ (ดู MEDIA.md)
+lectures/*/audio.*
+lectures/*/*.vtt
+*.mp3
+*.m4a
+*.webm
+*.wav
+*.mp4
+final_clips/
+# สำเนาบทถอดที่ run_eval.py prep สร้าง
+runs/*/job*/words_yt.json
+runs/*/job*/transcript.txt
+# อื่นๆ
+raw_emails/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*

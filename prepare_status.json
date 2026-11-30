@@ -1,0 +1,114 @@
+{
+ "L01": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 6434.295873
+ },
+ "L02": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 5779.678912
+ },
+ "L04": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 16688.924444
+ },
+ "L05": {
+  "ok": false,
+  "why": "โหลดเสียงไม่ได้: ion without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one\nERROR: [youtube] pPEU-pB3vF4: Private video"
+ },
+ "L06": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 7570.355374
+ },
+ "L07": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 9089.683447
+ },
+ "L08": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 7766.88907
+ },
+ "L09": {
+  "ok": false,
+  "why": "เมลไม่มีลิงก์ YouTube"
+ },
+ "L10": {
+  "ok": false,
+  "why": "เมลไม่มีลิงก์ YouTube"
+ },
+ "L11": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 8354.168163
+ },
+ "L13": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 7872.168345
+ },
+ "L14": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 8959.326621
+ },
+ "L15": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 6919.732245
+ },
+ "L16": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 10353.545578
+ },
+ "L18": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 7763.359637
+ },
+ "L20": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 18729.679819
+ },
+ "L21": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 18815.500771
+ },
+ "L23": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 10412.431383
+ },
+ "L03": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 6486.169252
+ },
+ "L12": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 8273.6878
+ },
+ "L17": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 17191.172063
+ },
+ "L19": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 6190.857868
+ },
+ "L22": {
+  "ok": true,
+  "audio": "audio.m4a",
+  "duration": 10881.985306
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "id": "L15",
+ "lecture_topic": "อันตรายจากหัวใจที่อ่อนแอ (ลาดกระบัง) — หัวใจกายภาพ/จิตวิญญาณ ปลายทางคือนรก ฐานมั่นใจในกุรอาน ดุอา บททดสอบ ถาม–ตอบ",
+ "clips": [
+  {
+   "clip_no": 1,
+   "title": "หัวใจอ่อนแอ ปลายทางคือนรก — ทำไมมุสลิมต้องเรียนรู้บาป",
+   "question": "หัวใจที่อ่อนแอทางจิตวิญญาณอันตรายแค่ไหน และจะตรวจมันได้อย่างไร",
+   "opening": {"type": "definition", "seg": 1, "from": "early", "quote": "คำว่าหัวใจเนี่ยจะเข้าใจกันได้ 2 ความหมาย ทางกายภาพกับทางจิตวิญญาณ"},
+   "closing": {"type": "conclusion", "seg": 15, "from": "middle", "quote": "บาป 3 ด่านถึงสำคัญมากต่อชีวิตเรา แล้วมันจะเกี่ยวกับหัวใจของเราไปโดยปริยาย"},
+   "segments": [
+    {"n": 1, "function": "definition"},
+    {"n": 2, "function": "explain"},
+    {"n": 3, "function": "explain"},
+    {"n": 4, "function": "question"},
+    {"n": 5, "function": "explain"},
+    {"n": 6, "function": "explain"},
+    {"n": 7, "function": "bridge"},
+    {"n": 8, "function": "question"},
+    {"n": 9, "function": "explain"},
+    {"n": 10, "function": "argument"},
+    {"n": 11, "function": "argument"},
+    {"n": 12, "function": "explain"},
+    {"n": 13, "function": "explain"},
+    {"n": 14, "function": "conclusion"},
+    {"n": 15, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ตัวอย่างบริบท: หน้าเศร้าบอกหัวใจอ่อนแอ = จิตวิญญาณ · ไปโรงพยาบาลตรวจหัวใจ = กายภาพ", "drop_reason": ["dup_example", "unnecessary"], "adds": "แตกหัวใจกายภาพที่ผิดปกติเป็น 2 สภาพ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "ขยายสภาพไม่รู้ตัว: หัวใจวายตายกะทันหัน ส่งโรงพยาบาลไม่ทัน แล้วทวน 'มี 2 สภาพ'", "drop_reason": ["unnecessary", "repeat"], "adds": "นิยาม 2 สภาพ: เจ้าตัวรู้ / ไม่รู้ และคนรู้ก็รีบรักษา", "relation": "repetition_merge", "deixis": {"word": "คือ", "same_referent": true, "note": "'คือ' ยังขยาย '2 สภาพ' เหมือนเดิม · ท่อน 2 'ได้ยิน' ล้นไปถึง 'คนๆหนึ่งอาจ' ต้องฟังว่าหลุดเข้าคลิปไหม"}, "arabic": "none"},
+    {"n": 3, "dropped": "ตรวจสุขภาพประจำปี คลื่นหัวใจ หมอบอกผิดปกติ ตระหนักว่าอันตรายต้องรีบรักษา (106 วิ)", "drop_reason": ["unnecessary", "dup_example"], "adds": "ตั้งคำถาม: ปล่อยหัวใจผิดปกติไว้จะเกิดอะไร", "relation": "new_point", "deixis": {"word": "คำถามคือ", "same_referent": null, "note": "คำขึ้นต้นลอย ไม่ชี้อะไร"}, "arabic": "none"},
+    {"n": 4, "dropped": "พูดแทรก 'ยังจะถามอีกเหรอ ผิดปกติก็ต้องรักษา'", "drop_reason": ["unnecessary"], "adds": "ตอบ: ปลายทางคือความตาย ซึ่งคนไม่อยากตาย", "relation": "question_answer", "deixis": {"word": "ปลายทางมัน", "same_referent": true, "note": "'มัน' = หัวใจที่ผิดปกติ"}, "arabic": "none"},
+    {"n": 5, "dropped": "ถ้าคนอยากตายก็ไม่รักษา แต่ส่วนใหญ่ไม่อยากตาย จึงรีบรักษา (158 วิ)", "drop_reason": ["off_topic", "repeat"], "adds": "สลับมาหัวใจจิตวิญญาณ ก็มี 2 สภาพเหมือนกัน", "relation": "contrast", "deixis": {"word": "แต่ถ้า", "same_referent": true, "note": "ต้นฉบับก่อนหัวท่อนก็คือ 'ต้องรีบรักษา แต่ถ้า' ความหมายเดิม"}, "arabic": "none"},
+    {"n": 6, "dropped": "ต่างจากกายภาพตรงเป็นนามธรรม ไม่มีอาการ คนมีความรู้มองออกแต่เจ้าตัวไม่รู้ (70 วิ)", "drop_reason": ["repeat", "unnecessary"], "adds": "เปิดคำถามใหม่", "relation": "new_point", "deixis": {"word": "ทีนี้", "same_referent": true, "note": "ท่อน 6 บอก 2 สภาพแต่คลิปพูดถึงแค่สภาพ 'ไม่รู้ตัว' อีกสภาพไม่ปรากฏ"}, "arabic": "none"},
+    {"n": 7, "dropped": "เอาอะไรเป็นตัวชี้วัดว่าอันตราย กายภาพมีอาการ/ผลตรวจ จิตวิญญาณต้องตั้งคำถาม (40 วิ)", "drop_reason": ["repeat", "unnecessary"], "adds": "เนื้อคำถาม: ปลายทางของหัวใจที่อ่อนแอทางจิตวิญญาณคืออะไร", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 7 ยาว 1 วิ 'ทีนี้ตั้งคำถามว่า' ต่อเข้าเนื้อคำถามที่พูดทีหลัง 40 วิ"}, "arabic": "none"},
+    {"n": 8, "dropped": "ทวน 'ปลายทางของมันคืออะไร' + ยกหนังสือบาป 3 ด่าน", "drop_reason": ["repeat", "source_detail"], "adds": "คำตอบ: ปลายทางคือไฟนรก + ทำไมคนรีบรักษาหัวใจกายภาพ", "relation": "question_answer", "deixis": {"word": "ปลายทางของมัน", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 9, "dropped": "หมอยืนยันแม้ไม่รู้สึก คนส่วนใหญ่เชื่อหมอ ให้เครดิตหมอ (32 วิ)", "drop_reason": ["unnecessary", "repeat"], "adds": "หัวใจจิตวิญญาณไม่มีผลแล็บ ต้องให้เครดิตกุรอาน", "relation": "contrast", "deixis": {"word": "ให้เครดิตอะไร", "same_referent": true, "note": "คำว่า 'ให้เครดิต' ปูไว้ในส่วนที่ตัด แต่ท่อน 9 มี 'เชื่อใจไว้ใจหมอ' รองรับพอ"}, "arabic": "none"},
+    {"n": 10, "dropped": "ข้าม 19 นาที: บรรยายอยุธยา ฐานมั่นใจในกุรอาน (คลิป 2–4) นบีอิบรอฮีม ดูยังไงว่าอ่อนแอ", "drop_reason": ["off_topic", "back_reference"], "adds": "สุดท้ายไม่มีทางอื่น ต้องเรียนรู้บาป เพราะปลายทางคือนรก", "relation": "conclusion", "deixis": {"word": "สุดท้าย", "same_referent": false, "note": "เดิมสรุปคำถาม 'ดูยังไงว่าอ่อนแอ' · ในคลิปต่อจาก 'ให้เครดิตกุรอาน' ความหมายเลื่อนแต่ยังเข้ากัน"}, "arabic": "none"},
+    {"n": 11, "dropped": "อายะฮฺ 66:6 'กูอันฟุสะกุม…' + คำแปลปกป้องตัวเองและครอบครัวจากไฟนรก + ทวนปลายทางคือนรก", "drop_reason": ["arabic_only", "repeat"], "adds": "นรกมี 2 แบบ ชั่วคราว/ถาวร → ต้องเรียนรู้บาป", "relation": "continue", "deixis": {"word": "2 แบบ", "same_referent": true, "note": "ชี้ 'นรก' ท้ายท่อน 11 · หัวท่อน 12 ติดธงหาคำไม่เจอ"}, "arabic": "dropped_both"},
+    {"n": 12, "dropped": "ข้าม 31 นาที (บาปใหญ่แบ่ง 2 ซ้ำกับท่อนหลัง + เนื้อคลิป 5–6) ต่อคำ 'บาป|เล็ก'", "drop_reason": ["repeat", "off_topic"], "adds": "ระดับของบาป: ขาดละหมาดหนักกว่าฆ่าคนตาย", "relation": "continue", "deixis": {"word": "บาป(เล็ก)", "same_referent": true, "note": "ต่อกลางวลี 'ทำบาปแบบไหนอยู่ บาป|เล็ก บาปใหญ่' จากนาที 32 ไปนาที 63"}, "arabic": "none"},
+    {"n": 13, "dropped": "ถอยกลับนาที 33 · ข้ามไอเดียทำสำรวจมุสลิมไทยเรื่องขาดละหมาด", "drop_reason": ["reorder"], "adds": "เรียนเพื่อตรวจสอบตัวเอง มุสลิมทุกคนต้องเป็นแพทย์หัวใจตัวเอง", "relation": "conclusion", "deixis": {"word": "ไงจะได้ตรวจสอบตัวเองได้", "same_referent": true, "note": "ประธานที่หายไป ('ต้องเรียน') ยังอนุมานได้จากท่อน 13"}, "arabic": "none"},
+    {"n": 14, "dropped": "รากศัพท์ก็อลบ์พลิกไปมา (คลิป 5) … หะดีษเลี้ยงเด็กกำพร้าใกล้นบีใช้ได้ต่อเมื่อเข้าสวรรค์", "drop_reason": ["off_topic", "unnecessary"], "adds": "เข้าสวรรค์ต้องความดีหนักกว่า → ต้องรู้บาป → บาป 3 ด่านสำคัญ", "relation": "conclusion", "deixis": {"word": "ต้องให้ได้เข้าสวรรค์", "same_referent": true, "note": "เดิมพูดต่อจากหะดีษเด็กกำพร้า · ในคลิปยืนเองได้"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 2,
+   "title": "ไม่มีใครเหลือให้ถาม เหลือแต่กุรอาน — คุณมั่นใจแบบไหน",
+   "question": "ทำไมความมั่นใจว่ากุรอานมาจากอัลลอฮฺคือฐานทุกอย่าง และมั่นใจแบบไหนดีที่สุด",
+   "opening": {"type": "command_warning", "seg": 1, "from": "early", "quote": "มุสลิมเนี่ยจะต้องเกาะยึดจับกุรอานให้มั่นคงให้ดี"},
+   "closing": {"type": "call_to_action", "seg": 9, "from": "middle", "quote": "ดีที่สุดเนี่ยพิสูจน์เอาไว้ล่วงหน้าก่อน หาความรู้ก็ได้ผลบุญด้วย"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "argument"},
+    {"n": 3, "function": "argument"},
+    {"n": 4, "function": "definition"},
+    {"n": 5, "function": "definition"},
+    {"n": 6, "function": "explain"},
+    {"n": 7, "function": "question"},
+    {"n": 8, "function": "conclusion"},
+    {"n": 9, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ผู้พูดแก้คำ 'ปรากฏกาย' เป็น 'ปรากฏพระองค์' ลังเลกลัวเป็นประเด็น แล้วพูด 'ตัดไป'", "drop_reason": ["stutter", "unnecessary"], "adds": "นบี/สลัฟจากไปหมด เหลือกุรอานที่จับต้องได้ ถ้าไม่มั่นใจก็จบ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หมายเหตุในเมล 'ตัดคำว่าปรากฎกายออก' = คำนี้ยังค้างในท่อน 1 ต้องเฉือนเพิ่ม"}, "arabic": "none"},
+    {"n": 2, "dropped": "ถ้ายังสงสัยกุรอาน นั่งฟังวันนี้/บรรยายเรื่องหัวใจอ่อนแอก็ไม่มีความหมาย", "drop_reason": ["live_audience", "repeat"], "adds": "เหตุผล: ทุกอย่างกลับไปหาฐานนี้", "relation": "cause_effect", "deixis": {"word": "เพราะ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "หัวข้อบรรยายวันนี้ต่อยอดบนฐานว่าทุกคนที่มานั่งฟังมั่นใจแล้ว", "drop_reason": ["live_audience"], "adds": "มั่นใจมี 2 แบบ แบบแรก ให้เครดิตผู้รู้", "relation": "new_point", "deixis": {"word": null, "same_referent": null, "note": "ต่อคำ 'มั่น|ใจ'"}, "arabic": "none"},
+    {"n": 4, "dropped": "อุปมาเชื่อข้อสรุปหมอโดยไม่เข้าใจรายละเอียด", "drop_reason": ["dup_example", "unnecessary"], "adds": "แบบที่ 2 ศึกษาด้วยตัวเองในรายละเอียด", "relation": "contrast", "deixis": {"word": "อีกวิธีนึง", "same_referent": true, "note": "อุปมาหมอถูกตัด เพราะคลิปนี้ไม่ได้ปูเรื่องหัวใจกายภาพ [สันนิษฐาน]"}, "arabic": "none"},
+    {"n": 5, "dropped": "ทวน 'ศึกษาด้วยตัวเองในรายละเอียด' + 'มี 2 แบบในการเชื่อ'", "drop_reason": ["repeat"], "adds": "เทียบความเข้มข้นของ 2 แบบ + ประเภทที่ 3 เป็นมุสลิมตามพ่อแม่", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "ให้น้ำหนักว่าคนส่วนใหญ่เชื่อตามผู้รู้ + อันตรายของยุคข้อคลุมเครือ (ใช้เป็นคลิป 3)", "drop_reason": ["unnecessary"], "adds": "ให้ผู้ฟังสำรวจว่าตัวเองเชื่อแบบประเภทไหน", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "เดิมสรุปเรื่องเครดิตถูกสั่นคลอน · ในคลิปต่อจาก 'ไม่รู้คนไทยอยู่ประเภทไหน' ยังลื่น"}, "arabic": "none"},
+    {"n": 7, "dropped": "มุสลิมใหม่ที่รับเพราะพิสูจน์ (คลิป 4) + ให้ไปถามมุสลิมใหม่ + อุปมาดึงคนขึ้นที่สูง", "drop_reason": ["off_topic", "unnecessary"], "adds": "กลับมาฐาน: มั่นใจ 2 ทาง พิสูจน์เองดีที่สุด แย้งข้อคลุมเครือได้", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": "เดิมตามหลังอุปมาดึงคน · ในคลิปตามหลังคำถามสำรวจตัวเอง"}, "arabic": "none"},
+    {"n": 8, "dropped": "มั่นใจกุรอาน→มั่นใจหะดีษ นบี/สลัฟเสียหมด ไม่ปรากฏพระองค์ เหลือกุรอาน (ซ้ำท่อน 2)", "drop_reason": ["repeat"], "adds": "ผลพ่วงของมั่นใจกุรอาน + เตรียมพิสูจน์ล่วงหน้า", "relation": "continue", "deixis": {"word": "(เพราะ)ฉะนั้น", "same_referent": true, "note": "'เพราะ' อยู่ท้ายส่วนที่ตัด หัวท่อนตัดกลางคำ"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 3,
+   "title": "เชื่อตามผู้รู้อย่างเดียว ยุคนี้อันตราย",
+   "question": "แค่เชื่อตามผู้รู้ว่ากุรอานมาจากอัลลอฮฺ พอไหมในยุคที่ข้อคลุมเครือเต็มมือถือ",
+   "opening": {"type": "claim", "seg": 1, "from": "early", "quote": "ในยุคปัจจุบันมันมีข้อคลุมเครือมากมาย"},
+   "closing": {"type": "conclusion", "seg": 3, "from": "middle", "quote": "โต้แย้งกลับไปเกลี้ยงไม่เหลือ อิหม่านมั่นคงแน่นอนถ้าเป็นแบบนี้"},
+   "segments": [
+    {"n": 1, "function": "argument"},
+    {"n": 2, "function": "conclusion"},
+    {"n": 3, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ปัจจุบันเป็นแบบไหน ซาอุก็ไม่รอด · สำรวจตัวเอง · มุสลิมใหม่ (คลิป 4) · อุปมาดึงคน", "drop_reason": ["off_topic", "unnecessary"], "adds": "ทางออก: กลับมาฐาน มั่นใจในกุรอาน", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "ทวน 'มั่นใจบอกไปแล้วนะ มั่นใจผ่านการให้เครดิตแบบข้อสรุป'", "drop_reason": ["back_reference", "repeat"], "adds": "มั่นใจด้วยการพิสูจน์เองจนสอนคนอื่นได้ แย้งข้อคลุมเครือได้", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ต่อคำ 'มั่น|ใจ' · ประโยคเดียวกับคลิป 2 ท่อน 8 แต่คลิปนี้ตัดทางเครดิตทิ้ง เพราะท่อน 1 เพิ่งบอกว่าทางนี้ถูกสั่นคลอน"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 4,
+   "title": "มุสลิมใหม่ที่รับเพราะพิสูจน์ — หัวใจที่ชนะทุกภาพ",
+   "question": "อะไรทำให้มุสลิมใหม่ที่รับเพราะพิสูจน์มีหัวใจเข้มแข็ง เอาชนะความลังเลได้",
+   "opening": {"type": "audience_target", "seg": 1, "from": "early", "quote": "มีมุสลิมใหม่หลายคนที่รับอิสลามมาโดยไม่เกี่ยวกับแต่งงาน รับเพราะพิสูจน์แล้ว"},
+   "closing": {"type": "dua", "seg": 1, "from": "early", "quote": "สวรรค์ตลอดกาลหรือไม่ก็นรกตลอดกาล วัลอิยาซุบิลลาฮฺ"},
+   "segments": [
+    {"n": 1, "function": "explain"}
+   ],
+   "joints": []
+  },
+  {
+   "clip_no": 5,
+   "title": "หัวใจพลิกไปมา — ทำไมต้องขอดุอานี้บ่อยๆ",
+   "question": "ถ้าหัวใจมนุษย์ไม่นิ่ง พลิกไปมา จะรักษามันอย่างไร",
+   "opening": {"type": "command_warning", "seg": 1, "from": "middle", "quote": "มุสลิมทุกคนต้องเป็นเหมือนแพทย์ที่จะสังเกตหัวใจตัวเองอยู่ตลอดเวลา"},
+   "closing": {"type": "punchline", "seg": 8, "from": "middle", "quote": "แต่ดุอานี่คืออิบาดะห์เรียบร้อย"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "explain"},
+    {"n": 3, "function": "text"},
+    {"n": 4, "function": "conclusion"},
+    {"n": 5, "function": "text"},
+    {"n": 6, "function": "explain"},
+    {"n": 7, "function": "argument"},
+    {"n": 8, "function": "argument"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ถอยหลัง 5 นาที · ต้นฉบับต่อด้วยดุอายามุก็อลลิบัลกุลูบ/ถึงต้องมีดุอา (ย้ายไปท่อน 4–5)", "drop_reason": ["reorder"], "adds": "ขยาย: หัวใจมนุษย์ไม่ค่อยนิ่งด้วยเหตุปัจจัยมากมาย", "relation": "continue", "deixis": {"word": "หัวใจมัน", "same_referent": true, "note": ""}, "arabic": "kept_with_translation"},
+    {"n": 2, "dropped": "หัวใจไม่นิ่งไม่ได้แปลว่าบาป — นบีอิบรอฮีมขอดูการฟื้นคนตาย (+ ช่วงนาที 29–34)", "drop_reason": ["off_topic"], "adds": "หลักฐานหะดีษ: เช้าศรัทธา เย็นเป็นกาฟิร", "relation": "claim_evidence", "deixis": {"word": "และ(หะดีษ)", "same_referent": true, "note": "เดิม 'และหะดีษ' ต่อจากความหมายรากศัพท์ · ข้อสงวน 'ไม่นิ่ง≠บาป' หายไป แต่ท่อนในคลิปไม่ได้อ้างว่าเป็นบาป"}, "arabic": "none"},
+    {"n": 3, "dropped": "เคยได้ยินกันเยอะ ผมไม่ต้องยก · ทวนหะดีษ · ไม่นิ่งเพราะเหตุหลายอย่าง", "drop_reason": ["back_reference", "repeat"], "adds": "ข้อสรุป: จึงต้องมีดุอา ต้องท่องให้จำ", "relation": "conclusion", "deixis": {"word": "(เพราะ)ฉะนั้น", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 4, "dropped": "เจ้าของหัวใจบอกวิธีรักษา (ย้ายไปท่อน 7) + เวลาเศร้า อุปมาน้ำท่วม ลาตะห์ซัน (5 นาที)", "drop_reason": ["reorder", "unnecessary"], "adds": "ตัวบทดุอา ยามุก็อลลิบัลกุลูบ… + คำแปล", "relation": "claim_evidence", "deixis": {"word": "ดุอาต้นนี้ (ท้ายท่อน 4)", "same_referent": true, "note": "ชี้ไปข้างหน้าที่ตัวดุอาในท่อน 5"}, "arabic": "kept_with_translation"},
+    {"n": 5, "dropped": "ทวน 'อยู่กับศาสนาของพระองค์' + 'อันนี้คือดุอานะ ขอกันได้'", "drop_reason": ["repeat"], "adds": "ชวนไปท่อง ย้ำว่ามาจากนบี อัลลอฮฺให้มาอีกที", "relation": "continue", "deixis": {"word": "อันนี้", "same_referent": true, "note": ""}, "arabic": "kept_with_translation"},
+    {"n": 6, "dropped": "ถอยหลัง 5.5 นาที · ข้ามหะดีษภรรยานบีถามเรื่องดุอานี้ + หัวใจอยู่ระหว่าง 2 นิ้วของอัลลอฮฺ", "drop_reason": ["reorder"], "adds": "อัลลอฮฺคือเจ้าของหัวใจ รู้เรื่องหัวใจดีที่สุด", "relation": "continue", "deixis": {"word": "เจ้าของหัวใจ", "same_referent": true, "note": "ท้ายท่อน 6 'อัลลอฮฺให้มาอีกทีนึง' ตรงกับวลีก่อนหัวท่อน 7 ในต้นฉบับ — ต่อที่วลีซ้ำ"}, "arabic": "unclear"},
+    {"n": 7, "dropped": "รายละเอียดวิธีเจ้าของหัวใจบอก เวลาเศร้า น้ำท่วม หะดีษ 2 นิ้ว (6 นาที)", "drop_reason": ["off_topic", "unnecessary"], "adds": "อัลลอฮฺไม่พลิกสะเปะสะปะ → คนขอดุอาบ่อยได้เปรียบ", "relation": "contrast", "deixis": {"word": "แต่เจ้าของหัวใจ", "same_referent": true, "note": "ท้ายท่อน 7 'อัลลอฮฺคือเจ้าของหัวใจ' ต่อ 'แต่เจ้าของหัวใจ…' — ต่อที่คำซ้ำ"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 6,
+   "title": "ถูกทดสอบไม่ได้แปลว่าทุกข์ — ชีวิตที่ดีที่อัลลอฮฺสัญญา",
+   "question": "บททดสอบในโลกนี้คือความทุกข์ไหม และชีวิตที่ดีที่อัลลอฮฺสัญญาไว้คืออะไร",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "บททดสอบที่อัลลอฮฺให้เราในโลกนี้ เทียบกับอาคิเราะฮฺไม่ได้"},
+   "closing": {"type": "call_to_action", "seg": 7, "from": "middle", "quote": "ดร.ซากิรพูดเอาไว้ในคลิป มีภาคไทยด้วย ลองไปดูได้"},
+   "segments": [
+    {"n": 1, "function": "open"},
+    {"n": 2, "function": "text"},
+    {"n": 3, "function": "bridge"},
+    {"n": 4, "function": "text"},
+    {"n": 5, "function": "explain"},
+    {"n": 6, "function": "example"},
+    {"n": 7, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "อัลลอฮุอักบัร ความยิ่งใหญ่ กุรซีย์เทียบแหวนในทะเลทราย ละหมาดคือการเชื่อมต่อ (3 นาที)", "drop_reason": ["off_topic", "unnecessary"], "adds": "หะดีษ: คนถูกทดสอบหนักสุดคือนบี · ทดสอบไม่เท่ากับทุกข์", "relation": "new_point", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 2 ติดธงหาคำไม่เจอ"}, "arabic": "unclear"},
+    {"n": 2, "dropped": "'(ผมยกอายะฮฺนี้)ทุกเวทีที่บรรยาย' + ชื่อซูเราะฮฺ", "drop_reason": ["live_audience", "source_detail"], "adds": "เลขซูเราะฮฺ 16 อายะฮฺ 97", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ตัดชื่อซูเราะฮฺแต่เก็บเลข [สันนิษฐาน]"}, "arabic": "none"},
+    {"n": 3, "dropped": "อัลลอฮฺสัญญาไว้ นี่คือข้อความจากเจ้าของกุรอาน อ่านรู้ความหมายใจนิ่ง + น่าจะมีเสียงอ่านอายะฮฺ", "drop_reason": ["repeat", "arabic_only"], "adds": "คำแปล 16:97 + อธิบายชีวิตที่ดีคือใจสงบ ไม่ใช่รวย", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": "บทถอดเว้นช่วง 57.24→57.49 (~25 วิ) น่าจะเป็นเสียงอาหรับ"}, "arabic": "translation_only"},
+    {"n": 4, "dropped": "ชีวิตที่ดีคือพอเพียง + อุปมาน้ำท่วม 2 สภาพ บ้านพันล้านกับบ้านล้านเดียว", "drop_reason": ["dup_example", "unnecessary"], "adds": "ใจสงบรู้เป้าหมาย · สถิติฆ่าตัวตายในประเทศเจริญ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ต่อคำซ้ำ 'สงบ|สงบ'"}, "arabic": "none"},
+    {"n": 5, "dropped": "ดร.ซากิรพูดไว้ในคลิป ชีวิตจะเป็นอย่างไรถ้าไม่มีชีวิตหลังความตาย (ย้ายไปท้าย)", "drop_reason": ["reorder", "source_detail"], "adds": "งานวิจัยเยอรมัน มุสลิมมีความสุขที่สุด", "relation": "claim_evidence", "deixis": {"word": "มีงานวิจัย", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 6, "dropped": "ถอยหลัง 20 วิ · ข้ามรายละเอียดงานวิจัย ผู้ทำไม่ใช่มุสลิม กลุ่มตัวอย่าง 70,000", "drop_reason": ["reorder", "source_detail"], "adds": "ชี้แหล่งให้ไปดูต่อ (คลิป ดร.ซากิร)", "relation": "other", "deixis": {"word": "ดร.ซากิรพูดเอาไว้", "same_referent": true, "note": "ต้นฉบับก็โยงงานวิจัยกับคลิปนี้ · ท้ายท่อน 7 'ได้ยิน' ล้นถึง 'มีงานวิจัย' ต้องฟัง"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 7,
+   "title": "เลิกความสัมพันธ์ฮะรอมยังไง (ถาม–ตอบ)",
+   "question": "จะ move on จากความสัมพันธ์ชาย–หญิงที่ฮะรอมได้อย่างไร",
+   "opening": {"type": "question", "seg": 1, "from": "qa", "quote": "จะทำอย่างไรให้ move on จากบาป เช่นการมีความสัมพันธ์ที่ฮะรอม"},
+   "closing": {"type": "conclusion", "seg": 4, "from": "qa", "quote": "มันก็จะพาคุณไปสู่ไฟนรกได้ อันนี้ก็เป็นคำแนะนำคร่าวๆ ประมาณนี้"},
+   "segments": [
+    {"n": 1, "function": "question"},
+    {"n": 2, "function": "question"},
+    {"n": 3, "function": "argument"},
+    {"n": 4, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ผู้ถามทวนคำถาม · อาจารย์ถามกลับ 'บาปเรื่องอะไรนะอีกที' · ตอบ 'ความสัมพันธ์ฮะรอม'", "drop_reason": ["other_speaker", "live_audience", "repeat"], "adds": "อาจารย์ทวนว่าคือเรื่องชายหญิง", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 1 น่าจะเป็นเสียงผู้อ่านคำถาม [สันนิษฐาน]"}, "arabic": "none"},
+    {"n": 2, "dropped": "คำตอบร่างแรก: ชอบกันก็สู่ขอแต่งงานให้ถูก แต่งตอนเป็นนักศึกษาได้ (พูดซ้ำในท่อน 3)", "drop_reason": ["repeat"], "adds": "คำตอบเต็ม: ตั้งคำถามเรื่องศาสนา → แต่งงาน / ต่างศาสนิก → ดะอฺวะฮฺ รักษาระยะ", "relation": "question_answer", "deixis": {"word": "ที่ถามก็คือ → ทำให้มันชัดเจน", "same_referent": false, "note": "เดิม 'ที่ถามก็คือ' นำไปทวนหัวข้อ · ในคลิปกลายเป็นนำเข้าคำตอบ ฟังได้แต่ความหมายเลื่อน"}, "arabic": "none"},
+    {"n": 3, "dropped": "สุดท้ายต้องเตือนเรื่องนรก อ้างอาจารย์ท่านก่อนที่ 'เอานรกมาให้' + ทวนนึกถึงความตาย", "drop_reason": ["back_reference", "live_audience", "repeat"], "adds": "ตายขณะฝ่าฝืน → ไฟนรก + ปิดว่าเป็นคำแนะนำคร่าวๆ", "relation": "cause_effect", "deixis": {"word": "(แล้ว)คุณตาย", "same_referent": true, "note": "ต่อจาก 'นึกถึงความตายเยอะๆ'"}, "arabic": "none"}
+   ]
+  }
+ ],
+ "unused": [
+  {"range": "0.00-1.31", "summary": "สลาม ทักนักศึกษา วันที่ เวลาเริ่ม–เลิก ละหมาดมัฆริบ เกริ่นหัวข้อ", "reason": "intro_outro"},
+  {"range": "3.41-5.27", "summary": "ตรวจสุขภาพประจำปี คลื่นหัวใจ หมอบอกผิดปกติ ตระหนักว่าอันตราย", "reason": "too_long_story"},
+  {"range": "5.58-8.36", "summary": "ถ้าคนอยากตายก็ไม่รักษา คนส่วนใหญ่กลัวตายจึงรีบรักษา (วนซ้ำ)", "reason": "tangent"},
+  {"range": "8.50-10.00", "summary": "หัวใจจิตวิญญาณเป็นนามธรรม ไม่มีอาการ คนมีความรู้มองออกแต่เจ้าตัวไม่รู้", "reason": "repeat_of_used"},
+  {"range": "21.57-24.01", "summary": "มุสลิมเดิมที่อ่อนแอควรไปถามมุสลิมใหม่ · อุปมาดึงคนขึ้นที่สูง ต้องปล่อยมือ", "reason": "tangent"},
+  {"range": "26.20-28.41", "summary": "หัวข้อวันนี้มีความหมายเมื่อมั่นใจกุรอาน ดึงกลับมาหากุรอาน เริ่มเรื่องนบีอิบรอฮีม", "reason": "repeat_of_used"},
+  {"range": "28.49-31.36", "summary": "หัวใจไม่นิ่งไม่ใช่บาป นบีอิบรอฮีมขอดูการฟื้นคนตาย ดูยังไงว่าหัวใจอ่อนแอ", "reason": "tangent"},
+  {"range": "35.37-40.12", "summary": "เจ้าของหัวใจบอกวิธีรักษาเวลาเศร้า อุปมาน้ำท่วม 3 วันได้ 50 ล้าน ลาตะห์ซัน", "reason": "too_long_story"},
+  {"range": "40.46-41.51", "summary": "หะดีษภรรยานบีถามเรื่องดุอานี้ หัวใจอยู่ระหว่าง 2 นิ้วของอัลลอฮฺ", "reason": "tangent"},
+  {"range": "43.37-53.05", "summary": "มุสลิมใหม่รับ 2 ปียังเลิกบาปไม่ได้ ชัยฏอนทำลายกำลังใจ ขอดุอาคืออิบาดะห์ เตาบะฮฺ แต่งงาน", "reason": "too_long_story"},
+  {"range": "53.31-56.35", "summary": "อัลลอฮุอักบัร กุรซีย์เทียบแหวนในทะเลทราย ชั้นฟ้า 7 ชั้น ละหมาดคือการเชื่อมต่อ", "reason": "tangent"},
+  {"range": "59.09-1.00.40", "summary": "อุปมาน้ำท่วม 2 สภาพ บ้านพันล้านกับบ้านล้านเดียว", "reason": "too_long_story"},
+  {"range": "1.01.43-1.03.33", "summary": "รายละเอียดงานวิจัย กลุ่มตัวอย่าง 70,000 ผู้ทำไม่ใช่มุสลิม · ทำดีไล่ความชั่ว อย่าเสียกำลังใจ", "reason": "tangent"},
+  {"range": "1.04.07-1.10.40", "summary": "ไอเดียสำรวจเรื่องขาดละหมาด ระดับบาป อายะฮฺ 79:37–41 อ่านกุรอานแล้วเข้าใจผิด ชัยฏอน", "reason": "tangent"},
+  {"range": "1.11.02-1.51.21", "summary": "ส่งไมค์ให้อาจารย์อีกท่านบรรยายต่อ 40 นาที เรื่องนรก การคาดโทษ กาย วาจา ใจ", "reason": "other_speaker"}
+ ]
+}

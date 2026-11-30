@@ -1,0 +1,243 @@
+{
+ "id": "L11",
+ "lecture_topic": "พิสูจน์อัลกุรอานด้วยภาษาและวิทยาศาสตร์ เพื่อให้มุสลิมมั่นคงในยุคที่อยู่ปะปนกับต่างศาสนิก (บรรยายที่อยุธยา + ช่วงผู้พูดรับเชิญ)",
+ "clips": [
+  {
+   "clip_no": 1,
+   "title": "ทำไมยุคนี้ต้องพิสูจน์กุรอานเอง",
+   "question": "เชื่อตามผู้รู้ใช้ได้ แล้วทำไมยุคนี้ยังต้องพิสูจน์กุรอานด้วยตัวเอง",
+   "opening": {"type": "self_check", "seg": 1, "from": "early", "quote": "เราไม่ได้พิสูจน์ด้วยตัวเราในรายละเอียดว่ากุรอานรู้ได้อย่างไรว่ามาจากอัลลอฮฺ"},
+   "closing": {"type": "conclusion", "seg": 11, "from": "early", "quote": "ด้วยเหตุนี้เราจึงต้องมีการพิสูจน์คัมภีร์อัลกุรอานในยุคเรา"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "explain"}, {"n": 3, "function": "argument"},
+    {"n": 4, "function": "explain"}, {"n": 5, "function": "explain"}, {"n": 6, "function": "bridge"},
+    {"n": 7, "function": "example"}, {"n": 8, "function": "question"}, {"n": 9, "function": "argument"},
+    {"n": 10, "function": "conclusion"}, {"n": 11, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ประโยคซ้ำ อาจจะยังไม่เคยพิสูจน์ด้วยตัวเราเอง", "drop_reason": ["repeat", "stutter"], "adds": "เพิ่มประเด็นกุรอานไม่เคยถูกแก้ 1400 ปี", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 1 ตัดกลางคำ ระดับ -6.7 dB"}, "arabic": "none"},
+    {"n": 2, "dropped": "ขยายว่าไม่เคยถูกแก้ทุกตัวอักษร 1400 ปี (ไปใช้เป็นท่อนปิดคลิป 4)", "drop_reason": ["repeat", "unnecessary"], "adds": "ถามเองตอบเอง เชื่อแบบนี้ใช้ได้ไม่มีปัญหา", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "ข้าม 10 นาที (สื่อโจมตี ถูกถามแล้วงง มุสลิมใหม่ในงาน) — ในช่วงนี้มีท่อน 6 ที่ย้ายไปใช้ทีหลัง", "drop_reason": ["reorder", "repeat", "live_audience"], "adds": "ยอมรับว่าเชื่อตามผู้รู้ได้ แต่ถ้าถูกถามจะไปไม่รอด", "relation": "contrast", "deixis": {"word": "เพราะ (ค้างท้ายท่อน 3)", "same_referent": false, "note": "ได้ยินคำ เพราะ ห้อยท้ายท่อน 3 แล้วไม่มีเหตุตามมา"}, "arabic": "none"},
+    {"n": 4, "dropped": "แยกบาปด่าน 1 ด่าน 2 บาปเล็กบาปใหญ่", "drop_reason": ["off_topic"], "adds": "ใช้ชีวิตไปไม่มีใครถามก็ไม่มีปัญหา แต่ยุคนี้ไม่ใช่แล้ว", "relation": "continue", "deixis": {"word": "และ", "same_referent": true, "note": "หัวท่อน 5 ตัดกลางคำ -3.4 dB"}, "arabic": "none"},
+    {"n": 5, "dropped": "ถอยหลัง 11 นาที ไปหยิบประโยคสื่อโจมตีอิสลาม", "drop_reason": ["reorder"], "adds": "ขยายคำว่ายุคนี้ = ยุคสื่อโจมตีอิสลาม", "relation": "cause_effect", "deixis": {"word": "เรา", "same_referent": true, "note": "แทรกประโยคจาก 5.46 ระหว่าง 16.56 กับ 16.57 ซึ่งต่อกันอยู่แล้วในต้นฉบับ"}, "arabic": "none"},
+    {"n": 6, "dropped": "กระโดดกลับมาข้างหน้า ข้ามส่วนที่เล่นไปแล้ว (ท่อน 4-5) — ไม่ได้ทิ้งเนื้อใหม่", "drop_reason": ["reorder"], "adds": "ตัวอย่างลูกหลานเรียนโรงเรียนต่างศาสนิกถูกยัดเยียด", "relation": "example_after_claim", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "ข้าม 10 นาที: กุรอานคือฐานความเชื่อ หะดีษ/สายรายงาน ยุคนบีเทียบยุคเรา แนะนำมุสลิมใหม่ ตะฮัจญุด (ท่อน 11 อยู่ในช่วงนี้)", "drop_reason": ["reorder", "off_topic", "live_audience"], "adds": "ชวนคิด อีหม่านลูกหลานจะเป็นยังไง", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 8, "dropped": "ยุคเราอายุเยอะอยู่บ้านไม่เป็นไร แต่นึกถึงรุ่นหลาน", "drop_reason": ["repeat", "unnecessary"], "adds": "ถ้าไม่มั่นคงเชิงประจักษ์ ถูกโต้แย้งจะค้างใจเหมือนป่วย", "relation": "cause_effect", "deixis": {"word": "เค้า", "same_referent": true, "note": "เค้า = ลูกหลาน ยังตรง"}, "arabic": "none"},
+    {"n": 9, "dropped": "ป่วยแต่หาหมอไม่เจอ ป่วยทางจิตวิญญาณ", "drop_reason": ["repeat", "unnecessary"], "adds": "ประโยคกระแทก ป่วยอะไรก็ไม่หนักเท่าสงสัยในกุรอาน", "relation": "conclusion", "deixis": {"word": "และ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 10, "dropped": "ถอยหลัง 8.5 นาที ไปหยิบข้อสรุปฐานที่มั่น", "drop_reason": ["reorder"], "adds": "สรุป กุรอานคือฐาน ฐานไม่มั่นคงตึกพัง จึงต้องพิสูจน์", "relation": "conclusion", "deixis": {"word": "เพราะฉะนั้น", "same_referent": false, "note": "เดิมสรุปต่อจากเรื่องสายรายงานหะดีษ ตอนนี้สรุปต่อจากป่วยสงสัยกุรอาน ยังเข้ากัน · หัวท่อนอาจมีเศษคำ งาน หลุดมา"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 2,
+   "title": "วิทยาศาสตร์ตอบได้แค่ อย่างไร ไม่ใช่ ทำไม",
+   "question": "วิทยาศาสตร์ตอบคำถามอะไรไม่ได้",
+   "opening": {"type": "claim", "seg": 1, "from": "early", "quote": "วิทยาศาสตร์ไม่สามารถตอบคำถามมนุษย์ได้ว่ามนุษย์เกิดมาทำไม"},
+   "closing": {"type": "full_circle", "seg": 4, "from": "early", "quote": "แต่ว่าทำไมถูกกำหนดมาเป็นแบบนี้ ตอบไม่ได้"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "explain"}, {"n": 3, "function": "bridge"}, {"n": 4, "function": "example"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ย้ำ ให้ชัดนะ วิทยาศาสตร์ตอบคำถามนี้ไม่ได้", "drop_reason": ["repeat"], "adds": "วิทยาศาสตร์ทำได้แค่ค้นพบสิ่งที่มีอยู่ ตัวอย่างหัวใจ 4 ห้อง", "relation": "contrast", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 2, "dropped": "ตัวอย่างเมฆ/ฝน และตัวอย่างจิ๊กซอ 20 ชิ้น ยาว 84 วิ", "drop_reason": ["dup_example", "unnecessary"], "adds": "ใครไปกำหนด ใครไปออกแบบ วิทยาศาสตร์ตอบไม่ได้", "relation": "continue", "deixis": {"word": "มัน", "same_referent": false, "note": "มัน เดิมหมายถึงภาพจิ๊กซอ ตอนนี้ไปเกาะหัวใจแทน · ท้ายท่อน 2 อาจค้างคำ ตอบ"}, "arabic": "none"},
+    {"n": 3, "dropped": "ทวนซ้ำ ใครออกแบบภาพ วิทยาศาสตร์ตอบไม่ได้ เพราะฉะนั้นแยกแล้วนะ", "drop_reason": ["repeat"], "adds": "ตัวอย่างการตั้งครรภ์ 9 เดือน ทำไมต้อง 9", "relation": "example_after_claim", "deixis": {"word": null, "same_referent": null, "note": "ข้างในท่อน 4 มีคำ เหมือนจิ๊กซอที่ผมบอก แต่จิ๊กซอถูกตัดไปแล้ว"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 3,
+   "title": "พิสูจน์กุรอานทางภาษา คำท้าที่ไม่มีใครรับได้",
+   "question": "ทำไมกุรอานจึงพิสูจน์ว่ามีพระเจ้า ในเมื่อนักกวีอาหรับแต่งเลียนไม่ได้",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "เรารู้ว่ามีพระเจ้าเพราะมีกุรอาน ต่างศาสนิกไม่เข้าใจ"},
+   "closing": {"type": "example_end", "seg": 6, "from": "middle", "quote": "ไปไหนไม่รอด รับอิสลาม หรือจับดาบรบกับนบีไปเลย"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "bridge"}, {"n": 3, "function": "question"},
+    {"n": 4, "function": "explain"}, {"n": 5, "function": "argument"}, {"n": 6, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ถอยหลัง 7 วิ ไปหยิบประโยคปฏิกิริยา เขาก็งง", "drop_reason": ["reorder"], "adds": "ภาพคนฟังงง อะไรเกี่ยวอะไรกัน", "relation": "other", "deixis": {"word": "เรา", "same_referent": true, "note": "สลับลำดับ ข้อความหลักขึ้นก่อน ปฏิกิริยาตามหลัง · ท้ายท่อน 1 ตัดกลางคำ -7 dB"}, "arabic": "none"},
+    {"n": 2, "dropped": "ข้ามข้อความของท่อน 1 ที่เล่นไปแล้ว + ต้องมานั่งอธิบาย", "drop_reason": ["reorder", "repeat"], "adds": "หมายความว่า เนื้อหาในกุรอานมนุษย์แต่งไม่ได้", "relation": "question_answer", "deixis": {"word": "หมายความว่า", "same_referent": true, "note": "หัวท่อน 3 ตัดกลางคำ -2.6 dB อาจมีเศษคำ มา"}, "arabic": "none"},
+    {"n": 3, "dropped": "พิสูจน์ทางภาษา คนส่วนใหญ่ไม่เข้าใจแต่คนสมัยนบีเข้าใจ", "drop_reason": ["unnecessary"], "adds": "ภาษาอาหรับสูงจนอาหรับสมัยนบีแต่งไม่ได้", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 4, "dropped": "นักกวีมีการศึกษา นบีอ่านไม่ออก คนรับอิสลาม จึงมีทางวิทยาศาสตร์อีกทาง (72 วิ)", "drop_reason": ["repeat", "off_topic"], "adds": "เหตุผล นบีท้าให้แต่งมาสักบท", "relation": "cause_effect", "deixis": {"word": "เพราะอะไร", "same_referent": true, "note": "เดิมถามว่าทำไมแย้งไม่ได้ ตอนนี้ต่อจากแต่งไม่ได้ ความใกล้กัน · หัวท่อนอาจมีเศษคำ ได้"}, "arabic": "none"},
+    {"n": 5, "dropped": "ทวนคำท้า ถ้าพูดจริง ท่านเก่งกว่าฉันต้องแต่งได้ดีกว่า", "drop_reason": ["repeat"], "adds": "1400 ปีไม่มีใครรับคำท้าได้ ผลคือรับอิสลามหรือรบ", "relation": "continue", "deixis": {"word": "แต่งมา", "same_referent": true, "note": ""}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 4,
+   "title": "รู้ได้ยังไงว่ากุรอานไม่เคยถูกแก้ 1400 ปี",
+   "question": "มีหลักฐานอะไรว่ากุรอานไม่เคยถูกเปลี่ยนแปลง",
+   "opening": {"type": "question", "seg": 1, "from": "early", "quote": "กุรอานรู้ได้อย่างไร ไม่เคยถูกเปลี่ยนแปลงแก้ไข 1400 ปี"},
+   "closing": {"type": "full_circle", "seg": 4, "from": "early", "quote": "1400 ปีกุรอานเป็นอย่างไร ปัจจุบันก็ยังเป็นอย่างนั้น"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "argument"}, {"n": 3, "function": "explain"}, {"n": 4, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "กระโดด 30 นาที ข้ามเนื้อทั้งหมด รวมท่อน 4 ที่เป็นครึ่งหลังประโยคเดียวกันของท่อน 1", "drop_reason": ["reorder"], "adds": "หลักฐานต้นฉบับลายมือ ตรวจอายุกระดาษ/หมึก", "relation": "question_answer", "deixis": {"word": "ไม่เคย", "same_referent": true, "note": "ต่อคำซ้ำ ไม่เคยถูกเปลี่ยนแปลง ข้าม 30 นาที · ทั้งท้ายและหัวตัดกลางคำ ไม่มีช่องหยุด"}, "arabic": "none"},
+    {"n": 2, "dropped": "ถ้าคนรู้ก็รู้ พูดแบบนี้", "drop_reason": ["unnecessary"], "adds": "ฉบับเบอร์มิงแฮม อายุ 1400 ปี เทียบปัจจุบันเหมือนเป๊ะ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "ถอยหลัง 31 นาที กลับไปครึ่งหลังประโยคเปิด", "drop_reason": ["reorder"], "adds": "ปิดวงกลม เหมือนเดิมทุกตัวอักษร", "relation": "conclusion", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 4 ตัดกลางคำ -8.3 dB อาจมีเศษ เปลี่ยนแปลงแก้ไข"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 5,
+   "title": "อะลัก มุฎเฆาะฮ์ นบีรู้ได้ยังไงโดยไม่มีกล้อง",
+   "question": "กุรอานบรรยายขั้นตอนตัวอ่อนในครรภ์ถูกต้องได้อย่างไรเมื่อ 1400 ปีก่อน",
+   "opening": {"type": "evidence_intro", "seg": 1, "from": "middle", "quote": "อัลลอฮฺบอกว่าอัลลอฮฺสร้างมนุษย์มาจากอะลัก"},
+   "closing": {"type": "conclusion", "seg": 12, "from": "middle", "quote": "แค่อายะฮ์เดียวก็พอแล้ว ผู้เป็นเจ้าของกุรอานคืออัลลอฮฺนั่นเอง"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "definition"}, {"n": 3, "function": "bridge"},
+    {"n": 4, "function": "explain"}, {"n": 5, "function": "definition"}, {"n": 6, "function": "text"},
+    {"n": 7, "function": "argument"}, {"n": 8, "function": "question"}, {"n": 9, "function": "argument"},
+    {"n": 10, "function": "conclusion"}, {"n": 11, "function": "conclusion"}, {"n": 12, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ชื่อซูเราะฮ์อิกเราะอ์ อัลมุอ์มินูน 23:12-14 ไปดูได้ + อ่านอาหรับซ้ำ", "drop_reason": ["source_detail", "arabic_only", "repeat"], "adds": "อะลัก แปลได้ 3 ความหมาย", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "dropped_both"},
+    {"n": 2, "dropped": "ข้าม 6.5 นาที (กล้องจุลทรรศน์ ผลวิจัย นบีไม่ได้เรียน) — ท่อน 7 9 10 อยู่ในช่วงนี้", "drop_reason": ["reorder"], "adds": "ขั้นถัดไป อะลักกลายเป็น", "relation": "continue", "deixis": {"word": "และ", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 3, "dropped": "ทวน 3 ความหมายซ้ำ", "drop_reason": ["repeat"], "adds": "กลายเป็นก้อนเนื้อมุฎเฆาะฮ์ เหมือนหมากฝรั่งถูกเคี้ยว", "relation": "repetition_merge", "deixis": {"word": "ทำให้", "same_referent": true, "note": "ทั้งท้ายและหัวตัดกลางคำ ไม่มีช่องหยุด พูดเร็ว 4.4 คำ/วิ"}, "arabic": "none"},
+    {"n": 4, "dropped": "เสียงอ่านอาหรับ ฟะเคาะลักนัลอะละเกาะตะมุฎเฆาะฮ์", "drop_reason": ["arabic_only"], "adds": "มุฎเฆาะฮ์มีรอยฟันติดอยู่", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 5 หาคำกำกับไม่เจอ"}, "arabic": "translation_only"},
+    {"n": 5, "dropped": "นบีรู้ได้ยังไง ไม่มีกล้อง แค่นี้ก็พอแล้ว (ท่อน 8 และ 12 อยู่ในช่วงนี้) + อาหรับ ฟะกะเซาว์นัลอิซอมะ", "drop_reason": ["reorder", "arabic_only"], "adds": "ขั้นต่อไป กระดูก หุ้มเนื้อ เป่าวิญญาณ + 23:12-14", "relation": "continue", "deixis": {"word": "หลังจากนั้น", "same_referent": true, "note": "หัวตัดกลางคำ -5.3 dB อาจมีเศษ ไป"}, "arabic": "translation_only"},
+    {"n": 6, "dropped": "ถอยหลัง 7.7 นาที ไปหยิบผลการค้นพบทางวิทยาศาสตร์", "drop_reason": ["reorder"], "adds": "กล้องพบตัวอ่อนเหมือนลิ่มเลือด ปลิง เกาะผนังมดลูก ครบ 3 ความหมาย", "relation": "claim_evidence", "deixis": {"word": "ทีนี้", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "ข้าม 5.5 นาที (เปรียบเครื่องจักร ตัวอย่างอื่น) — ท่อน 9 10 อยู่ในช่วงนี้", "drop_reason": ["reorder", "unnecessary"], "adds": "ถามซ้ำ รู้ได้อย่างไรว่าเป็นก้อนเนื้อมีรอยฟัน ไม่มีกล้อง", "relation": "repetition_merge", "deixis": {"word": "รู้ได้ / ไปรู้ได้อย่างไร", "same_referent": true, "note": "ต่อคำถามเดียวกันข้ามเวลา · หัวตัดกลางคำ -9.6 dB"}, "arabic": "none"},
+    {"n": 8, "dropped": "ถอยหลัง 3.6 นาที", "drop_reason": ["reorder"], "adds": "นบีไม่มีความรู้ ไม่มีอาจารย์ แต่พูดเรื่องทารก ทะเล ภูเขา", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 9 หาคำกำกับไม่เจอ ตัดกลางคำ -5.2 dB"}, "arabic": "none"},
+    {"n": 9, "dropped": "ผู้คนรู้ว่านบีไม่เคยเรียน อายุ 40 นำคัมภีร์มา ยุคเราค้นพบ", "drop_reason": ["repeat"], "adds": "พูดถูกหมดได้ยังไง ใครจะบอกได้ถูกที่สุด ผู้สร้างทารก", "relation": "conclusion", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 10, "dropped": "ข้าม 4 นาที: อ่านอัลมุอ์มินูน 23:12-14 + ส่วนที่ใช้ไปแล้ว", "drop_reason": ["reorder", "arabic_only"], "adds": "ทวนคำถามคำตอบ ผู้สร้างมนุษย์เป็นผู้บอก", "relation": "repetition_merge", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 10 ระดับ -24.7 dB เงียบ 0.25 วิ เสี่ยงติดคำ ผู้สร้างภูเขาไง"}, "arabic": "dropped_both"},
+    {"n": 11, "dropped": "ถอยหลัง 2 นาที ไปหยิบประโยคแค่นี้ก็พอ", "drop_reason": ["reorder"], "adds": "ฟันธง แค่อายะฮ์เดียวก็พอ เจ้าของกุรอานคืออัลลอฮฺ", "relation": "conclusion", "deixis": {"word": "แค่นี้", "same_referent": true, "note": "ทั้งท้ายและหัวตัดกลางคำ · หัวอาจมีเศษ ดูนะ"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 6,
+   "title": "ความมืดใต้ทะเลลึก นบีไม่เคยดำน้ำ",
+   "question": "นบีอยู่ทะเลทราย รู้เรื่องคลื่นใต้น้ำและความมืดหลายชั้นได้อย่างไร",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "ท่านนบีไม่เคยดำน้ำลงไปใต้น้ำลึกๆ แต่ท่านนบีพูดเรื่องมหาสมุทร"},
+   "closing": {"type": "conclusion", "seg": 11, "from": "middle", "quote": "แค่อายะฮ์เดียวก็พอแล้ว ผู้เป็นเจ้าของกุรอานคืออัลลอฮฺนั่นเอง"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "text"}, {"n": 3, "function": "text"},
+    {"n": 4, "function": "text"}, {"n": 5, "function": "argument"}, {"n": 6, "function": "explain"},
+    {"n": 7, "function": "question"}, {"n": 8, "function": "question"}, {"n": 9, "function": "conclusion"},
+    {"n": 10, "function": "explain"}, {"n": 11, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ทวนชื่อซูเราะฮ์อันนูร 24:40 ไปเปิดดูได้ + เสียงอ่านอาหรับ", "drop_reason": ["source_detail", "arabic_only", "repeat"], "adds": "คำแปล เปรียบเสมือนความมืดในท้องทะเลลึก", "relation": "claim_evidence", "deixis": {"word": "หรือ", "same_referent": true, "note": "หรือ เป็นคำแรกของคำแปลอายะฮ์"}, "arabic": "translation_only"},
+    {"n": 2, "dropped": "อธิบายความมืดเป็นพหูพจน์ นบีรู้ได้ยังไง คิดดู", "drop_reason": ["unnecessary"], "adds": "คำแปลต่อ คลื่นซ้อนคลื่น เมฆหนาทึบ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 3 อาจมีเศษ แล้วกันนะ"}, "arabic": "unclear"},
+    {"n": 3, "dropped": "พูดซ้ำ มีเมฆหนาทึบ", "drop_reason": ["repeat", "stutter"], "adds": "คำแปลต่อ มืดซ้อนชั้น มองมือไม่เห็น + อธิบาย", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 4 ตัดกลางคำ"}, "arabic": "unclear"},
+    {"n": 4, "dropped": "คนสมัยนั้นคงงง นบีพูดเรื่องทะเลลึก", "drop_reason": ["repeat"], "adds": "วิทยาศาสตร์พิสูจน์ internal wave", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 4 ค้างกลางวลี มาพูด (อะไรแบบนี้ถูกตัด)"}, "arabic": "none"},
+    {"n": 5, "dropped": "คำถาม นบีไม่เคยดำน้ำ รู้ได้ไงว่ามีคลื่นใต้คลื่น", "drop_reason": ["repeat"], "adds": "ข้อ 2 แสงถูกดูดจนมืดหลายชั้น", "relation": "new_point", "deixis": {"word": "ข้อที่ 1 นะ", "same_referent": true, "note": "ปิดข้อ 1 แล้วขึ้นข้อ 2"}, "arabic": "none"},
+    {"n": 6, "dropped": "พูดติด ยกตัวอย่าง จะมองมือตัว", "drop_reason": ["stutter"], "adds": "ถาม นบีรู้ได้ยังไง ดำลึกขนาดนั้นไม่ได้", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 6 มีเศษคำ ลำ หัวท่อน 7 มีเศษ เองไม่เห็นแล้ว"}, "arabic": "none"},
+    {"n": 7, "dropped": "ไปดูซูเราะฮ์อันนูร 24 อายะฮ์", "drop_reason": ["source_detail"], "adds": "ใครจะเป็นผู้บอกมุฮัมมัดได้ถูกที่สุด", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": "หัวท่อน 8 เหลือเศษ ที่ 40 จากชื่ออายะฮ์ที่ตัด"}, "arabic": "none"},
+    {"n": 8, "dropped": "คำว่า ใคร ซ้ำ", "drop_reason": ["repeat"], "adds": "ผู้สร้างมหาสมุทรคืออัลลอฮฺ", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 9, "dropped": "แทบไม่ได้ตัด (1 วิ)", "drop_reason": ["none"], "adds": "เพราะผู้ประทานกุรอานคืออัลลอฮฺ บอกไว้ 1400 ปี", "relation": "cause_effect", "deixis": {"word": "ก็เพราะ", "same_referent": true, "note": "ท้ายท่อน 9 หาคำกำกับไม่เจอ ระดับ -24.5 dB"}, "arabic": "none"},
+    {"n": 10, "dropped": "ถอยหลัง 7 นาที ไปหยิบท่อนปิดเดียวกับคลิป 5", "drop_reason": ["reorder"], "adds": "ฟันธง แค่อายะฮ์เดียวก็พอ", "relation": "conclusion", "deixis": {"word": "แค่นี้ / อายะฮ์เดียว", "same_referent": false, "note": "เดิมหมายถึงอายะฮ์ทารก ตอนนี้หมายถึงอายะฮ์ทะเล ยังใช้ได้"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 7,
+   "title": "ภูเขาคือหมุดปักเต็นท์",
+   "question": "กุรอานบอกว่าภูเขาเป็นหมุด นบีรู้ได้ยังไงว่าส่วนใต้ดินใหญ่กว่า",
+   "opening": {"type": "evidence_intro", "seg": 1, "from": "middle", "quote": "อัลลอฮฺกล่าวไว้ ซูเราะฮ์อันนะบะอ์ ซูเราะฮ์ที่ 78 อายะฮ์ที่ 6 ถึง 7"},
+   "closing": {"type": "conclusion", "seg": 8, "from": "middle", "quote": "อัลลอฮฺพิสูจน์ได้ด้วยว่าพระองค์เป็นเจ้าของที่แท้จริง"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "text"}, {"n": 3, "function": "text"},
+    {"n": 4, "function": "definition"}, {"n": 5, "function": "explain"}, {"n": 6, "function": "explain"},
+    {"n": 7, "function": "question"}, {"n": 8, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "เศษชื่อซูเราะฮ์พูดติด", "drop_reason": ["stutter"], "adds": "เลขซูเราะฮ์ 78 อายะฮ์ 6-7", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 1 ยาว 1 วิ ทั้งท้ายและหัวตัดกลางคำ"}, "arabic": "none"},
+    {"n": 2, "dropped": "อายะฮ์ 6 แผ่นดินเป็นพื้นราบ อธิบายราบ/กลม + อ่านอาหรับ", "drop_reason": ["off_topic", "arabic_only", "repeat"], "adds": "อายะฮ์ 7 วัลญิบาละเอาตาดา ภูเขาเป็นหมุด", "relation": "claim_evidence", "deixis": {"word": "หรือ", "same_referent": false, "note": "หรือ เป็นเศษท้ายคำแปลอายะฮ์ 6 (ดอกหรือ) ห้อยหน้าท่อน 3 · หัวหาคำกำกับไม่เจอ"}, "arabic": "kept_with_translation"},
+    {"n": 3, "dropped": "เอาตาดแปลว่าอะไร คำศัพท์อาหรับ", "drop_reason": ["unnecessary"], "adds": "เอาตาดเหมือนหมุดปักเต็นท์ ส่วนใต้ดินเยอะกว่า", "relation": "example_after_claim", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"},
+    {"n": 4, "dropped": "ทวนว่าส่วนใต้ดินเยอะกว่าส่วนที่โผล่", "drop_reason": ["repeat"], "adds": "อัลลอฮฺทำภูเขาให้เป็นแบบนั้น", "relation": "conclusion", "deixis": {"word": "หน่อยเดียว", "same_referent": false, "note": "เศษ หน่อยเดียว ห้อยหัวท่อน 5 ไม่มีประธาน · ท้ายท่อน 4 -11.4 dB เงียบ 0.11 วิ"}, "arabic": "none"},
+    {"n": 5, "dropped": "ข้าม 46 วิ: ท่อน 7 อยู่ในช่วงนี้ + คำตอบผู้สร้างภูเขาบอก", "drop_reason": ["reorder"], "adds": "ภูเขามีอยู่แล้ว แต่ลักษณะใต้ดินต้องใช้เทคโนโลยี", "relation": "continue", "deixis": {"word": "ซึ่ง", "same_referent": false, "note": "ท้ายท่อน 5 ค้าง ซึ่ง (เดิมต่อ นักวิทยาศาสตร์พิสูจน์แล้ว) · หัวท่อน 6 เศษ นบีมุฮัมมัด"}, "arabic": "none"},
+    {"n": 6, "dropped": "ถอยหลัง 69 วิ", "drop_reason": ["reorder"], "adds": "ถามซ้ำ 1400 ปีใครจะรู้ ต้องใช้เทคโนโลยี", "relation": "repetition_merge", "deixis": {"word": "ถามว่า", "same_referent": true, "note": ""}, "arabic": "none"},
+    {"n": 7, "dropped": "ข้ามเนื้อท่อน 6 ที่เล่นไปแล้ว + คำตอบสั้นรอบแรก", "drop_reason": ["reorder", "repeat"], "adds": "คำตอบเดียว ผู้สร้างภูเขาบอก อินนีอะนัลลอฮ์", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 8,
+   "title": "กุรอานไม่ได้แค่ไม่ขัด แต่นำวิทยาศาสตร์",
+   "question": "กุรอานพูดเรื่องวิถีโคจรก่อนวิทยาศาสตร์ค้นพบได้อย่างไร",
+   "opening": {"type": "evidence_intro", "seg": 1, "from": "middle", "quote": "วิถีโคจร อัลลอฮฺได้กล่าวไว้ในซูเราะฮ์อัลอันบิยาอ์ 21:33"},
+   "closing": {"type": "punchline", "seg": 4, "from": "middle", "quote": "พวกเราเพิ่งจะรู้เอง ก็เนี่ย กุรอานนำวิทยาศาสตร์"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "text"}, {"n": 3, "function": "argument"}, {"n": 4, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "เสียงอ่านอาหรับ + ทวนชื่อซูเราะฮ์ ไปเปิดดูได้", "drop_reason": ["arabic_only", "source_detail", "repeat"], "adds": "คำแปล + อธิบายวิถีโคจร วิทยาศาสตร์เพิ่งค้นพบ", "relation": "claim_evidence", "deixis": {"word": null, "same_referent": null, "note": "ท่อน 1 พูดช้า 0.4 คำ/วิ"}, "arabic": "translation_only"},
+    {"n": 2, "dropped": "นบีไม่ได้แหงนดูฟ้า + อายะฮ์ที่สอง อัรเราะห์มาน 55:5 ทั้งอาหรับและคำแปล", "drop_reason": ["dup_example", "arabic_only", "source_detail"], "adds": "ต้องใช้กล้องส่งออกไปจึงรู้ คนอ่านไม่ออกพูดแบบนี้ได้ยังไง", "relation": "claim_evidence", "deixis": {"word": "ซูเราะฮ์อัรเราะห์มาน 55:5 (ในท่อน 3)", "same_referent": false, "note": "ท่อน 3 อ้างอายะฮ์ 55:5 ที่ถูกตัดไป · ท้ายท่อน 2 ค้าง เพิ่ง หัวท่อน 3 เศษ นอน"}, "arabic": "dropped_both"},
+    {"n": 3, "dropped": "ไม่ใช่แค่ไปด้วยกันได้ แต่เป็นวิทยาศาสตร์ที่พิสูจน์แล้ว ไม่ใช่สมมติฐาน", "drop_reason": ["repeat", "unnecessary"], "adds": "นอกจากไม่ขัด ยังนำ ให้ต่างศาสนิกค้นพบเอง", "relation": "conclusion", "deixis": {"word": "ไม่ใช่", "same_referent": true, "note": "ต่อ กุรอานเนี่ยนะ | ไม่ใช่ นอกจากจะไม่ขัด ได้ประโยคเดียว · หัวตัดกลางคำ -16.8 dB"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 9,
+   "title": "นบีลอกตำรากรีก? ทึกทักหลายชั้น",
+   "question": "ถ้ามีคนอ้างว่าข้อมูลวิทยาศาสตร์ในกุรอานลอกมาจากกรีก จะตอบอย่างไร",
+   "opening": {"type": "claim", "seg": 1, "from": "middle", "quote": "วิทยาศาสตร์ที่กุรอานได้บอกเอาไว้ล่วงหน้า อัลลอฮฺจะเผยให้เห็น"},
+   "closing": {"type": "punchline", "seg": 6, "from": "middle", "quote": "เก่งเหลือเกินนะ อ่านได้หลายภาษา พวกนี้ทึกทักหลายชั้นมาก"},
+   "segments": [
+    {"n": 1, "function": "open"}, {"n": 2, "function": "argument"}, {"n": 3, "function": "argument"},
+    {"n": 4, "function": "other"}, {"n": 5, "function": "other"}, {"n": 6, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ข้าม 25.6 นาที: ตัวอย่างทั้งหมด (มนุษย์ ทะเล ภูเขา วิถีโคจร) ที่แยกไปเป็นคลิป 5-8", "drop_reason": ["unnecessary"], "adds": "ข้อมูลไม่มีใครรู้ 1400 ปีก่อน บางคนอ้างว่ามาจากกรีก", "relation": "contrast", "deixis": {"word": "ที่ | ไว้แล้ว", "same_referent": true, "note": "ต่อเศษประโยค มีเรื่องอะไรบ้างที่ + (กล่าวเอา)ไว้แล้ว ข้าม 25 นาที · ท้ายตัดกลางคำ -1.9 dB · ท่อน 1 สัญญา จะยกตัวอย่าง 4-5 ตัวอย่าง แต่คลิปไม่มี"}, "arabic": "none"},
+    {"n": 2, "dropped": "ล้อ ขี่อูฐไปกรีก ขนตำรามามักกะฮ์ ต่อให้", "drop_reason": ["unnecessary"], "adds": "นบีอ่านไม่ออก จะเลือกแต่ของถูกได้ยังไง", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 2 ตัดกลางคำ -9.9 dB พูดเร็ว 5.2 คำ/วิ"}, "arabic": "none"},
+    {"n": 3, "dropped": "เกริ่นคลิป ดร.ซากิร์ วิธีค้นใน YouTube — ท่อน 5 6 อยู่ในช่วงนี้", "drop_reason": ["reorder"], "adds": "ย้ำ อยากรู้ละเอียดไปดูคลิปนี้ มีภาคไทย", "relation": "other", "deixis": {"word": "คลิปนี้", "same_referent": true, "note": "คลิปนี้ ขึ้นก่อนบอกชื่อคลิป (ท่อน 5) กลายเป็นชี้ไปข้างหน้า · หัวเศษ ฉะนั้น"}, "arabic": "none"},
+    {"n": 4, "dropped": "ถอยหลัง 96 วิ", "drop_reason": ["reorder"], "adds": "คำค้นใน YouTube ชื่อคลิปเต็ม", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ทั้งท้ายและหัวตัดกลางคำ พูดเร็ว 4.4/5.0 คำ/วิ"}, "arabic": "none"},
+    {"n": 5, "dropped": "ทวนวิธีพิมพ์ เว้นวรรค ภาคไทย", "drop_reason": ["repeat"], "adds": "ดร.ซากิร์โต้คนที่ว่านบีก๊อป ทึกทักหลายชั้น", "relation": "continue", "deixis": {"word": "อันนี้", "same_referent": true, "note": ""}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 10,
+   "title": "ฟ้ากับแผ่นดินเคยติดกัน (21:30)",
+   "question": "กุรอานพูดตรงกับข้อเท็จจริงเรื่องจักรวาลเคยเป็นก้อนเดียวได้อย่างไร",
+   "opening": {"type": "evidence_intro", "seg": 1, "from": "middle", "quote": "บรรดาผู้ปฏิเสธศรัทธาไม่เห็นดอกหรือ ว่าชั้นฟ้าและแผ่นดินเคยรวมติดเป็นอันเดียวกัน"},
+   "closing": {"type": "conclusion", "seg": 4, "from": "middle", "quote": "ผู้ที่สร้างจักรวาล ใหญ่พอมั้ยล่ะ ก็คืออัลลอฮฺนั่นเอง"},
+   "segments": [
+    {"n": 1, "function": "text"}, {"n": 2, "function": "explain"}, {"n": 3, "function": "argument"}, {"n": 4, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ท่อน 3 (เป็นไปได้ยังไง) อยู่ในช่วงนี้ + พูดตั้งต้นใหม่ บรรดา", "drop_reason": ["reorder", "stutter"], "adds": "อธิบาย บิ๊กแบงส่วนที่เป็นข้อเท็จจริงกับสมมติฐาน", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "ท้ายท่อน 1 อาจมีเศษ อัลลอฮฺ · หัวตัดกลางคำ -5.8 dB"}, "arabic": "none"},
+    {"n": 2, "dropped": "ถอยหลัง 112 วิ", "drop_reason": ["reorder"], "adds": "อุทาน เป็นไปได้ยังไง คนอยู่ทะเลทราย พูดถูกด้วย", "relation": "cause_effect", "deixis": {"word": "เป็นไปได้ยังไง", "same_referent": true, "note": "ย้ายปฏิกิริยาจากหลังตัวบทมาไว้หลังคำอธิบาย"}, "arabic": "none"},
+    {"n": 3, "dropped": "ข้ามท่อน 2 ที่เล่นไปแล้ว", "drop_reason": ["reorder"], "adds": "อ้าง 21:30 ไปดูได้ ใครบอกได้ถูกที่สุด ผู้สร้างจักรวาล", "relation": "question_answer", "deixis": {"word": null, "same_referent": null, "note": ""}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 11,
+   "title": "รู้แล้วแต่กลัวครอบครัว",
+   "question": "ต่างศาสนิกที่รู้แล้วว่ากุรอานจริงแต่ยังกลัวครอบครัว ควรทำอย่างไร",
+   "opening": {"type": "evidence_intro", "seg": 1, "from": "middle", "quote": "มนุษย์คิดหรือว่าจะถูกปล่อยให้กล่าวว่าเราศรัทธาแล้ว โดยไม่ถูกทดสอบ"},
+   "closing": {"type": "call_to_action", "seg": 4, "from": "middle", "quote": "อย่าคิดเยอะ เดี๋ยวความตายมาถึงก่อน แล้วจะมาเสียใจภายหลัง"},
+   "segments": [
+    {"n": 1, "function": "text"}, {"n": 2, "function": "explain"}, {"n": 3, "function": "example"}, {"n": 4, "function": "close"}
+   ],
+   "joints": [
+    {"n": 1, "dropped": "ถอยหลัง 26 วิ", "drop_reason": ["reorder"], "adds": "ไม่ต้องห่วง มุสลิมก็ถูกทดสอบ ผู้จะรับอิสลามก็ถูกทดสอบ", "relation": "continue", "deixis": {"word": null, "same_referent": null, "note": "หัวตัดกลางคำ -5.4 dB อาจมีเศษ ห่วง"}, "arabic": "none"},
+    {"n": 2, "dropped": "ถอยหลัง 15 วิ", "drop_reason": ["reorder"], "adds": "ภาพคนตัดสินใจนาน กลัวมีเรื่องกับครอบครัว", "relation": "example_after_claim", "deixis": {"word": null, "same_referent": null, "note": "หัวเศษ สินใจ · ท้ายท่อน 2 ค้าง ถูกทด"}, "arabic": "none"},
+    {"n": 3, "dropped": "ข้ามท่อน 2 และ 1 ที่เล่นไปแล้ว (สลับลำดับ 3 ชิ้นติดกันกลับหลัง)", "drop_reason": ["reorder"], "adds": "สุดท้ายเอาชนะได้ ญาติช่วยให้พ้นนรกไม่ได้ อย่าลดตัวลงต่ำ", "relation": "continue", "deixis": {"word": "ถูกทดสอบ", "same_referent": true, "note": "ต่อคำซ้ำ ถูกทดสอบ | ถูกทดสอบ · ท้ายท่อน 3 -20.6 dB เงียบ 0.24 วิ"}, "arabic": "none"}
+   ]
+  },
+  {
+   "clip_no": 12,
+   "title": "คนฉลาดที่สุดคือคนที่เตรียมตัวตาย",
+   "question": "ใครคือคนที่ฉลาดที่สุดตามคำสอนของนบี",
+   "opening": {"type": "command_warning", "seg": 1, "from": "late", "quote": "ชีวิตเราไม่รู้จะจบกันตอนไหน ดุนยาก็แค่นี้"},
+   "closing": {"type": "evidence", "seg": 1, "from": "late", "quote": "เตรียมตัวตาย นี่คือผู้ที่ฉลาดที่สุดนะ"},
+   "segments": [
+    {"n": 1, "function": "close"}
+   ],
+   "joints": []
+  }
+ ],
+ "unused": [
+  {"range": "0.00-4.53", "summary": "สลาม ทักทาย เล่าความหลังกับสถานที่ เกริ่นหัวข้อ เชื่อแบบไม่พิสูจน์เองใช้ได้ไหม", "reason": "intro_outro"},
+  {"range": "5.53-9.53", "summary": "สื่อโจมตี ถูกถามแล้วตอบไม่ได้ งมงาย แนะนำมุสลิมใหม่ในงาน อัลลอฮฺคือใคร", "reason": "repeat_of_used"},
+  {"range": "11.02-12.26", "summary": "ตัวอย่างเมฆ/ฝน และจิ๊กซอ 20 ชิ้น", "reason": "too_long_story"},
+  {"range": "13.45-15.51", "summary": "กลับประเด็นเดิม เชื่อตามผู้รู้ เปรียบหมอจ่ายา มุสลิมแต่เกิด/รับทีหลัง", "reason": "repeat_of_used"},
+  {"range": "17.59-21.06", "summary": "กุรอานคือฐานความเชื่อเรื่องสวรรค์ เห็นกุรอานแทนเห็นอัลลอฮฺ หะดีษกับสายรายงาน", "reason": "repeat_of_used"},
+  {"range": "21.57-28.43", "summary": "ยุคนบีเทียบยุคเรา แนะนำมุสลิมใหม่ในงาน ชวนละหมาดตะฮัจญุด 2 วิธีมั่นใจ", "reason": "tangent"},
+  {"range": "31.01-32.13", "summary": "นักกวีมีการศึกษา นบีอ่านไม่ออก คนรับอิสลาม จึงมีทางวิทยาศาสตร์", "reason": "repeat_of_used"},
+  {"range": "33.46-35.15", "summary": "เกริ่นทางพิสูจน์ที่สอง 41:53 (มีอ่านอาหรับ) และเกริ่นตรวจอายุกระดาษ", "reason": "arabic_recitation"},
+  {"range": "36.15-37.38", "summary": "อ่านและแปล 41:53 สัญญาณในขอบฟ้าและในตัวเขา", "reason": "repeat_of_used"},
+  {"range": "42.01-44.12", "summary": "เปรียบเครื่องจักร ผู้สร้างบอกวิธีใช้ได้ดีที่สุด ทวนขั้นตัวอ่อน", "reason": "too_long_story"},
+  {"range": "45.45-46.58", "summary": "อ่านและแปลอัลมุอ์มินูน 23:12-14 สร้างมนุษย์จากธาตุแท้ของดิน", "reason": "arabic_recitation"},
+  {"range": "48.37-49.51", "summary": "จุดสำคัญคือคำว่าอะลัก นบีไม่ได้เรียน อาหรับยุคนั้นป่าเถื่อน", "reason": "repeat_of_used"},
+  {"range": "54.58-56.21", "summary": "ทวนว่าพูดหลายเรื่อง ชายอ่านไม่ออก เปรียบเด็กมีแวว เชื่อมไปภูเขา", "reason": "repeat_of_used"},
+  {"range": "1.08.15-1.10.03", "summary": "แนะนำหนังสือของอาจารย์ท่านหนึ่ง เล่มบางสีขาว ท้ายเล่มมีอายะฮ์บิ๊กแบง", "reason": "tangent"},
+  {"range": "1.12.28-1.14.24", "summary": "ผู้รับอิสลามเรียนวิทยาศาสตร์มาแล้วจึงประจักษ์เอง บางคนร้องไห้รับอิสลาม", "reason": "unknown"},
+  {"range": "1.16.25-2.17.59", "summary": "ชวนส่งคลิปดะอ์วะฮ์ แล้วส่งไมค์ให้ผู้พูดรับเชิญ (เรื่องคนรับอิสลาม หมอ มัมมี่ ฯลฯ) ถึงพิธีกรเชิญปิด", "reason": "other_speaker"}
+ ]
+}
