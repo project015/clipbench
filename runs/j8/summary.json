@@ -1,0 +1,54 @@
+{
+ "dev·final": {
+  "overall": 49.8,
+  "coverage_f1": 58.0,
+  "coverage_precision": 54.9,
+  "coverage_recall": 61.4,
+  "clip_match": 31.3,
+  "clip_recall_at_0.3": 58.3,
+  "clip_precision_at_0.3": 41.2,
+  "boundary_within_2s": 32.8,
+  "order": 100.0,
+  "n_pred_clips": 17,
+  "n_gt_clips": 12
+ },
+ "dev·contig": {
+  "overall": 24.5,
+  "coverage_f1": 47.1,
+  "coverage_precision": 44.5,
+  "coverage_recall": 49.9,
+  "clip_match": 24.8,
+  "clip_recall_at_0.3": 33.3,
+  "clip_precision_at_0.3": 23.5,
+  "boundary_within_2s": 3.0,
+  "order": 0.0,
+  "n_pred_clips": 17,
+  "n_gt_clips": 12
+ },
+ "L07·final": {
+  "overall": 49.8,
+  "coverage_f1": 58.0,
+  "coverage_precision": 54.9,
+  "coverage_recall": 61.4,
+  "clip_match": 31.3,
+  "clip_recall_at_0.3": 58.3,
+  "clip_precision_at_0.3": 41.2,
+  "boundary_within_2s": 32.8,
+  "order": 100.0,
+  "n_pred_clips": 17,
+  "n_gt_clips": 12
+ },
+ "L07·contig": {
+  "overall": 24.5,
+  "coverage_f1": 47.1,
+  "coverage_precision": 44.5,
+  "coverage_recall": 49.9,
+  "clip_match": 24.8,
+  "clip_recall_at_0.3": 33.3,
+  "clip_precision_at_0.3": 23.5,
+  "boundary_within_2s": 3.0,
+  "order": 0.0,
+  "n_pred_clips": 17,
+  "n_gt_clips": 12
+ }
+}

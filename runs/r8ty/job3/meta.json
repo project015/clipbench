@@ -1,0 +1,16 @@
+{"sharif_minutes": 80, "clips": [
+  {"n": 7, "rank": 1, "clarity": 5, "completeness": 5},
+  {"n": 3, "rank": 2, "clarity": 5, "completeness": 5},
+  {"n": 12, "rank": 3, "clarity": 5, "completeness": 4},
+  {"n": 1, "rank": 4, "clarity": 5, "completeness": 4},
+  {"n": 8, "rank": 5, "clarity": 4, "completeness": 4},
+  {"n": 4, "rank": 6, "clarity": 4, "completeness": 4},
+  {"n": 6, "rank": 7, "clarity": 4, "completeness": 4},
+  {"n": 9, "rank": 8, "clarity": 4, "completeness": 4},
+  {"n": 13, "rank": 9, "clarity": 4, "completeness": 4},
+  {"n": 2, "rank": 10, "clarity": 4, "completeness": 4},
+  {"n": 11, "rank": 11, "clarity": 4, "completeness": 3},
+  {"n": 10, "rank": 12, "clarity": 4, "completeness": 3},
+  {"n": 5, "rank": 13, "clarity": 4, "completeness": 3},
+  {"n": 14, "rank": 14, "clarity": 3, "completeness": 3}
+]}
