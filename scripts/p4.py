@@ -151,9 +151,10 @@ def oracle_pick(topics, gt):
     return pick
 
 
-def select(run, mode):
+def select(run, mode, tpl=TPL2, dst_run=None):
+    """mode all = ทำใบตัดทุกหัวข้อครั้งเดียว แล้วใช้ `subset` คัดคลิปตาม auto/oracle ภายหลัง (ประหยัดผู้ทำใบตัดครึ่งหนึ่ง)"""
     src = rv.run_dir(run); m = rv.load_map(run)
-    dst_run = run + {"auto": "A", "oracle": "O"}[mode]
+    dst_run = dst_run or run + {"auto": "A", "oracle": "O", "all": "X"}[mode]
     dst = rv.run_dir(dst_run); dst.mkdir(parents=True, exist_ok=True)
     (dst / "_map.json").write_text(json.dumps(m, indent=1), encoding="utf-8")
     old = dst / "_select.json"
@@ -170,6 +171,9 @@ def select(run, mode):
         if mode == "auto":
             sel = [t for t in T.get("auto_pick", []) if any(x["id"] == t for x in T["topics"])]
             log[job] = {"picked": sel}
+        elif mode == "all":
+            sel = [t["id"] for t in T["topics"]]
+            log[job] = {"picked": sel}
         else:
             pk = oracle_pick(T["topics"], rv.gt_of(lid))
             sel = [p[0] for p in pk]
@@ -183,22 +187,59 @@ def select(run, mode):
             shutil.rmtree(j / "examples")
         shutil.copytree(src / job / "examples", j / "examples")
         (j / "selected.json").write_text(json.dumps({"topics": sel}, ensure_ascii=False), encoding="utf-8")
-        mktask(TPL2, dst_run, job)
+        mktask(tpl, dst_run, job)
         print(f"{dst_run}/{job}: เลือก {len(sel)} หัวข้อ จาก {len(T['topics'])}" +
               (f" · คลิปจริง {log[job]['n_gt']}" if mode == "oracle" else ""))
     (dst / "_select.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def subset(run, mode):
+    """จากรอบที่ทำใบตัดทุกหัวข้อ (select … all) คัดเฉพาะคลิปของหัวข้อที่ auto/oracle เลือก → รอบใหม่ RUN-a / RUN-o
+    คลิป N ในใบตัด = หัวข้อลำดับที่ N ใน selected.json ของรอบนั้น · แล้ว `run_eval.py post/score RUN-a`"""
+    src = rv.run_dir(run); m = rv.load_map(run)
+    dst_run = f"{run}-{mode[0]}"; dst = rv.run_dir(dst_run); dst.mkdir(parents=True, exist_ok=True)
+    (dst / "_map.json").write_text(json.dumps(m, indent=1), encoding="utf-8")
+    log = {}
+    for job, lid in m.items():
+        if not (src / job / "cutsheet.txt").exists():
+            print(job, "ยังไม่มี cutsheet.txt — ข้าม"); continue
+        T = json.loads((src / job / "topics.json").read_text(encoding="utf-8"))
+        order = json.loads((src / job / "selected.json").read_text(encoding="utf-8"))["topics"]
+        blocks = [b.strip() for b in re.split(r"\n\s*\n", (src / job / "cutsheet.txt").read_text(encoding="utf-8")) if b.strip()]
+        assert len(blocks) == len(order), f"{job}: คลิป {len(blocks)} ≠ หัวข้อ {len(order)}"
+        if mode == "auto":
+            keep = set(T.get("auto_pick", []))
+        elif mode == "oracle":
+            if lid in TEST:
+                sys.exit("🔴 oracle ใช้กับ test ไม่ได้")
+            keep = {p[0] for p in oracle_pick(T["topics"], rv.gt_of(lid))}
+        else:
+            keep = set(order)
+        out = []
+        for tid, b in zip(order, blocks):
+            if tid in keep:
+                out.append(re.sub(r"^คลิป\s*\d+", f"คลิป {len(out) + 1}", b))
+        j = dst / job; j.mkdir(exist_ok=True)
+        shutil.copy(src / job / "words_yt.json", j / "words_yt.json")
+        (j / "cutsheet.txt").write_text("\n\n".join(out) + "\n", encoding="utf-8")
+        log[job] = {"kept": [t for t in order if t in keep]}
+        print(f"{dst_run}/{job}: {len(out)} คลิป จาก {len(blocks)}")
+    (dst / "_select.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["prep", "select", "examples"])
+    ap.add_argument("cmd", choices=["prep", "select", "subset", "examples"])
     ap.add_argument("a"); ap.add_argument("b", nargs="?")
     ap.add_argument("--k", type=int, default=2); ap.add_argument("--tx", default="yt", choices=["yt", "ty"])
+    ap.add_argument("--tpl", default=TPL2); ap.add_argument("--out")
     a = ap.parse_args()
     if a.cmd == "prep":
         prep(a.a, a.b, a.k, a.tx)
     elif a.cmd == "select":
-        select(a.a, a.b)
+        select(a.a, a.b, a.tpl, a.out)
+    elif a.cmd == "subset":
+        subset(a.a, a.b)
     else:
         top, allv = pick_examples(a.a, a.k)
         print("เลือก:", top); print("ทั้งหมด:", allv)
