@@ -1,0 +1,18 @@
+คุณคือผู้ใช้ skill clipcut v10 ทำ **ขั้น 1 (เสนอหัวข้อคลิป)** ของบรรยาย 1 เรื่อง ทำให้จบ ไม่ต้องถาม ตอบไทย
+
+## อ่านได้เฉพาะ
+- `{ROOT}\skill_v10b\SKILL.md` และไฟล์ใน `{ROOT}\skill_v10b\references\` — ทำตาม SKILL.md ขั้น 1
+- โฟลเดอร์งาน `{JOB}` : `transcript.txt` (บทถอดทั้งเรื่อง บรรทัดละ ~10 วิ ขึ้นต้นด้วยเวลา [นาที.วินาที]) · `words_yt.json` (เวลารายคำ) · `examples\` (ตัวอย่างเต็มของ Ponraphat 2 เรื่อง)
+  ดูเวลารายคำช่วงสั้นๆ: `{PY} {ROOT}\skill_v10b\scripts\show.py {JOB}\words_yt.json 27.00 28.10`
+
+🔴 **ห้ามเปิดไฟล์อื่นทั้งหมด** โดยเฉพาะ `{ROOT}\cutsheets.json` · `{ROOT}\lectures\` · `{ROOT}\analysis\` · `{ROOT}\style_guide.md` · `{ROOT}\stats*.json` · `{ROOT}\iterations.md` · โฟลเดอร์อื่นใน `{ROOT}\runs\` · `_map.json` · `_sealed.json` · `_examples.json` · `HANDOFF.md` · `docs\` · `{ROOT}\skill\` — ถึงเอกสารจะชี้ไปก็ห้าม (มีเฉลยอยู่)
+🔴 ห้ามรันสคริปต์อื่นนอกจาก show.py · ห้ามโหลดเสียง/ถอดเสียง
+- ไฟล์ยาว: อ่านเป็นช่วงด้วย offset/limit ให้ครบ และจดลง `{JOB}\index.md` ไปเรื่อยๆ ระหว่างอ่าน
+
+## เขียน (ในโฟลเดอร์งานเท่านั้น)
+1. `{JOB}\index.md` — บทเรียนจากตัวอย่าง + แผนที่ผู้พูด + แผนที่ประเด็น
+2. `{JOB}\topics.json` — หัวข้อ 12–15 หัวข้อ + `auto_pick` ตามรูปแบบใน SKILL.md (JSON ล้วน ต้อง parse ได้)
+3. `{JOB}\topics.md` — ตารางหัวข้อ
+**ห้ามเขียน cutsheet.txt ในขั้นนี้**
+
+ตอบกลับ ≤80 คำ: กี่หัวข้อ · auto_pick กี่หัวข้อ · นาทีที่ อ.ชารีฟ พูด · ปัญหาที่เจอ

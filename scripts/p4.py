@@ -106,7 +106,7 @@ def mktask(tpl, run, job):
                    stdout=subprocess.DEVNULL)
 
 
-def prep(run, which, k, tx="yt"):
+def prep(run, which, k, tx="yt", tpl=TPL1):
     rv.prep(run, which, tx)
     d = rv.run_dir(run); m = rv.load_map(run)
     exmap = {}
@@ -119,7 +119,7 @@ def prep(run, which, k, tx="yt"):
             (ex / f"ex{i}_digest.md").write_text(digest(el), encoding="utf-8")
             shutil.copy(ROOT / "lectures" / el / "transcript.txt", ex / f"ex{i}_transcript.txt")
         exmap[job] = [{"lecture": el, "sim": s} for s, el in top]
-        mktask(TPL1, run, job)
+        mktask(tpl, run, job)
         print(job, "ตัวอย่าง", ", ".join(f"{el} ({s})" for s, el in top))
     (d / "_examples.json").write_text(json.dumps(exmap, indent=1), encoding="utf-8")
 
@@ -197,7 +197,7 @@ def subset(run, mode):
     """จากรอบที่ทำใบตัดทุกหัวข้อ (select … all) คัดเฉพาะคลิปของหัวข้อที่ auto/oracle เลือก → รอบใหม่ RUN-a / RUN-o
     คลิป N ในใบตัด = หัวข้อลำดับที่ N ใน selected.json ของรอบนั้น · แล้ว `run_eval.py post/score RUN-a`"""
     src = rv.run_dir(run); m = rv.load_map(run)
-    dst_run = f"{run}-{mode[0]}"; dst = rv.run_dir(dst_run); dst.mkdir(parents=True, exist_ok=True)
+    dst_run = f"{run}-{ {'auto': 'a', 'oracle': 'o', 'all': 'x'}[mode] }"; dst = rv.run_dir(dst_run); dst.mkdir(parents=True, exist_ok=True)
     (dst / "_map.json").write_text(json.dumps(m, indent=1), encoding="utf-8")
     log = {}
     for job, lid in m.items():
@@ -232,12 +232,12 @@ if __name__ == "__main__":
     ap.add_argument("cmd", choices=["prep", "select", "subset", "examples"])
     ap.add_argument("a"); ap.add_argument("b", nargs="?")
     ap.add_argument("--k", type=int, default=2); ap.add_argument("--tx", default="yt", choices=["yt", "ty"])
-    ap.add_argument("--tpl", default=TPL2); ap.add_argument("--out")
+    ap.add_argument("--tpl"); ap.add_argument("--out")
     a = ap.parse_args()
     if a.cmd == "prep":
-        prep(a.a, a.b, a.k, a.tx)
+        prep(a.a, a.b, a.k, a.tx, a.tpl or TPL1)
     elif a.cmd == "select":
-        select(a.a, a.b, a.tpl, a.out)
+        select(a.a, a.b, a.tpl or TPL2, a.out)
     elif a.cmd == "subset":
         subset(a.a, a.b)
     else:
