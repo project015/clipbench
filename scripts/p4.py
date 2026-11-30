@@ -205,7 +205,8 @@ def subset(run, mode):
             print(job, "ยังไม่มี cutsheet.txt — ข้าม"); continue
         T = json.loads((src / job / "topics.json").read_text(encoding="utf-8"))
         order = json.loads((src / job / "selected.json").read_text(encoding="utf-8"))["topics"]
-        blocks = [b.strip() for b in re.split(r"\n\s*\n", (src / job / "cutsheet.txt").read_text(encoding="utf-8")) if b.strip()]
+        # แยกตามหัว "คลิป N" (ไม่พึ่งบรรทัดว่าง — ผู้ทำบางคนไม่เว้นบรรทัดระหว่างคลิป)
+        blocks = [b.strip() for b in re.split(r"(?m)^(?=คลิป\s*\d+)", (src / job / "cutsheet.txt").read_text(encoding="utf-8")) if b.strip()]
         assert len(blocks) == len(order), f"{job}: คลิป {len(blocks)} ≠ หัวข้อ {len(order)}"
         if mode == "auto":
             keep = set(T.get("auto_pick", []))
