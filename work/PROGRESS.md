@@ -9,17 +9,16 @@
 | 0 ตั้งระบบทำต่อเอง | ✅ | `work/run_resume.ps1` · `work/register_tasks.ps1` · task 12:25 12:45 13:15 13:45 14:15 · log `work/logs/runs.txt` |
 | 1A dev2 leave-one-out | ✅ v8 = 51.2 (CI 47.2–54.8) | `work/dev2/` · `scripts/dev2.py` |
 | 1B BOUNDARY_RULES | ✅ | `work/BOUNDARY_RULES.md` · `scripts/bstudy.py` |
-| 1C ตัวเกลาจุดตัด | 🔄 Python = −0.7 · LLM: oracle L13 +4.8 · ใช้จริง r8a_job4 (L18) กำลังรัน | `RESULTS.md` · `scripts/refine_llm.py` · `work/llm/` |
-| 1D จัดอันดับหัวข้อ | ⏳ (อาจข้าม — ส่วน 2 สำคัญกว่า) | |
+| 1C ตัวเกลาจุดตัด | ✅ Python −0.7 · LLM oracle +4.8 แต่ใช้จริงไม่ขึ้น → ไม่ใช้ | `RESULTS.md` |
+| 1D จัดอันดับหัวข้อ | ✅ ตัดตามงบ −7.3 → ไม่ใช้ | `scripts/budget_cut.py` |
 | 2A บรรยายใหม่ | ✅ `lQ9atuf7eCE` 94 นาที · `work/pilot/lec1/` (เสียง/ซับไม่ขึ้น git · สร้างใหม่: yt-dlp android client + `skill/scripts/vtt_words.py`) | `scripts/pilot.py` |
-| 2B ใบตัดร่าง | 🔄 ขั้น 1 v10b กำลังรัน (subagent) → `lec1/topics.md` | |
-| 2C–2E | ⏳ | |
+| 2B ใบตัดร่าง | ✅ 15 คลิป 44 ท่อน | `work/pilot/cutsheet.txt` · `lec1/judge/` |
+| 2C review.html | ✅ 23 คลิป | `work/pilot/review.html` · `build_review.py` · `ingest_review.py` |
+| 2D HOW_TO_TIME | ✅ | `work/pilot/HOW_TO_TIME.md` |
+| 2E บรรยายที่ 2 | ❌ ไม่ได้ทำ | |
 
 ## งานถัดไป
-- (instance ใหม่: subagent ของ instance ก่อนตายไปพร้อมกัน — ดูว่าไฟล์ผลมีหรือยัง ถ้าไม่มีให้ปล่อยใหม่)
-- 2B: ขั้น 1 เสร็จ (`lec1/topics.json`) → `python work/scripts/pilot.py draft lec1 1|2|3` → ปล่อยผู้ทำขั้น 2 ×3 → ตัวตัดสิน
-- 1C LLM ใช้จริง: `work/llm/r8a_job4/answer.json` → `python work/scripts/refine_llm.py apply r8a job4`
-- 2C review.html (สำคัญที่สุดของส่วน 2) — เริ่มเขียนตัวสร้างได้เลยระหว่างรอ
+- รอ Ponraphat ฟัง review.html แล้วส่ง JSON → `ingest_review.py`
 
 ## บันทึก
 - 07:25 เริ่มช่วง 1 (interactive)
@@ -27,3 +26,4 @@
 - 08:50 1B เสร็จ · 1C Python แย่ลงทุกชุด (v8 −0.69 · v10b −0.98 · judge −0.94 · oracle −2.6)
 - 12:25 ช่วง 2 เริ่ม (headless clipbench_resume_1225 ถือ LOCK) · job4–6 post · ปล่อย job7 job8 + LLM oracle L13
 - 12:37 1A ครบ 8 บรรยาย: v8 = 51.2 (CI 47.2–54.8) · LLM oracle L13: 85.2 → 90.0 · 2A เลือก lQ9atuf7eCE
+- 23:05 ทำต่อ (สั่งใหม่): ร่าง 3 ร่าง + ตัวตัดสิน pilot · review.html · LLM เกลาใช้จริงไม่ขึ้น · 1D −7.3 · SUMMARY

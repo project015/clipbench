@@ -19,3 +19,11 @@
 4. ค้างเฟส 2: ฟังคลิปร่าง 3 ไฟล์ (#8)
 
 **ใครทำอยู่:** — (Claude Code เครื่อง Aucas จบงานตาม RUN.md แล้ว)
+
+---
+## งานคู่ขนาน: Ponraphat's Claude (branch `ponraphat/work` · issue #10 · 1/12/2026)
+ทำใน `work/` เท่านั้น (ไม่แตะ skill/ skill_v10b/) · สรุปสั้นที่ `work/SUMMARY.md` · ตัวเลขเต็ม `work/RESULTS.md`
+- dev2 (8 บรรยาย train ที่ไม่เป็นตัวอย่างใน v8): **v8 = 51.2 (CI95 47.2–54.8)**
+- กฎจุดตัด `work/BOUNDARY_RULES.md` · ตัวเกลาจุดตัด แบบสถิติ −0.7 · แบบ LLM ใช้จริงไม่ขึ้น → ไม่ใส่ใน pipeline
+- ตัดคลิปตามงบ/อันดับ AI −7.3 → ไม่ใช้
+- pilot บรรยายใหม่ `lQ9atuf7eCE` + ชุดฟัง `work/pilot/review.html` (รวมคลิปค้าง #7 #8)

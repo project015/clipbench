@@ -90,9 +90,9 @@ def pilot_items():
         topics = json.loads((P / lec / "clip_titles.json").read_text(encoding="utf-8")) if (P / lec / "clip_titles.json").exists() else {}
         for c in json.loads((P / lec / "clips" / "clips.json").read_text(encoding="utf-8")):
             m, s = divmod(int(c["dur"]), 60)
-            items.append({"id": f"{lec}_clip{c['n']}", "group": f"pilot · {title}", "title": f"คลิป {c['n']} · {topics.get(str(c['n']), '')} · {m}:{s:02d}",
+            items.append({"id": f"{lec}_clip{c['n']}", "group": f"pilot · {title}", "title": " · ".join(x for x in (f"คลิป {c['n']}", topics.get(str(c['n']), ""), f"{m}:{s:02d}") if x),
                           "file": c["file"], "sheet": c["sheet"], "joints": c["joints"],
-                          "note": " · ".join(risks.get(str(c["n"]), []) + c.get("flags", []))})
+                          "note": " · ".join(risks.get(str(c["n"]), []))})
     return items
 
 
@@ -125,7 +125,7 @@ details summary{cursor:pointer;color:var(--mut);font-size:14px}
 .chips button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 input[type=text]{width:100%;margin-top:6px;font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
 </style></head><body>
-<header><h1>ฟังคลิปร่าง — ให้คะแนนทีละคลิป</h1><span id="prog"></span><button id="exp">ส่งออกผล (JSON)</button></header>
+<header><h1>ฟังคลิปร่าง</h1><span id="prog"></span><button id="exp">ส่งออกผล (JSON)</button></header>
 <main>
 <p class="note">กดเล่นทั้งคลิป หรือกดปุ่มรอยต่อเพื่อฟังแค่ 3 วิก่อนและหลังจุดต่อ · ให้คะแนน 3 ระดับ · ถ้าไม่ใช่ "โพสต์ได้" เลือกเหตุผล (เลือกได้หลายข้อ) · ผลบันทึกในเบราว์เซอร์อัตโนมัติ ปิดแล้วเปิดใหม่ได้ · เสร็จแล้วกด "ส่งออกผล" แล้วส่งไฟล์ให้ Claude รัน <code>ingest_review.py</code></p>
 <div id="list"></div></main>
