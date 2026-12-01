@@ -90,9 +90,50 @@ def post(lec, sub):
     print(f"{lec}/{sub}: {len(clips)} คลิป · {sum(len(c['segs']) for c in clips)} ท่อน · คำกำกับหาไม่เจอ {miss}")
 
 
+def judge_prep(lec, subs=("d1", "d2", "d3")):
+    """ตัวตัดสิน: รวมร่าง d1–d3 (final.txt หลัง post) เป็น candidates.md ใน <lec>/judge/ (เหมือน p4_judge.prep)"""
+    import p4_judge as pj, score as sc
+    base = PILOT / lec; j = base / "judge"; j.mkdir(exist_ok=True)
+    for f in ("transcript.txt", "words_yt.json"):
+        shutil.copy(base / f, j / f)
+    W = json.loads((j / "words_yt.json").read_text(encoding="utf-8"))["words"]
+    drafts = []
+    for sub in subs:
+        txt = (base / sub / "final.txt").read_text(encoding="utf-8")
+        out, cur = [], None
+        for ln in txt.splitlines():
+            t = ln.strip()
+            if t.startswith("คลิป"):
+                cur = []; out.append(cur); continue
+            if t and cur is not None:
+                cur.append(t)
+        drafts.append(list(zip(out, sc.load_pred(str(base / sub / "final.txt")))))
+    G, U = pj.groups(drafts)
+    lines = [f"# ร่างใบตัด {len(drafts)} ร่าง (D1–D{len(drafts)}) ของบรรยายเดียวกัน · จัดกลุ่มคลิปที่พูดช่วงเดียวกันไว้ด้วยกัน",
+             "", "ต่อร่าง: " + " · ".join(f"D{i + 1} = {len(c)} คลิป" for i, c in enumerate(drafts)), ""]
+    for gi, ns in enumerate(G, 1):
+        ds = sorted({dn + 1 for dn, _ in ns})
+        lines.append(f"## กลุ่ม G{gi} — มีใน {len(ds)}/{len(drafts)} ร่าง ({', '.join(f'D{x}' for x in ds)})")
+        for dn, i in sorted(ns):
+            sheet, segs = drafts[dn][i]
+            tot = sum(e - s for s, e in segs)
+            lines.append(f"### D{dn + 1} คลิป {i + 1} · {len(segs)} ท่อน · {int(tot // 60)}:{int(tot % 60):02d}")
+            for ln, (s, e) in zip(sheet, segs):
+                lines.append(ln); lines.append(f"    ได้ยิน: {pj.heard(W, s, e)}")
+        lines.append("")
+    (j / "candidates.md").write_text(chr(10).join(lines), encoding="utf-8")
+    ex = j / "examples"; ex.mkdir(exist_ok=True)
+    for f in (base / "examples").glob("ex*_*"):
+        if f.name.endswith(("_cutsheet.txt", "_digest.md")):
+            shutil.copy(f, ex / f.name)
+    print(f"judge: กลุ่ม {len(G)} · ร่าง " + "/".join(str(len(c)) for c in drafts))
+    print(fill("_prompt_tpl_judge.txt", j))
+
+
 if __name__ == "__main__":
     cmd, lec, *r = sys.argv[1:]
     if cmd == "prep": prep(lec)
     elif cmd == "post": post(lec, r[0])
     elif cmd == "prompt": print(fill("_prompt_tpl_v10b_s1.txt", PILOT / lec))
     elif cmd == "draft": draft(lec, r[0])
+    elif cmd == "judge": judge_prep(lec)
