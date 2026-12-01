@@ -64,13 +64,35 @@ def draft(lec, n):
     if not (d / "examples").exists():
         shutil.copytree(j / "examples", d / "examples")
     t = json.loads((j / "topics.json").read_text(encoding="utf-8"))
-    topics = t["topics"] if isinstance(t, dict) else t
-    (d / "selected.json").write_text(json.dumps({"selected": topics}, ensure_ascii=False, indent=1), encoding="utf-8")
+    ids = [x["id"] for x in t["topics"]]          # ทำทุกหัวข้อ (TASK 2B) ตามลำดับเวลาใน topics.json
+    (d / "selected.json").write_text(json.dumps({"topics": ids}, ensure_ascii=False), encoding="utf-8")
     print(fill("_prompt_tpl_v10b_s2.txt", d))
+
+
+def post(lec, sub):
+    """เหมือน run_eval.post แต่เสียงอยู่ work/pilot/<lec>/ · sub = โฟลเดอร์ที่มี cutsheet.txt (d1 d2 d3 judge)"""
+    import run_eval as rv
+    al, cs = rv.al, rv.cs
+    j = PILOT / lec / sub; base = PILOT / lec
+    W = al.Words(str(base / "words_yt.json"))
+    audio = str(next(base.glob("audio.*")))
+    clips = cs.parse((j / "cutsheet.txt").read_text(encoding="utf-8"))
+    miss = 0
+    for c in clips:
+        for g in c["segs"]:
+            notes = rv.resolve(W, g); miss += len(notes)
+            al.align_seg(audio, W, g); g["resolve"] = notes
+        c["total"] = round(sum(g["cut_e"] - g["cut_s"] for g in c["segs"]), 2)
+    (j / "aligned.json").write_text(json.dumps({"clips": clips}, ensure_ascii=False, indent=1), encoding="utf-8")
+    lines = [cs.format_clip(c["name"], [{"s": g["word_s"], "e": g["word_e"], "w1": g["w1"], "w2": g["w2"]} for g in c["segs"]])
+             for c in clips]
+    (j / "final.txt").write_text("\n\n".join(lines) + "\n", encoding="utf-8")
+    print(f"{lec}/{sub}: {len(clips)} คลิป · {sum(len(c['segs']) for c in clips)} ท่อน · คำกำกับหาไม่เจอ {miss}")
 
 
 if __name__ == "__main__":
     cmd, lec, *r = sys.argv[1:]
     if cmd == "prep": prep(lec)
+    elif cmd == "post": post(lec, r[0])
     elif cmd == "prompt": print(fill("_prompt_tpl_v10b_s1.txt", PILOT / lec))
     elif cmd == "draft": draft(lec, r[0])
