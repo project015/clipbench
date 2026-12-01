@@ -55,8 +55,8 @@ try {
   $code = $LASTEXITCODE
   $out = Get-Content $log -Raw -Encoding utf8
   if ($code -eq 0) { $why = "claude จบปกติ exit=0" }
-  elseif ($out -match "(?i)usage limit|limit reached|rate limit|out of (usage|credits)|hit your limit|resets? at") { $why = "โควตายังไม่รีเซ็ต/หมด (exit=$code) รอรอบถัดไป" }
-  elseif ($out -match "(?i)auth login|not logged in|invalid api key|authentication") { $why = "ล็อกอินมีปัญหา (exit=$code)" }
+  elseif ($out -match "(?i)hit your .*limit|usage limit|limit reached|rate limit|out of (usage|credits)") { $why = "โควตายังไม่รีเซ็ต/หมด (exit=$code) รอรอบถัดไป" }
+  elseif ($out -match "(?i)not logged in|invalid api key|authentication_error|please run /login") { $why = "ล็อกอินมีปัญหา (exit=$code)" }
   else { $why = "claude จบ exit=$code" }
 } catch {
   $why = "error: $_"

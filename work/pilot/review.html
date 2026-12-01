@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ฟังคลิปร่าง clipbench</title>
+<style>
+:root{--bg:#faf8f4;--fg:#1d1b18;--mut:#6b655c;--line:#e4ded3;--ok:#2f7d4f;--mid:#b7791f;--bad:#b3392f;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--fg:#ece8e1;--mut:#a39d93;--line:#34312c;--card:#211f1c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Sarabun","Noto Sans Thai",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{font-size:18px;margin:0;flex:1}#prog{color:var(--mut);font-size:14px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:6px 12px}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:16px}
+h2{font-size:15px;color:var(--mut);margin:28px 0 8px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.card.done{border-left:4px solid var(--mut)}.card[data-r="post"]{border-left-color:var(--ok)}.card[data-r="minor"]{border-left-color:var(--mid)}.card[data-r="bad"]{border-left-color:var(--bad)}
+.t{font-weight:600;margin:0 0 6px}.note{color:var(--mut);font-size:14px;margin:4px 0 8px}
+audio{width:100%;margin:6px 0}
+pre{white-space:pre-wrap;background:var(--bg);border-radius:8px;padding:8px 10px;font-size:14px;margin:6px 0;font-family:ui-monospace,Consolas,monospace}
+details summary{cursor:pointer;color:var(--mut);font-size:14px}
+.joints{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.joints button{font-size:13px;padding:4px 9px}
+.rate{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.rate button[aria-pressed="true"][data-v="post"]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.rate button[aria-pressed="true"][data-v="minor"]{background:var(--mid);color:#fff;border-color:var(--mid)}
+.rate button[aria-pressed="true"][data-v="bad"]{background:var(--bad);color:#fff;border-color:var(--bad)}
+.why{display:none;margin-top:8px}.card[data-r="minor"] .why,.card[data-r="bad"] .why{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font-size:13px;padding:3px 10px;border-radius:999px}
+.chips button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+input[type=text]{width:100%;margin-top:6px;font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+</style></head><body>
+<header><h1>ฟังคลิปร่าง — ให้คะแนนทีละคลิป</h1><span id="prog"></span><button id="exp">ส่งออกผล (JSON)</button></header>
+<main>
+<p class="note">กดเล่นทั้งคลิป หรือกดปุ่มรอยต่อเพื่อฟังแค่ 3 วิก่อนและหลังจุดต่อ · ให้คะแนน 3 ระดับ · ถ้าไม่ใช่ "โพสต์ได้" เลือกเหตุผล (เลือกได้หลายข้อ) · ผลบันทึกในเบราว์เซอร์อัตโนมัติ ปิดแล้วเปิดใหม่ได้ · เสร็จแล้วกด "ส่งออกผล" แล้วส่งไฟล์ให้ Claude รัน <code>ingest_review.py</code></p>
+<div id="list"></div></main>
+<script>
+const DATA = [{"id": "phase4_good1_L19_clip07", "group": "issue #7 · เฟส 4 (v8 · สอบ test)", "title": "L19 คลิป 7 · ตรงคลิปจริง tIoU 0.67", "file": "clips/test/phase4_good1_L19_clip07.mp3", "sheet": "คลิป 7\n44.41 (ทฤษฎีวัฒนาการ) - 45.07 (ตามที่อ้างหรือเปล่า)\n+ 45.14 (คิดดูก็แล้วกัน) - 45.50 (ยืนหยัดเลย)\n+ 45.55 (แต่มุสลิม่ะไม่เชื่อ) - 45.56 (อยู่แล้ว)\n+ 46.23 (แต่กุรอานนี่คือแฟก) - 47.10 (ผู้สร้างเครื่องจักกลไง)", "joints": [{"at": 26.0, "label": "ท่อน 1 → 2 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 62.0, "label": "ท่อน 2 → 3 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 63.0, "label": "ท่อน 3 → 4 (โดยประมาณ · ฟังจากในคลิป)"}], "note": "มาจากบรรยาย test — ฟังให้คะแนนได้ แต่จะไม่ถูกนำไปเป็นตัวอย่าง"}, {"id": "phase4_good2_L22_clip06", "group": "issue #7 · เฟส 4 (v8 · สอบ test)", "title": "L22 คลิป 6 · ตรงคลิปจริง tIoU 0.66", "file": "clips/test/phase4_good2_L22_clip06.mp3", "sheet": "คลิป 6\n39.19 (อัลเลาะห์เป็นเจ้าของภูเขา) - 39.54 (ได้ถูกด้วย)\n+ 40.03 (สมมุติมีบ้านหลังนึง) - 42.42 (เป็นเจ้าของที่จริง)\n+ 43.05 (ถ้าชัด) - 43.24 (อัลเลาะห์ซุบฮานะฮูวะตะอาลา)", "joints": [{"at": 35.0, "label": "ท่อน 1 → 2 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 194.0, "label": "ท่อน 2 → 3 (โดยประมาณ · ฟังจากในคลิป)"}], "note": "มาจากบรรยาย test — ฟังให้คะแนนได้ แต่จะไม่ถูกนำไปเป็นตัวอย่าง"}, {"id": "phase4_good3_L17_clip12", "group": "issue #7 · เฟส 4 (v8 · สอบ test)", "title": "L17 คลิป 12 · ตรงคลิปจริง tIoU 0.62", "file": "clips/test/phase4_good3_L17_clip12.mp3", "sheet": "คลิป 12\n1.27.44 (ตอนที่เราสอนคนที่จะมารับอิสลาม) - 1.28.41 (ไม่รับอิสลามก่อน)\n+ 1.29.06 (แต่คุณติดเรื่องครอบครัว) - 1.29.45 (ถูกยึดไปหมดเลย)\n+ 1.30.04 (คณก็ตัดสินใจแล้วไม่เอาแล้ว) - 1.30.10 (เราไม่ขอเสี่ยงดีกว่า)\n+ 1.30.33 (ทีนี้ถ้ากคคุณจะไปชวนพ่อแม่คุณ) - 1.32.01 (รอความตายไม่ถึงหรอ)\n+ 1.33.23 (ไปตกนรกก็จะพูดอย่างนี้) - 1.33.53 (ให้รีบรับอิสลาม)\n+ 1.35.05 (อย่าคิดเยอะเหมือนที่เรา) - 1.35.18 (ทำไมไม่เรบตัดสินใจ)", "joints": [{"at": 57.0, "label": "ท่อน 1 → 2 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 96.0, "label": "ท่อน 2 → 3 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 102.0, "label": "ท่อน 3 → 4 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 190.0, "label": "ท่อน 4 → 5 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 220.0, "label": "ท่อน 5 → 6 (โดยประมาณ · ฟังจากในคลิป)"}], "note": "มาจากบรรยาย test — ฟังให้คะแนนได้ แต่จะไม่ถูกนำไปเป็นตัวอย่าง"}, {"id": "phase4_bad1_L12_clip03", "group": "issue #7 · เฟส 4 (v8 · สอบ test)", "title": "L12 คลิป 3 · ตรงคลิปจริง tIoU 0.0", "file": "clips/test/phase4_bad1_L12_clip03.mp3", "sheet": "คลิป 3\n13.55 (บางทีอ่ะเราเข้าใจ) - 14.10 (ขั้นตอนทำไม่เป็น)\n+ 24.18 (การจัดระบบน่ะ) - 24.55 (กับคนกี่ฝ่าย)\n+ 25.35 (ตกลงเนี่ยหนังสือ) - 25.56 (ออกมาเป็นหนังสือ)\n+ 26.39 (คนเขียนนี่สำคัญสุด) - 27.16 (วิชาการเท่านั้น)\n+ 27.37 (เราอาจจะคิดว่า) - 28.22 (เอามาใช้ไม่เป็น)\n+ 28.44 (เราต้องรู้ตัวเองมั้ย) - 28.50 (จบไปเลย)", "joints": [{"at": 15.0, "label": "ท่อน 1 → 2 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 52.0, "label": "ท่อน 2 → 3 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 73.0, "label": "ท่อน 3 → 4 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 110.0, "label": "ท่อน 4 → 5 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 155.0, "label": "ท่อน 5 → 6 (โดยประมาณ · ฟังจากในคลิป)"}], "note": "มาจากบรรยาย test — ฟังให้คะแนนได้ แต่จะไม่ถูกนำไปเป็นตัวอย่าง"}, {"id": "phase4_bad2_L03_clip04", "group": "issue #7 · เฟส 4 (v8 · สอบ test)", "title": "L03 คลิป 4 · ตรงคลิปจริง tIoU 0.0", "file": "clips/test/phase4_bad2_L03_clip04.mp3", "sheet": "คลิป 4\n39.41 (คำว่าอัลเลาะห์เนี่ย) - 41.09 (ตั้งชื่อนี้เห็นมั้ยครับ)\n+ 14.18 (อิสลามเนี่ยแปลว่า) - 15.24 (คำสอนอิสลามซียก่อน)\n+ 41.09 (เพราะฉะนั้นเป็นเช่นนี้) - 41.59 (ได้อย่างไรได้อย่างไร)", "joints": [{"at": 88.0, "label": "ท่อน 1 → 2 (โดยประมาณ · ฟังจากในคลิป)"}, {"at": 154.0, "label": "ท่อน 2 → 3 (โดยประมาณ · ฟังจากในคลิป)"}], "note": "มาจากบรรยาย test — ฟังให้คะแนนได้ แต่จะไม่ถูกนำไปเป็นตัวอย่าง"}, {"id": "ดี1_L17_คลิป13", "group": "issue #8 · เฟส 2 (v6 · สอบ test)", "title": "L17 คลิป 13 · ตรงคลิปจริง tIoU 0.73", "file": "clips/test/ดี1_L17_คลิป13.mp3", "sheet": "", "joints": [], "note": "ใบตัดอยู่ใน runs/tF (โฟลเดอร์ข้อสอบ ไม่ได้เปิด) · ฟังทั้งคลิปอย่างเดียว · ไม่ถูกนำไปเป็นตัวอย่าง"}, {"id": "ดี2_L22_คลิป9", "group": "issue #8 · เฟส 2 (v6 · สอบ test)", "title": "L22 คลิป 9 · ตรงคลิปจริง tIoU 0.65", "file": "clips/test/ดี2_L22_คลิป9.mp3", "sheet": "", "joints": [], "note": "ใบตัดอยู่ใน runs/tF (โฟลเดอร์ข้อสอบ ไม่ได้เปิด) · ฟังทั้งคลิปอย่างเดียว · ไม่ถูกนำไปเป็นตัวอย่าง"}, {"id": "แย่1_L22_คลิป8", "group": "issue #8 · เฟส 2 (v6 · สอบ test)", "title": "L22 คลิป 8 · ตรงคลิปจริง tIoU 0.10", "file": "clips/test/แย่1_L22_คลิป8.mp3", "sheet": "", "joints": [], "note": "ใบตัดอยู่ใน runs/tF (โฟลเดอร์ข้อสอบ ไม่ได้เปิด) · ฟังทั้งคลิปอย่างเดียว · ไม่ถูกนำไปเป็นตัวอย่าง"}];
+const REASONS = ["ประเด็นไม่น่าทำ","เปิดไม่ดี","ปิดไม่ดี","รอยต่อสะดุด","ขาดบริบท","ยาวไป","สั้นไป"];
+const KEY = "clipbench_review_v1";
+const st = JSON.parse(localStorage.getItem(KEY) || "{}");
+const save = () => { localStorage.setItem(KEY, JSON.stringify(st)); prog(); };
+const prog = () => { const n = DATA.filter(d => st[d.id] && st[d.id].rating).length; document.getElementById("prog").textContent = `ให้คะแนนแล้ว ${n}/${DATA.length}`; };
+const list = document.getElementById("list"); let grp = null;
+for (const d of DATA) {
+  if (d.group !== grp) { grp = d.group; const h = document.createElement("h2"); h.textContent = grp; list.append(h); }
+  const s = st[d.id] || (st[d.id] = {rating: "", reasons: [], text: ""});
+  const c = document.createElement("section"); c.className = "card"; c.dataset.r = s.rating || ""; if (s.rating) c.classList.add("done");
+  c.innerHTML = `<p class="t"></p><p class="note"></p><audio controls preload="none"></audio><div class="joints"></div>
+    <details><summary>ใบตัด</summary><pre></pre></details>
+    <div class="rate"><button data-v="post">โพสต์ได้</button><button data-v="minor">แก้นิดหน่อย</button><button data-v="bad">ใช้ไม่ได้</button></div>
+    <div class="why"><div class="chips"></div><input type="text" placeholder="พิมพ์สั้นๆ (ไม่บังคับ)"></div>`;
+  c.querySelector(".t").textContent = d.title; c.querySelector(".note").textContent = d.note || "";
+  if (!d.note) c.querySelector(".note").remove();
+  const au = c.querySelector("audio"); au.src = d.file;
+  if (d.sheet) c.querySelector("pre").textContent = d.sheet; else c.querySelector("details").remove();
+  const J = c.querySelector(".joints");
+  d.joints.forEach((j, i) => { const b = document.createElement("button"); b.textContent = `ฟังรอยต่อ ${i + 1}`; b.title = j.label;
+    b.onclick = () => { if (j.file) { const a = new Audio(j.file); a.play(); return; }
+      au.currentTime = Math.max(0, j.at - 3); au.play(); const stop = () => { if (au.currentTime >= j.at + 3) { au.pause(); au.removeEventListener("timeupdate", stop); } }; au.addEventListener("timeupdate", stop); };
+    J.append(b); });
+  if (!d.joints.length) J.remove();
+  c.querySelectorAll(".rate button").forEach(b => { b.setAttribute("aria-pressed", s.rating === b.dataset.v);
+    b.onclick = () => { s.rating = b.dataset.v; c.dataset.r = s.rating; c.classList.add("done");
+      c.querySelectorAll(".rate button").forEach(x => x.setAttribute("aria-pressed", x === b)); save(); }; });
+  const ch = c.querySelector(".chips");
+  for (const r of REASONS) { const b = document.createElement("button"); b.textContent = r; b.setAttribute("aria-pressed", s.reasons.includes(r));
+    b.onclick = () => { const i = s.reasons.indexOf(r); i < 0 ? s.reasons.push(r) : s.reasons.splice(i, 1); b.setAttribute("aria-pressed", s.reasons.includes(r)); save(); }; ch.append(b); }
+  const inp = c.querySelector("input"); inp.value = s.text; inp.oninput = () => { s.text = inp.value; save(); };
+  list.append(c);
+}
+prog();
+document.getElementById("exp").onclick = () => {
+  const out = {exported: new Date().toISOString(), items: DATA.map(d => ({id: d.id, group: d.group, title: d.title, file: d.file, ...st[d.id]}))};
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], {type: "application/json"}));
+  a.download = `review_${new Date().toISOString().slice(0, 10)}.json`; a.click();
+};
+</script></body></html>
