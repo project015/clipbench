@@ -1,3 +1,5 @@
 logs/
 LOCK
 cache/
+llm/*/input.md
+llm/*/_key.json

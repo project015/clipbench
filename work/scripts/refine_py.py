@@ -42,6 +42,18 @@ def nearest(W, t, key="s"):
     return min(c, key=lambda j: abs(W[j][key] - t))
 
 
+def first_at(W, s):
+    """คำแรกของท่อนที่ใบเขียนเวลา s (วินาทีเต็ม) = คำแรกที่เริ่ม ≥ s−0.05"""
+    i = bisect.bisect_left([w["s"] for w in W], s - 0.05)
+    return min(i, len(W) - 1)
+
+
+def last_at(W, e):
+    """คำสุดท้ายของท่อนที่ใบเขียนเวลาจบ e = คำสุดท้ายที่จบ ≤ e+1.05"""
+    i = bisect.bisect_right([w["e"] for w in W], e + 1.05) - 1
+    return max(i, 0)
+
+
 _STATS = {}
 
 
@@ -116,7 +128,7 @@ def refine(clips, W, M, win=6.0, tau=3.0, margin=1.0, which="both"):
         for (s, e) in c:
             ns, ne = s, e
             if which in ("both", "start"):
-                i0 = nearest(W, s + 0.5, "s")          # ใบใช้วินาทีเต็ม → คำที่เริ่มใกล้ s+0.5
+                i0 = first_at(W, s)
                 best, bi = M.start_score(W, i0) + margin, i0
                 for i in range(max(1, i0 - 40), min(len(W), i0 + 40)):
                     d = W[i]["s"] - W[i0]["s"]
@@ -127,7 +139,7 @@ def refine(clips, W, M, win=6.0, tau=3.0, margin=1.0, which="both"):
                         best, bi = sc, i
                 ns = math.floor(W[bi]["s"]) if bi != i0 else s
             if which in ("both", "end"):
-                j0 = nearest(W, e + 0.5, "e")
+                j0 = last_at(W, e)
                 best, bj = M.end_score(W, j0) + margin, j0
                 for j in range(max(0, j0 - 40), min(len(W) - 1, j0 + 40)):
                     d = W[j]["e"] - W[j0]["e"]
