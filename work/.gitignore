@@ -3,3 +3,15 @@ LOCK
 cache/
 llm/*/input.md
 llm/*/_key.json
+pilot/*/audio.*
+pilot/*/*.vtt
+pilot/*/words_yt.json
+pilot/*/transcript.txt
+pilot/clips/
+pilot/*/examples/
+pilot/*/d*/examples/
+pilot/*/d*/transcript.txt
+pilot/*/d*/words_yt.json
+pilot/*/judge/examples/
+pilot/*/judge/transcript.txt
+pilot/*/judge/words_yt.json
