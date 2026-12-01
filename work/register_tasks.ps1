@@ -13,3 +13,7 @@ $act = New-ScheduledTaskAction -Execute "powershell.exe" -Argument "-NoProfile -
 $trg = New-ScheduledTaskTrigger -Once -At ([datetime]::Today.AddHours(23))
 Register-ScheduledTask -TaskName "clipbench_test" -Action $act -Trigger $trg -Settings $set -Force | Out-Null
 "ตั้ง clipbench_test"
+# 15:05 เก็บงานสุดท้าย (ไม่ใช้ claude)
+$act = New-ScheduledTaskAction -Execute "powershell.exe" -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"C:\Users\ponra\clipbench-repo\work\final_cleanup.ps1`"" -WorkingDirectory "C:\Users\ponra\clipbench-repo"
+Register-ScheduledTask -TaskName "clipbench_final_cleanup" -Action $act -Trigger (New-ScheduledTaskTrigger -Once -At ([datetime]::Today.AddHours(15).AddMinutes(5))) -Settings $set -Force | Out-Null
+"ตั้ง clipbench_final_cleanup"
